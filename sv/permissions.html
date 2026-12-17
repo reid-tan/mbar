@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mBar – guide för behörigheter</title>
+<meta name="description" content="Steg för steg: slå på Hjälpmedel och Skärm- och systemljudsinspelning för mBar och lås upp Avancerat läge.">
+<link rel="icon" href="../appicon.png">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../guide.css">
+<link rel="alternate" hreflang="zh-Hans" href="https://reid-tan.github.io/mbar/zh-Hans/permissions.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://reid-tan.github.io/mbar/zh-Hant/permissions.html">
+<link rel="alternate" hreflang="en" href="https://reid-tan.github.io/mbar/en/permissions.html">
+<link rel="alternate" hreflang="ja" href="https://reid-tan.github.io/mbar/ja/permissions.html">
+<link rel="alternate" hreflang="ko" href="https://reid-tan.github.io/mbar/ko/permissions.html">
+<link rel="alternate" hreflang="de" href="https://reid-tan.github.io/mbar/de/permissions.html">
+<link rel="alternate" hreflang="fr" href="https://reid-tan.github.io/mbar/fr/permissions.html">
+<link rel="alternate" hreflang="es" href="https://reid-tan.github.io/mbar/es/permissions.html">
+<link rel="alternate" hreflang="it" href="https://reid-tan.github.io/mbar/it/permissions.html">
+<link rel="alternate" hreflang="pt-BR" href="https://reid-tan.github.io/mbar/pt-BR/permissions.html">
+<link rel="alternate" hreflang="nl" href="https://reid-tan.github.io/mbar/nl/permissions.html">
+<link rel="alternate" hreflang="sv" href="https://reid-tan.github.io/mbar/sv/permissions.html">
+<link rel="alternate" hreflang="pl" href="https://reid-tan.github.io/mbar/pl/permissions.html">
+<link rel="alternate" hreflang="cs" href="https://reid-tan.github.io/mbar/cs/permissions.html">
+<link rel="alternate" hreflang="ru" href="https://reid-tan.github.io/mbar/ru/permissions.html">
+<link rel="alternate" hreflang="x-default" href="https://reid-tan.github.io/mbar/permissions.html">
+</head>
+<body>
+<!-- 由 mBar 主仓库 Design/Site/build.py 生成，不要直接改这个文件 -->
+<header>
+  <details class="lang">
+    <summary aria-label="Language">🌐 Svenska</summary>
+    <div class="menu-list"><a href="../zh-Hans/permissions.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="../zh-Hant/permissions.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="../en/permissions.html" lang="en" hreflang="en">English</a><a href="../ja/permissions.html" lang="ja" hreflang="ja">日本語</a><a href="../ko/permissions.html" lang="ko" hreflang="ko">한국어</a><a href="../de/permissions.html" lang="de" hreflang="de">Deutsch</a><a href="../fr/permissions.html" lang="fr" hreflang="fr">Français</a><a href="../es/permissions.html" lang="es" hreflang="es">Español</a><a href="../it/permissions.html" lang="it" hreflang="it">Italiano</a><a href="../pt-BR/permissions.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="../nl/permissions.html" lang="nl" hreflang="nl">Nederlands</a><a href="../sv/permissions.html" lang="sv" hreflang="sv" aria-current="page">Svenska</a><a href="../pl/permissions.html" lang="pl" hreflang="pl">Polski</a><a href="../cs/permissions.html" lang="cs" hreflang="cs">Čeština</a><a href="../ru/permissions.html" lang="ru" hreflang="ru">Русский</a></div>
+  </details>
+  <img src="../appicon.png" alt="mBar">
+  <h1>Guide för behörigheter</h1>
+  <p>Avancerat läge kräver två behörigheter. Det tar ungefär en minut.</p>
+  <nav>
+    <a href="#start">Kom igång</a>
+    <a href="#ax">Hjälpmedel</a>
+    <a href="#sr">Skärminspelning</a>
+    <a href="#faq">Vanliga frågor</a>
+    <a href="../index.html">Support</a>
+  </nav>
+</header>
+
+<main>
+<section id="before">
+  <h2>Innan du börjar</h2>
+  <ul>
+    <li>Bara <b class="ui">Avancerat läge</b> kräver behörigheter, och det finns på macOS 15 till 26. <b class="ui">Normalt läge</b> kräver inga behörigheter alls, så om du använder det kan du hoppa över den här guiden.</li>
+    <li>Det gäller två behörigheter: <b class="ui">Hjälpmedel</b> och <b class="ui">Skärm- och systemljudsinspelning</b> (kallas <b class="ui">Skärminspelning</b> i mBar).</li>
+    <li>När du väljer Avancerat läge <strong>ber mBar om dem en i taget</strong>. Varje gång visar macOS en fråga och öppnar rätt sida i Systeminställningar. Du behöver bara <strong>slå på reglaget för mBar</strong>.</li>
+  </ul>
+  <div class="uses">
+    <div><strong>Hjälpmedel</strong><span>När du klickar på en symbol i panelen flyttar mBar tillfälligt in den i menyraden och öppnar dess meny (på samma sätt som när du drar med kommandotangenten nedtryckt och sedan klickar). Den behövs också när du använder panelen med tangentbordet, VoiceOver eller Röststyrning.</span></div>
+    <div><strong>Skärm- och systemljudsinspelning</strong><span>Tar bilder av de dolda menyradssymbolerna så att de kan visas i panelen. På macOS 26 behöver mBar den också för att se vilka symboler som finns i menyraden. Inget ljud spelas in.</span></div>
+  </div>
+  <p class="muted">mBar ansluter inte till internet. Bilderna finns bara i minnet för att rita upp panelen. De sparas aldrig på disken och skickas inte någonstans.</p>
+</section>
+
+<section id="start">
+  <h2><span class="num">1</span>Välj Avancerat läge</h2>
+  <p>Högerklicka på mBar-symbolen i menyraden och välj <b class="ui">Avancerat läge</b> (eller ställ in <b class="ui">Läge</b> på <b class="ui">Avancerat läge</b> på sidan <b class="ui">Allmänt</b> i huvudfönstret). Om behörigheter saknas öppnar mBar sidan <b class="ui">Behörigheter</b> i huvudfönstret och börjar direkt med <b class="ui">Hjälpmedel</b>. Fortsätt med steg 2.</p>
+  <figure>
+    <div class="stage" aria-hidden="true">
+      <div class="popmenu">
+        <div class="mi">Visa dolda symboler<span class="sc">⌃⌥B</span></div>
+        <div class="sep"></div>
+        <div class="mi">Normalt läge</div>
+        <div class="mi on hl">Avancerat läge</div>
+        <div class="sep"></div>
+        <div class="mi">Öppna huvudfönstret…</div>
+        <div class="mi">Avsluta mBar</div>
+      </div>
+      <div class="arrow">
+        <svg width="64" height="24" viewBox="0 0 64 24"><path d="M2 12h56M50 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="6 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <div class="pane">
+        <div class="h"><span>Behörigheter</span><span class="link">Steg-för-steg-guide ↗</span></div>
+        <div class="pcard"><span class="name">Hjälpmedel<span class="pill">● Inte beviljad</span></span><span class="mini primary ring">Bevilja…</span><span class="mini">Återställ</span></div>
+        <div class="pcard"><span class="name">Skärminspelning<span class="pill">● Inte beviljad</span></span><span class="mini primary">Bevilja…</span><span class="mini">Återställ</span></div>
+      </div>
+    </div>
+    <figcaption>Illustration: välj Avancerat läge i menyn, så öppnar mBar sidan Behörigheter</figcaption>
+  </figure>
+  <p class="muted">Så beviljar du dem själv senare: högerklicka på mBar-symbolen → ”Öppna huvudfönstret…” → ”Behörigheter” i sidofältet och klicka sedan på ”Bevilja…” bredvid en behörighet. ”Steg-för-steg-guide” på sidan Behörigheter öppnar den här guiden.</p>
+</section>
+
+<section id="ax">
+  <h2><span class="num">2</span>Slå på Hjälpmedel</h2>
+  <ol class="steps">
+    <li>macOS visar en fråga (formuleringen skiljer sig lite mellan versioner). Klicka på <b class="ui">Öppna Systeminställningar</b>.</li>
+    <li>Systeminställningar öppnas vid ”Integritet och säkerhet › Hjälpmedel”, och mBar finns redan i listan. Slå på <strong>reglaget</strong> bredvid det.</li>
+    <li>Om macOS ber dig bekräfta anger du ditt inloggningslösenord eller använder Touch ID.</li>
+  </ol>
+  <figure>
+    <div class="stage" aria-hidden="true">
+      <div class="dialog">
+        <img src="../appicon.png" alt="">
+        <strong>”mBar” vill styra den här datorn med hjälpmedelsfunktioner.</strong>
+        <p>Tillåt åtkomst till den här appen med inställningarna Integritet och säkerhet i Systeminställningar.</p>
+        <div class="btns"><span class="btn">Avbryt</span><span class="btn primary">Öppna Systeminställningar</span></div>
+      </div>
+      <div class="arrow">
+        <svg width="64" height="24" viewBox="0 0 64 24"><path d="M2 12h56M50 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="6 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Slå på
+      </div>
+      <div class="win">
+        <div class="bar"><i></i><i></i><i></i><span>Hjälpmedel</span></div>
+        <div class="body">
+          <p class="desc">Tillåt programmen nedan att styra datorn.</p>
+          <div class="list">
+            <div class="row"><span class="ico"></span><span class="skel"></span><span class="switch on"></span></div>
+            <div class="row"><span class="ico"></span><span class="skel" style="max-width:90px"></span><span class="switch"></span></div>
+            <div class="row hl"><img class="ico" src="../appicon.png" alt=""><span class="name">mBar</span><span class="switch on"></span></div>
+          </div>
+          <div class="tools"><span>+</span><span>−</span></div>
+        </div>
+      </div>
+    </div>
+    <figcaption>Illustration: klicka på ”Öppna Systeminställningar” och slå sedan på reglaget för mBar i listan</figcaption>
+  </figure>
+  <p class="ok">När reglaget är på visar mBars hjälpfönster: ✅ Behörigheten ”Hjälpmedel” har beviljats. Efter ungefär 1,5 sekunder går mBar vidare till <b class="ui">Skärminspelning</b> (steg 3).</p>
+  <p class="note"><strong>Finns inte mBar i listan?</strong> Dra mBar-symbolen från hjälpfönstret till listan, eller klicka på <kbd>+</kbd> under listan, markera mBar i Program och klicka på Öppna. Slå sedan på reglaget.</p>
+
+  <h3 id="helper">Hjälpfönstret bredvid Systeminställningar</h3>
+  <p>För varje behörighet visar mBar ett litet fönster bredvid Systeminställningar som talar om vad du ska göra. Det uppdateras av sig självt när behörigheten har beviljats och tar dig sedan vidare till nästa. Om du stänger det klickar du på ”Bevilja…” på sidan Behörigheter för att få tillbaka det.</p>
+  <figure>
+    <div class="stage" aria-hidden="true">
+      <div class="gpanel">
+        <div class="gp-title">Bevilja ”Hjälpmedel”</div>
+        <div class="gp-steps">
+          <p>1. Leta upp ”mBar” i listan i Systeminställningar som öppnades och slå på reglaget till höger om det.</p>
+          <p>2. Om ”mBar” inte finns i listan drar du symbolen nedan till listan.</p>
+          <p>3. Om reglaget är på men behörigheten fortfarande visas som inte beviljad: markera ”mBar”, klicka på ”−” nedanför för att ta bort det och dra sedan in symbolen igen. Du kan också klicka på ”Återställ behörighet” och bevilja den igen.</p>
+          <p class="link">Steg-för-steg-guide ↗</p>
+        </div>
+        <div class="gp-drag"><img src="../appicon.png" alt=""><span class="tag">A</span>Dra</div>
+        <div class="gp-status"><span class="tag">B</span>⏳ Väntar… (uppdateras automatiskt när behörigheten har beviljats)</div>
+        <div class="gp-btns"><span class="mini"><span class="tag">C</span>Öppna Systeminställningar igen</span><span class="mini"><span class="tag">D</span>Återställ behörighet</span><span class="grow"></span><span class="mini">Klar</span></div>
+      </div>
+    </div>
+    <figcaption>Illustration: mBars hjälpfönster</figcaption>
+  </figure>
+  <ul class="parts">
+    <li><span class="tag">A</span>Om mBar inte finns i listan drar du den här symbolen till listan i Systeminställningar.</li>
+    <li><span class="tag">B</span>Behörighetens status. Den ändras till ✅ av sig själv när du slår på reglaget, så du behöver inte uppdatera något.</li>
+    <li><span class="tag">C</span>Tar Systeminställningar tillbaka till rätt sida om du har stängt fönstret eller gått till en annan sida.</li>
+    <li><span class="tag">D</span>Om reglaget är på men inte har någon effekt rensar den här knappen mBars behörighet så att du kan slå på reglaget igen.</li>
+  </ul>
+</section>
+
+<section id="sr">
+  <h2><span class="num">3</span>Slå på Skärm- och systemljudsinspelning</h2>
+  <ol class="steps">
+    <li>Efter Hjälpmedel ber mBar om den här behörigheten. macOS visar en fråga: ”mBar” vill spela in den här datorns skärm och ljud. Klicka på <b class="ui">Öppna Systeminställningar</b>. (Om inget händer klickar du på ”Bevilja…” bredvid ”Skärminspelning” på sidan Behörigheter.)</li>
+    <li>Systeminställningar öppnas vid ”Integritet och säkerhet › Skärm- och systemljudsinspelning”. Leta upp mBar i den övre delen, <b class="ui">Skärm- och systemljudsinspelning</b>, och slå på reglaget (bry dig inte om <b class="ui">Endast systemljudsinspelning</b> nedanför). Om mBar inte finns i listan drar du in symbolen från hjälpfönstret, som i steg 2.</li>
+    <li>Sedan visar macOS meddelandet: ”mBar” kanske inte kan spela in skärminnehållet förrän det avslutas. Klicka på <b class="ui">Avsluta och öppna igen</b>.</li>
+  </ol>
+  <figure>
+    <div class="stage" aria-hidden="true">
+      <div class="win">
+        <div class="bar"><i></i><i></i><i></i><span>Skärm- och systemljudsinspelning</span></div>
+        <div class="body">
+          <p class="group">Skärm- och systemljudsinspelning</p>
+          <div class="list">
+            <div class="row"><span class="ico"></span><span class="skel"></span><span class="switch"></span></div>
+            <div class="row hl"><img class="ico" src="../appicon.png" alt=""><span class="name">mBar</span><span class="switch on"></span></div>
+          </div>
+          <p class="group dim">Endast systemljudsinspelning</p>
+          <div class="list"><div class="row"><span class="ico"></span><span class="skel"></span><span class="switch"></span></div></div>
+        </div>
+      </div>
+      <div class="arrow">
+        <svg width="64" height="24" viewBox="0 0 64 24"><path d="M2 12h56M50 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="6 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <div class="dialog">
+        <img src="../appicon.png" alt="">
+        <strong>”mBar” kanske inte kan spela in skärminnehållet förrän det avslutas.</strong>
+        <p>Du kan avsluta ”mBar” nu eller göra det själv senare.</p>
+        <div class="btns"><span class="btn">Senare</span><span class="btn primary">Avsluta och öppna igen</span></div>
+      </div>
+    </div>
+    <figcaption>Illustration: slå på mBar i den övre delen och klicka sedan på ”Avsluta och öppna igen”</figcaption>
+  </figure>
+  <p class="muted">Klickade du på ”Senare”? Inga problem: hjälpfönstret visar knappen ”Starta om mBar”. Om mBar inte öppnas igen av sig självt öppnar du det från Program.</p>
+</section>
+
+<section id="done">
+  <h2><span class="num">4</span>Kontrollera att det fungerar</h2>
+  <ul>
+    <li>Överst på sidan Behörigheter står det <b class="ui">Alla behörigheter har beviljats</b>.</li>
+    <li>Om du vill dubbelkolla klickar du på <b class="ui">Kontrollera</b> på sidan Behörigheter. mBar läser då faktiskt av menyradssymbolerna och tar en bild, och berättar sedan om varje behörighet verkligen fungerar.</li>
+    <li>Klicka på mBar-symbolen i menyraden (eller tryck på Kontroll-Alternativ-B). En rad med dolda symboler visas under menyraden. Klicka på en av dem för att öppna dess meny. Nu är allt klart.</li>
+  </ul>
+  <figure>
+    <div class="stage" aria-hidden="true">
+      <div class="mbshot">
+        <div class="menubar"><i></i><i></i><img src="../appicon.png" alt=""><i></i><i></i><i></i></div>
+        <div class="panel"><i class="sel"></i><i></i><i></i><i></i><i></i></div>
+      </div>
+    </div>
+    <figcaption>Illustration: klicka på mBar-symbolen så visas de dolda symbolerna under menyraden</figcaption>
+  </figure>
+</section>
+
+<section id="manual">
+  <h2>Öppna Systeminställningar själv</h2>
+  <p>Har du stängt frågan och hjälpfönstret? Klicka på ”Bevilja…” på sidan Behörigheter igen, eller gå dit själv:</p>
+  <p class="path">Apple-menyn › Systeminställningar… › Integritet och säkerhet › Hjälpmedel</p>
+  <p class="path">Apple-menyn › Systeminställningar… › Integritet och säkerhet › Skärm- och systemljudsinspelning</p>
+  <p class="muted">”Integritet och säkerhet” finns längre ned i sidofältet i Systeminställningar.</p>
+</section>
+
+<section id="faq" class="faq">
+  <h2>Vanliga frågor</h2>
+  <details><summary>Reglaget är på, men mBar visar fortfarande ”Inte beviljad” eller ”Beviljad men fungerar inte”.</summary><p>Oftast finns en gammal behörighet kvar efter att mBar har installerats om eller uppdaterats. Markera mBar i listan i Systeminställningar, klicka på <kbd>−</kbd> för att ta bort det, dra sedan in mBar igen och slå på reglaget. Du kan också klicka på ”Återställ” bredvid behörigheten på sidan Behörigheter i mBar och bevilja den igen enligt stegen ovan.</p></details>
+  <details><summary>Panelen visar appsymboler (macOS 15), eller så öppnas sidan Behörigheter när jag klickar på mBar-symbolen (macOS 26).</summary><p>Skärminspelning har inte börjat gälla än. På macOS 26 behöver mBar den för att se vilka symboler som finns i menyraden, så panelen öppnas inte utan den. Kontrollera att reglaget för mBar under ”Skärm- och systemljudsinspelning” är på, och avsluta sedan mBar och öppna det igen. (När du har klickat på ”Kontrollera” på sidan Behörigheter visas också knappen ”Starta om mBar”.)</p></details>
+  <details><summary>När jag klickar på mBar-symbolen öppnas sidan Behörigheter i stället för panelen.</summary><p><b class="ui">Hjälpmedel</b> har inte beviljats än (på macOS 26 kan det också bero på Skärminspelning, se föregående fråga). Klicka på ”Bevilja…” bredvid <b class="ui">Hjälpmedel</b> och slå på reglaget som i steg 2.</p></details>
+  <details><summary>Jag klickade på ”Avbryt” i frågan.</summary><p>Det gör inget. mBar finns redan i listan, men reglaget är av. Klicka på ”Bevilja…” på sidan Behörigheter för att öppna Systeminställningar och slå på reglaget för mBar själv. macOS brukar inte visa frågan igen.</p></details>
+  <details><summary>Efter ett tag frågar macOS igen om mBar får fortsätta spela in skärmen.</summary><p>Från och med macOS 15 frågar macOS då och då igen om appar som kan spela in skärmen. Välj att fortsätta tillåta det om du vill fortsätta använda Avancerat läge.</p></details>
+  <details><summary>Vad gör mBar med de här behörigheterna?</summary><p>mBar läser bara av var menyradssymbolerna finns, tar bilder av hur de ser ut och flyttar och öppnar den symbol du väljer i panelen. mBar ansluter inte till internet, läser inte innehållet i fönster, registrerar inte tangenttryckningar och sparar eller laddar aldrig upp bilderna.</p></details>
+  <details><summary>Hur tar jag tillbaka behörigheterna?</summary><p>Högerklicka på mBar-symbolen och byt tillbaka till <b class="ui">Normalt läge</b> (som inte kräver några behörigheter). Stäng sedan av reglagen för mBar i Systeminställningar, eller markera mBar och klicka på <kbd>−</kbd>.</p></details>
+  <details><summary>Jag hittar inte Avancerat läge på macOS 27.</summary><p>Från och med macOS 27 hanterar macOS menyradssymbolerna själv. Där erbjuder mBar inte Avancerat läge och ber inte om de här behörigheterna.</p></details>
+  <details open><summary>Fungerar det fortfarande inte?</summary><p>Skicka e-post till <a href="mailto:345499860@qq.com">345499860@qq.com</a> med din macOS-version, din mBar-version och en skärmbild av sidan Behörigheter. Vi svarar så snart vi kan.</p></details>
+</section>
+</main>
+
+<footer>
+  © 2026 Hangzhou Yimi Cultural and Creative Co., Ltd. · <a href="../index.html">Support</a> · <a href="../privacy.html">Integritetspolicy</a>
+  <div class="langs"><a href="../zh-Hans/permissions.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a> <a href="../zh-Hant/permissions.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a> <a href="../en/permissions.html" lang="en" hreflang="en">English</a> <a href="../ja/permissions.html" lang="ja" hreflang="ja">日本語</a> <a href="../ko/permissions.html" lang="ko" hreflang="ko">한국어</a> <a href="../de/permissions.html" lang="de" hreflang="de">Deutsch</a> <a href="../fr/permissions.html" lang="fr" hreflang="fr">Français</a> <a href="../es/permissions.html" lang="es" hreflang="es">Español</a> <a href="../it/permissions.html" lang="it" hreflang="it">Italiano</a> <a href="../pt-BR/permissions.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a> <a href="../nl/permissions.html" lang="nl" hreflang="nl">Nederlands</a> <a href="../pl/permissions.html" lang="pl" hreflang="pl">Polski</a> <a href="../cs/permissions.html" lang="cs" hreflang="cs">Čeština</a> <a href="../ru/permissions.html" lang="ru" hreflang="ru">Русский</a></div>
+</footer>
+</body>
+</html>

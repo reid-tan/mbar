@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mBar 權限設定教學</title>
+<meta name="description" content="一步步為 mBar 打開「輔助使用」和「螢幕與系統錄音」兩項權限，解鎖聚合模式。">
+<link rel="icon" href="../appicon.png">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../guide.css">
+<link rel="alternate" hreflang="zh-Hans" href="https://reid-tan.github.io/mbar/zh-Hans/permissions.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://reid-tan.github.io/mbar/zh-Hant/permissions.html">
+<link rel="alternate" hreflang="en" href="https://reid-tan.github.io/mbar/en/permissions.html">
+<link rel="alternate" hreflang="ja" href="https://reid-tan.github.io/mbar/ja/permissions.html">
+<link rel="alternate" hreflang="ko" href="https://reid-tan.github.io/mbar/ko/permissions.html">
+<link rel="alternate" hreflang="de" href="https://reid-tan.github.io/mbar/de/permissions.html">
+<link rel="alternate" hreflang="fr" href="https://reid-tan.github.io/mbar/fr/permissions.html">
+<link rel="alternate" hreflang="es" href="https://reid-tan.github.io/mbar/es/permissions.html">
+<link rel="alternate" hreflang="it" href="https://reid-tan.github.io/mbar/it/permissions.html">
+<link rel="alternate" hreflang="pt-BR" href="https://reid-tan.github.io/mbar/pt-BR/permissions.html">
+<link rel="alternate" hreflang="nl" href="https://reid-tan.github.io/mbar/nl/permissions.html">
+<link rel="alternate" hreflang="sv" href="https://reid-tan.github.io/mbar/sv/permissions.html">
+<link rel="alternate" hreflang="pl" href="https://reid-tan.github.io/mbar/pl/permissions.html">
+<link rel="alternate" hreflang="cs" href="https://reid-tan.github.io/mbar/cs/permissions.html">
+<link rel="alternate" hreflang="ru" href="https://reid-tan.github.io/mbar/ru/permissions.html">
+<link rel="alternate" hreflang="x-default" href="https://reid-tan.github.io/mbar/permissions.html">
+</head>
+<body>
+<!-- 由 mBar 主仓库 Design/Site/build.py 生成，不要直接改这个文件 -->
+<header>
+  <details class="lang">
+    <summary aria-label="Language">🌐 繁體中文</summary>
+    <div class="menu-list"><a href="../zh-Hans/permissions.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="../zh-Hant/permissions.html" lang="zh-Hant" hreflang="zh-Hant" aria-current="page">繁體中文</a><a href="../en/permissions.html" lang="en" hreflang="en">English</a><a href="../ja/permissions.html" lang="ja" hreflang="ja">日本語</a><a href="../ko/permissions.html" lang="ko" hreflang="ko">한국어</a><a href="../de/permissions.html" lang="de" hreflang="de">Deutsch</a><a href="../fr/permissions.html" lang="fr" hreflang="fr">Français</a><a href="../es/permissions.html" lang="es" hreflang="es">Español</a><a href="../it/permissions.html" lang="it" hreflang="it">Italiano</a><a href="../pt-BR/permissions.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="../nl/permissions.html" lang="nl" hreflang="nl">Nederlands</a><a href="../sv/permissions.html" lang="sv" hreflang="sv">Svenska</a><a href="../pl/permissions.html" lang="pl" hreflang="pl">Polski</a><a href="../cs/permissions.html" lang="cs" hreflang="cs">Čeština</a><a href="../ru/permissions.html" lang="ru" hreflang="ru">Русский</a></div>
+  </details>
+  <img src="../appicon.png" alt="mBar">
+  <h1>權限設定教學</h1>
+  <p>解鎖聚合模式需要兩項權限，跟著做大約 1 分鐘</p>
+  <nav>
+    <a href="#start">開始</a>
+    <a href="#ax">輔助使用</a>
+    <a href="#sr">螢幕錄製</a>
+    <a href="#faq">常見問題</a>
+    <a href="../index.html">技術支援</a>
+  </nav>
+</header>
+
+<main>
+<section id="before">
+  <h2>開始之前</h2>
+  <ul>
+    <li>只有<b class="ui">聚合模式</b>需要權限，且僅在 macOS 15 至 26 上提供。使用<b class="ui">標準模式</b>不需要任何權限，可以略過這篇教學。</li>
+    <li>一共兩項：<b class="ui">輔助使用</b>和<b class="ui">螢幕與系統錄音</b>（在 mBar 中稱為<b class="ui">螢幕錄製</b>）。</li>
+    <li>選擇聚合模式後，mBar 會<strong>依序請求這兩項權限</strong>：每一項都會彈出系統詢問框，並打開系統設定中對應的頁面，你只需要<strong>打開 mBar 的開關</strong>。</li>
+  </ul>
+  <div class="uses">
+    <div><strong>輔助使用</strong><span>按一下面板中的圖像時，mBar 會暫時將它移入選單列並打開它的選單（模擬一次按住 ⌘ 拖移再按一下）。使用鍵盤、旁白（VoiceOver）或語音控制操作面板時也需要它。</span></div>
+    <div><strong>螢幕與系統錄音</strong><span>擷取被收合的選單列圖像並顯示在面板中；在 macOS 26 上，還需要它來辨識選單列上有哪些圖像。不會錄製聲音。</span></div>
+  </div>
+  <p class="muted">mBar 不連接網路。擷取的畫面只暫存在記憶體中用來顯示面板，不會儲存到磁碟，也不會傳送到任何地方。</p>
+</section>
+
+<section id="start">
+  <h2><span class="num">1</span>選擇聚合模式</h2>
+  <p>在選單列的 mBar 圖像上按右鍵，選擇<b class="ui">聚合模式</b>（也可以在主視窗的<b class="ui">一般</b>頁面將<b class="ui">模式</b>改為<b class="ui">聚合模式</b>）。尚未授權時，mBar 會打開主視窗的<b class="ui">權限</b>頁面，並立即開始請求第一項<b class="ui">輔助使用</b>權限，請直接看第 2 步。</p>
+  <figure>
+    <div class="stage" aria-hidden="true">
+      <div class="popmenu">
+        <div class="mi">顯示隱藏的圖像<span class="sc">⌃⌥B</span></div>
+        <div class="sep"></div>
+        <div class="mi">標準模式</div>
+        <div class="mi on hl">聚合模式</div>
+        <div class="sep"></div>
+        <div class="mi">打開主視窗⋯</div>
+        <div class="mi">結束mBar</div>
+      </div>
+      <div class="arrow">
+        <svg width="64" height="24" viewBox="0 0 64 24"><path d="M2 12h56M50 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="6 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <div class="pane">
+        <div class="h"><span>權限</span><span class="link">圖文教學 ↗</span></div>
+        <div class="pcard"><span class="name">輔助使用<span class="pill">● 未授權</span></span><span class="mini primary ring">前往授權</span><span class="mini">重置</span></div>
+        <div class="pcard"><span class="name">螢幕錄製<span class="pill">● 未授權</span></span><span class="mini primary">前往授權</span><span class="mini">重置</span></div>
+      </div>
+    </div>
+    <figcaption>示意圖：在右鍵選單中選擇「聚合模式」，mBar 會打開「權限」頁面</figcaption>
+  </figure>
+  <p class="muted">之後想自行授權：在 mBar 圖像上按右鍵 →「打開主視窗⋯」→ 在左側選擇「權限」，然後按一下對應權限右側的「前往授權」。「權限」頁面上的「圖文教學」會打開這篇教學。</p>
+</section>
+
+<section id="ax">
+  <h2><span class="num">2</span>打開「輔助使用」權限</h2>
+  <ol class="steps">
+    <li>系統會彈出詢問框（措辭隨系統版本略有不同），按一下<b class="ui">打開「系統設定」</b>。</li>
+    <li>系統設定會打開「隱私權與安全性 › 輔助使用」頁面，列表中已經有 mBar。打開它右側的<strong>開關</strong>。</li>
+    <li>如果系統要求驗證，請輸入登入密碼或使用觸控 ID。</li>
+  </ol>
+  <figure>
+    <div class="stage" aria-hidden="true">
+      <div class="dialog">
+        <img src="../appicon.png" alt="">
+        <strong>「mBar」想要使用輔助使用功能來控制這部電腦。</strong>
+        <p>在「系統設定」的「隱私權與安全性」設定中授權此應用程式。</p>
+        <div class="btns"><span class="btn">拒絕</span><span class="btn primary">打開「系統設定」</span></div>
+      </div>
+      <div class="arrow">
+        <svg width="64" height="24" viewBox="0 0 64 24"><path d="M2 12h56M50 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="6 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        打開開關
+      </div>
+      <div class="win">
+        <div class="bar"><i></i><i></i><i></i><span>輔助使用</span></div>
+        <div class="body">
+          <p class="desc">允許下列應用程式控制你的電腦。</p>
+          <div class="list">
+            <div class="row"><span class="ico"></span><span class="skel"></span><span class="switch on"></span></div>
+            <div class="row"><span class="ico"></span><span class="skel" style="max-width:90px"></span><span class="switch"></span></div>
+            <div class="row hl"><img class="ico" src="../appicon.png" alt=""><span class="name">mBar</span><span class="switch on"></span></div>
+          </div>
+          <div class="tools"><span>+</span><span>−</span></div>
+        </div>
+      </div>
+    </div>
+    <figcaption>示意圖：按一下「打開『系統設定』」，在列表中打開 mBar 的開關</figcaption>
+  </figure>
+  <p class="ok">打開後，mBar 的引導小視窗會顯示 ✅ 「輔助使用」已授權，約 1.5 秒後自動開始請求<b class="ui">螢幕錄製</b>權限（第 3 步）。</p>
+  <p class="note"><strong>列表中沒有 mBar？</strong>將引導小視窗中的 mBar 圖像拖移到列表中；或按一下列表下方的 <kbd>+</kbd>，在「應用程式」檔案夾中選取 mBar，然後按一下「打開」。接著打開它的開關。</p>
+
+  <h3 id="helper">旁邊浮現的引導小視窗</h3>
+  <p>每請求一項權限，mBar 都會在系統設定旁浮現一個小視窗，說明這一步要做什麼。授權後它會自動更新，並接著帶你進行下一項；關閉它也沒關係，在「權限」頁面按一下「前往授權」就會重新出現。</p>
+  <figure>
+    <div class="stage" aria-hidden="true">
+      <div class="gpanel">
+        <div class="gp-title">授予「輔助使用」權限</div>
+        <div class="gp-steps">
+          <p>1、在打開的系統設定列表中找到「mBar」，打開右側的開關。</p>
+          <p>2、如果列表中沒有「mBar」，請將下方的圖像拖移到列表中。</p>
+          <p>3、如果開關已打開卻仍顯示未授權：選取「mBar」並按一下下方的「−」來移除，再將圖像拖移進去；或按一下「重置授權記錄」後重新授權。</p>
+          <p class="link">圖文教學 ↗</p>
+        </div>
+        <div class="gp-drag"><img src="../appicon.png" alt=""><span class="tag">A</span>從這裡拖移</div>
+        <div class="gp-status"><span class="tag">B</span>⏳ 等待授權⋯（授權後此處會自動更新）</div>
+        <div class="gp-btns"><span class="mini"><span class="tag">C</span>重新打開系統設定</span><span class="mini"><span class="tag">D</span>重置授權記錄</span><span class="grow"></span><span class="mini">完成</span></div>
+      </div>
+    </div>
+    <figcaption>示意圖：mBar 的引導小視窗</figcaption>
+  </figure>
+  <ul class="parts">
+    <li><span class="tag">A</span>列表中沒有 mBar 時，將這個圖像拖移到系統設定的列表中。</li>
+    <li><span class="tag">B</span>授權狀態。打開開關後會自動變成 ✅，不必手動重新整理。</li>
+    <li><span class="tag">C</span>系統設定被關閉或切換到其他頁面時，按一下它即可回到對應的權限頁面。</li>
+    <li><span class="tag">D</span>開關已打開卻沒有生效時，清除 mBar 的授權記錄，再重新打開開關。</li>
+  </ul>
+</section>
+
+<section id="sr">
+  <h2><span class="num">3</span>打開「螢幕與系統錄音」權限</h2>
+  <ol class="steps">
+    <li>授權輔助使用後，mBar 會接著請求這一項。系統會彈出詢問框，顯示『「mBar」想要錄製此電腦的螢幕內容和音訊。』請按一下<b class="ui">打開「系統設定」</b>。（如果沒有自動開始，請在「權限」頁面按一下「螢幕錄製」右側的「前往授權」。）</li>
+    <li>系統設定會打開「隱私權與安全性 › 螢幕與系統錄音」頁面。在上方的<b class="ui">螢幕與系統錄音</b>區塊中找到 mBar，打開右側的開關（下方的<b class="ui">僅限系統錄音</b>不用理會）。如果列表中沒有 mBar，請和上一步一樣，將引導小視窗中的圖像拖移進去。</li>
+    <li>系統提示『直到結束前，「mBar」可能無法錄製你的螢幕內容。』時，按一下<b class="ui">結束並重新打開</b>。</li>
+  </ol>
+  <figure>
+    <div class="stage" aria-hidden="true">
+      <div class="win">
+        <div class="bar"><i></i><i></i><i></i><span>螢幕與系統錄音</span></div>
+        <div class="body">
+          <p class="group">螢幕與系統錄音</p>
+          <div class="list">
+            <div class="row"><span class="ico"></span><span class="skel"></span><span class="switch"></span></div>
+            <div class="row hl"><img class="ico" src="../appicon.png" alt=""><span class="name">mBar</span><span class="switch on"></span></div>
+          </div>
+          <p class="group dim">僅限系統錄音</p>
+          <div class="list"><div class="row"><span class="ico"></span><span class="skel"></span><span class="switch"></span></div></div>
+        </div>
+      </div>
+      <div class="arrow">
+        <svg width="64" height="24" viewBox="0 0 64 24"><path d="M2 12h56M50 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="6 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <div class="dialog">
+        <img src="../appicon.png" alt="">
+        <strong>直到結束前，「mBar」可能無法錄製你的螢幕內容。</strong>
+        <p>你可以選擇立即結束「mBar」，或稍後再執行此動作。</p>
+        <div class="btns"><span class="btn">稍後</span><span class="btn primary">結束並重新打開</span></div>
+      </div>
+    </div>
+    <figcaption>示意圖：打開的是上方「螢幕與系統錄音」區塊中的開關，然後按一下「結束並重新打開」</figcaption>
+  </figure>
+  <p class="muted">按了「稍後」也沒關係：引導小視窗中會出現「重新啟動mBar」按鈕。如果 mBar 沒有自動重新打開，請到「應用程式」檔案夾中再打開一次。</p>
+</section>
+
+<section id="done">
+  <h2><span class="num">4</span>確認已經生效</h2>
+  <ul>
+    <li>「權限」頁面頂部顯示<b class="ui">所有權限皆已就緒</b>。</li>
+    <li>想再確認一次，可以按一下「權限」頁面右上角的<b class="ui">檢查權限</b>：mBar 會實際讀取一次選單列圖像並擷取畫面，告訴你每項權限是否真的生效。</li>
+    <li>按一下選單列上的 mBar 圖像（或按下 ⌃⌥B），下方會彈出一排被收合的圖像，按一下哪個就會打開哪個的選單。到這裡就設定完成了。</li>
+  </ul>
+  <figure>
+    <div class="stage" aria-hidden="true">
+      <div class="mbshot">
+        <div class="menubar"><i></i><i></i><img src="../appicon.png" alt=""><i></i><i></i><i></i></div>
+        <div class="panel"><i class="sel"></i><i></i><i></i><i></i><i></i></div>
+      </div>
+    </div>
+    <figcaption>示意圖：按一下 mBar 圖像，選單列下方會彈出隱藏的圖像</figcaption>
+  </figure>
+</section>
+
+<section id="manual">
+  <h2>自行打開系統設定</h2>
+  <p>詢問框和引導小視窗都關掉了也沒關係：在「權限」頁面再按一下「前往授權」，或依照下方的路徑自行打開。</p>
+  <p class="path">蘋果選單 › 系統設定… › 隱私權與安全性 › 輔助使用</p>
+  <p class="path">蘋果選單 › 系統設定… › 隱私權與安全性 › 螢幕與系統錄音</p>
+  <p class="muted">「隱私權與安全性」位於系統設定側邊欄靠下方的位置。</p>
+</section>
+
+<section id="faq" class="faq">
+  <h2>常見問題</h2>
+  <details><summary>開關已經打開了，mBar 仍顯示「未授權」或「已授權但未生效」？</summary><p>通常是重新安裝或更新 mBar 後，系統中仍留有舊的授權記錄。在系統設定的列表中選取 mBar，按一下下方的 <kbd>−</kbd> 將它移除，再將 mBar 拖移進去並打開開關。也可以在 mBar 的「權限」頁面按一下該項目的「重置」，然後依照上面的步驟重新授權。</p></details>
+  <details><summary>面板中顯示的是 App 圖像（macOS 15），或按一下 mBar 圖像後打開的是「權限」頁面（macOS 26）？</summary><p>螢幕錄製權限尚未生效。在 macOS 26 上，mBar 需要它才能辨識選單列上有哪些圖像，因此未生效時面板不會打開。請確認「螢幕與系統錄音」中 mBar 的開關已打開，然後結束 mBar 再重新打開（在「權限」頁面按一下「檢查權限」後，也會出現「重新啟動mBar」按鈕）。</p></details>
+  <details><summary>按一下 mBar 圖像後打開的是「權限」頁面，沒有彈出面板？</summary><p>表示<b class="ui">輔助使用</b>尚未授權（在 macOS 26 上也可能是螢幕錄製權限未生效，請參閱上一題）。按一下<b class="ui">輔助使用</b>右側的「前往授權」，依照第 2 步打開開關即可。</p></details>
+  <details><summary>在詢問框中按了「拒絕」？</summary><p>沒關係，mBar 已經在列表中，只是開關是關閉的。在「權限」頁面按一下「前往授權」打開系統設定，手動打開 mBar 的開關即可。系統通常不會再彈出詢問框。</p></details>
+  <details><summary>過一段時間後，系統又詢問是否繼續允許 mBar 錄製螢幕？</summary><p>從 macOS 15 開始，系統會定期再次詢問是否允許擁有螢幕錄製權限的 App 繼續錄製。若要繼續使用聚合模式，請選擇繼續允許。</p></details>
+  <details><summary>授予這兩項權限後，mBar 會做什麼？</summary><p>僅用於讀取選單列圖像的位置、擷取圖像畫面，以及移動和打開你在面板中選取的圖像。mBar 不連接網路，不讀取視窗內容，不記錄鍵盤輸入，擷取的畫面不會儲存也不會上傳。</p></details>
+  <details><summary>不想再授予權限，要如何撤銷？</summary><p>在 mBar 圖像上按右鍵，切換回<b class="ui">標準模式</b>（不需要任何權限），再到系統設定中關閉 mBar 的開關，或選取它並按一下 <kbd>−</kbd> 將它移除。</p></details>
+  <details><summary>在 macOS 27 上找不到聚合模式？</summary><p>從 macOS 27 開始，系統已內建選單列圖像管理，mBar 在這些系統上不提供聚合模式，也不會請求這兩項權限。</p></details>
+  <details open><summary>還是無法解決？</summary><p>請寄電子郵件至 <a href="mailto:345499860@qq.com">345499860@qq.com</a>，註明 macOS 版本和 mBar 版本，並附上「權限」頁面的螢幕截圖，我們會盡快回覆。</p></details>
+</section>
+</main>
+
+<footer>
+  © 2026 Hangzhou Yimi Cultural and Creative Co., Ltd. · <a href="../index.html">技術支援</a> · <a href="../privacy.html">隱私權政策</a>
+  <div class="langs"><a href="../zh-Hans/permissions.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a> <a href="../en/permissions.html" lang="en" hreflang="en">English</a> <a href="../ja/permissions.html" lang="ja" hreflang="ja">日本語</a> <a href="../ko/permissions.html" lang="ko" hreflang="ko">한국어</a> <a href="../de/permissions.html" lang="de" hreflang="de">Deutsch</a> <a href="../fr/permissions.html" lang="fr" hreflang="fr">Français</a> <a href="../es/permissions.html" lang="es" hreflang="es">Español</a> <a href="../it/permissions.html" lang="it" hreflang="it">Italiano</a> <a href="../pt-BR/permissions.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a> <a href="../nl/permissions.html" lang="nl" hreflang="nl">Nederlands</a> <a href="../sv/permissions.html" lang="sv" hreflang="sv">Svenska</a> <a href="../pl/permissions.html" lang="pl" hreflang="pl">Polski</a> <a href="../cs/permissions.html" lang="cs" hreflang="cs">Čeština</a> <a href="../ru/permissions.html" lang="ru" hreflang="ru">Русский</a></div>
+</footer>
+</body>
+</html>

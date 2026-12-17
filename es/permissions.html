@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mBar: guía para configurar los permisos</title>
+<meta name="description" content="Paso a paso: activa Accesibilidad y Grabación de pantalla y del audio del sistema para mBar y desbloquea el modo avanzado.">
+<link rel="icon" href="../appicon.png">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../guide.css">
+<link rel="alternate" hreflang="zh-Hans" href="https://reid-tan.github.io/mbar/zh-Hans/permissions.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://reid-tan.github.io/mbar/zh-Hant/permissions.html">
+<link rel="alternate" hreflang="en" href="https://reid-tan.github.io/mbar/en/permissions.html">
+<link rel="alternate" hreflang="ja" href="https://reid-tan.github.io/mbar/ja/permissions.html">
+<link rel="alternate" hreflang="ko" href="https://reid-tan.github.io/mbar/ko/permissions.html">
+<link rel="alternate" hreflang="de" href="https://reid-tan.github.io/mbar/de/permissions.html">
+<link rel="alternate" hreflang="fr" href="https://reid-tan.github.io/mbar/fr/permissions.html">
+<link rel="alternate" hreflang="es" href="https://reid-tan.github.io/mbar/es/permissions.html">
+<link rel="alternate" hreflang="it" href="https://reid-tan.github.io/mbar/it/permissions.html">
+<link rel="alternate" hreflang="pt-BR" href="https://reid-tan.github.io/mbar/pt-BR/permissions.html">
+<link rel="alternate" hreflang="nl" href="https://reid-tan.github.io/mbar/nl/permissions.html">
+<link rel="alternate" hreflang="sv" href="https://reid-tan.github.io/mbar/sv/permissions.html">
+<link rel="alternate" hreflang="pl" href="https://reid-tan.github.io/mbar/pl/permissions.html">
+<link rel="alternate" hreflang="cs" href="https://reid-tan.github.io/mbar/cs/permissions.html">
+<link rel="alternate" hreflang="ru" href="https://reid-tan.github.io/mbar/ru/permissions.html">
+<link rel="alternate" hreflang="x-default" href="https://reid-tan.github.io/mbar/permissions.html">
+</head>
+<body>
+<!-- 由 mBar 主仓库 Design/Site/build.py 生成，不要直接改这个文件 -->
+<header>
+  <details class="lang">
+    <summary aria-label="Language">🌐 Español</summary>
+    <div class="menu-list"><a href="../zh-Hans/permissions.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="../zh-Hant/permissions.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="../en/permissions.html" lang="en" hreflang="en">English</a><a href="../ja/permissions.html" lang="ja" hreflang="ja">日本語</a><a href="../ko/permissions.html" lang="ko" hreflang="ko">한국어</a><a href="../de/permissions.html" lang="de" hreflang="de">Deutsch</a><a href="../fr/permissions.html" lang="fr" hreflang="fr">Français</a><a href="../es/permissions.html" lang="es" hreflang="es" aria-current="page">Español</a><a href="../it/permissions.html" lang="it" hreflang="it">Italiano</a><a href="../pt-BR/permissions.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="../nl/permissions.html" lang="nl" hreflang="nl">Nederlands</a><a href="../sv/permissions.html" lang="sv" hreflang="sv">Svenska</a><a href="../pl/permissions.html" lang="pl" hreflang="pl">Polski</a><a href="../cs/permissions.html" lang="cs" hreflang="cs">Čeština</a><a href="../ru/permissions.html" lang="ru" hreflang="ru">Русский</a></div>
+  </details>
+  <img src="../appicon.png" alt="mBar">
+  <h1>Configurar los permisos</h1>
+  <p>El modo avanzado necesita dos permisos. Tardarás alrededor de un minuto.</p>
+  <nav>
+    <a href="#start">Empezar</a>
+    <a href="#ax">Accesibilidad</a>
+    <a href="#sr">Grabación de pantalla</a>
+    <a href="#faq">Preguntas frecuentes</a>
+    <a href="../index.html">Soporte</a>
+  </nav>
+</header>
+
+<main>
+<section id="before">
+  <h2>Antes de empezar</h2>
+  <ul>
+    <li>Solo el <b class="ui">Modo avanzado</b> necesita permisos, y está disponible de macOS 15 a macOS 26. El <b class="ui">Modo normal</b> no necesita ningún permiso, así que, si lo usas, puedes saltarte esta guía.</li>
+    <li>Son dos: <b class="ui">Accesibilidad</b> y <b class="ui">Grabación de pantalla y del audio del sistema</b> (en mBar se llama <b class="ui">Grabación de pantalla</b>).</li>
+    <li>Cuando eliges el modo avanzado, mBar <strong>los solicita uno tras otro</strong>. Cada vez, macOS muestra un aviso y abre la sección correspondiente de Ajustes del Sistema. Solo tienes que <strong>activar el interruptor de mBar</strong>.</li>
+  </ul>
+  <div class="uses">
+    <div><strong>Accesibilidad</strong><span>Cuando haces clic en un icono del panel, mBar lo lleva un momento a la barra de menús y abre su menú (igual que arrastrarlo con la tecla Comando pulsada y hacer clic). También hace falta para usar el panel con el teclado, VoiceOver o Control por voz.</span></div>
+    <div><strong>Grabación de pantalla y del audio del sistema</strong><span>Captura los iconos ocultos de la barra de menús para mostrarlos en el panel. En macOS 26, mBar también lo necesita para saber qué iconos hay en la barra de menús. No se graba ningún audio.</span></div>
+  </div>
+  <p class="muted">mBar no se conecta a internet. Las capturas solo se mantienen en la memoria para mostrar el panel; nunca se guardan en el disco ni se envían a ningún sitio.</p>
+</section>
+
+<section id="start">
+  <h2><span class="num">1</span>Elegir el modo avanzado</h2>
+  <p>Haz clic con el botón derecho en el icono de mBar de la barra de menús y elige <b class="ui">Modo avanzado</b> (o, en la página <b class="ui">General</b> de la ventana principal, cambia <b class="ui">Modo</b> a <b class="ui">Modo avanzado</b>). Si faltan permisos, mBar abre la página <b class="ui">Permisos</b> de la ventana principal y empieza enseguida por <b class="ui">Accesibilidad</b>. Sigue en el paso 2.</p>
+  <figure>
+    <div class="stage" aria-hidden="true">
+      <div class="popmenu">
+        <div class="mi">Mostrar iconos ocultos<span class="sc">⌃⌥B</span></div>
+        <div class="sep"></div>
+        <div class="mi">Modo normal</div>
+        <div class="mi on hl">Modo avanzado</div>
+        <div class="sep"></div>
+        <div class="mi">Abrir ventana principal…</div>
+        <div class="mi">Salir de mBar</div>
+      </div>
+      <div class="arrow">
+        <svg width="64" height="24" viewBox="0 0 64 24"><path d="M2 12h56M50 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="6 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <div class="pane">
+        <div class="h"><span>Permisos</span><span class="link">Guía paso a paso ↗</span></div>
+        <div class="pcard"><span class="name">Accesibilidad<span class="pill">● No concedido</span></span><span class="mini primary ring">Conceder…</span><span class="mini">Restablecer</span></div>
+        <div class="pcard"><span class="name">Grabación de pantalla<span class="pill">● No concedido</span></span><span class="mini primary">Conceder…</span><span class="mini">Restablecer</span></div>
+      </div>
+    </div>
+    <figcaption>Ilustración: elige “Modo avanzado” en el menú y mBar abrirá la página “Permisos”</figcaption>
+  </figure>
+  <p class="muted">Para concederlos tú más adelante: haz clic con el botón derecho en el icono de mBar → “Abrir ventana principal…” → “Permisos” en la barra lateral y, después, haz clic en “Conceder…” junto al permiso que quieras conceder. “Guía paso a paso”, en la página “Permisos”, abre esta guía.</p>
+</section>
+
+<section id="ax">
+  <h2><span class="num">2</span>Activar Accesibilidad</h2>
+  <ol class="steps">
+    <li>macOS muestra un aviso (el texto cambia un poco según la versión). Haz clic en <b class="ui">Abrir Ajustes del Sistema</b>.</li>
+    <li>Ajustes del Sistema se abre en “Privacidad y seguridad › Accesibilidad” y mBar ya está en la lista. Activa <strong>el interruptor</strong> que tiene al lado.</li>
+    <li>Si macOS te pide que lo confirmes, introduce tu contraseña de inicio de sesión o usa Touch ID.</li>
+  </ol>
+  <figure>
+    <div class="stage" aria-hidden="true">
+      <div class="dialog">
+        <img src="../appicon.png" alt="">
+        <strong>“mBar” quiere controlar este ordenador mediante las funciones de accesibilidad.</strong>
+        <p>Da acceso a esta aplicación en los ajustes de privacidad y seguridad de Ajustes del Sistema.</p>
+        <div class="btns"><span class="btn">Denegar</span><span class="btn primary">Abrir Ajustes del Sistema</span></div>
+      </div>
+      <div class="arrow">
+        <svg width="64" height="24" viewBox="0 0 64 24"><path d="M2 12h56M50 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="6 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Activar
+      </div>
+      <div class="win">
+        <div class="bar"><i></i><i></i><i></i><span>Accesibilidad</span></div>
+        <div class="body">
+          <p class="desc">Permitir que las apps siguientes controlen el ordenador.</p>
+          <div class="list">
+            <div class="row"><span class="ico"></span><span class="skel"></span><span class="switch on"></span></div>
+            <div class="row"><span class="ico"></span><span class="skel" style="max-width:90px"></span><span class="switch"></span></div>
+            <div class="row hl"><img class="ico" src="../appicon.png" alt=""><span class="name">mBar</span><span class="switch on"></span></div>
+          </div>
+          <div class="tools"><span>+</span><span>−</span></div>
+        </div>
+      </div>
+    </div>
+    <figcaption>Ilustración: haz clic en “Abrir Ajustes del Sistema” y activa el interruptor de mBar en la lista</figcaption>
+  </figure>
+  <p class="ok">En cuanto lo actives, la ventana de ayuda de mBar mostrará “✅ Permiso de “Accesibilidad” concedido” y, unos 1,5 segundos después, pasará a <b class="ui">Grabación de pantalla</b> (paso 3).</p>
+  <p class="note"><strong>¿mBar no aparece en la lista?</strong> Arrastra el icono de mBar desde la ventana de ayuda hasta la lista, o haz clic en <kbd>+</kbd> debajo de la lista, selecciona mBar en Aplicaciones y haz clic en Abrir. Después, activa su interruptor.</p>
+
+  <h3 id="helper">La ventana de ayuda junto a Ajustes del Sistema</h3>
+  <p>Para cada permiso, mBar muestra una pequeña ventana junto a Ajustes del Sistema que te indica qué hacer. Se actualiza sola cuando concedes el permiso y te lleva al siguiente. Si la cierras, haz clic en “Conceder…” en la página “Permisos” para que vuelva a aparecer.</p>
+  <figure>
+    <div class="stage" aria-hidden="true">
+      <div class="gpanel">
+        <div class="gp-title">Conceder el permiso de “Accesibilidad”</div>
+        <div class="gp-steps">
+          <p>1. Busca mBar en la lista de Ajustes del Sistema y activa su interruptor.</p>
+          <p>2. Si mBar no aparece en la lista, arrastra a ella el icono de abajo.</p>
+          <p>3. Si el interruptor está activado pero sigue apareciendo como no concedido: selecciona mBar, haz clic en “−” para eliminarlo y vuelve a arrastrar el icono; o haz clic en “Restablecer permiso” y vuelve a concederlo.</p>
+          <p class="link">Guía paso a paso ↗</p>
+        </div>
+        <div class="gp-drag"><img src="../appicon.png" alt=""><span class="tag">A</span>Arrastra</div>
+        <div class="gp-status"><span class="tag">B</span>⏳ Esperando… (se actualiza automáticamente al conceder el permiso)</div>
+        <div class="gp-btns"><span class="mini"><span class="tag">C</span>Volver a abrir Ajustes del Sistema</span><span class="mini"><span class="tag">D</span>Restablecer permiso</span><span class="grow"></span><span class="mini">Aceptar</span></div>
+      </div>
+    </div>
+    <figcaption>Ilustración: la ventana de ayuda de mBar</figcaption>
+  </figure>
+  <ul class="parts">
+    <li><span class="tag">A</span>Si mBar no aparece en la lista, arrastra este icono a la lista de Ajustes del Sistema.</li>
+    <li><span class="tag">B</span>Estado del permiso. Cambia solo a ✅ en cuanto activas el interruptor; no hace falta actualizar.</li>
+    <li><span class="tag">C</span>Vuelve a llevar Ajustes del Sistema a la sección correcta si lo has cerrado o has ido a otra parte.</li>
+    <li><span class="tag">D</span>Si el interruptor está activado pero no surte efecto, borra el registro del permiso de mBar para que puedas volver a activar el interruptor.</li>
+  </ul>
+</section>
+
+<section id="sr">
+  <h2><span class="num">3</span>Activar Grabación de pantalla y del audio del sistema</h2>
+  <ol class="steps">
+    <li>Después de Accesibilidad, mBar solicita este permiso. macOS muestra el aviso “mBar quiere grabar la pantalla y el audio de este ordenador.” Haz clic en <b class="ui">Abrir Ajustes del Sistema</b>. (Si no ocurre nada, haz clic en “Conceder…” junto a “Grabación de pantalla” en la página “Permisos”).</li>
+    <li>Ajustes del Sistema se abre en “Privacidad y seguridad › Grabación de pantalla y del audio del sistema”. Busca mBar en la sección superior, <b class="ui">Grabación de pantalla y del audio del sistema</b>, y activa su interruptor (no hace falta tocar la sección <b class="ui">Solo grabación del audio del sistema</b>, que está debajo). Si mBar no aparece en la lista, arrastra a ella el icono de la ventana de ayuda, como en el paso 2.</li>
+    <li>Cuando macOS muestre “Es posible que mBar no pueda grabar los contenidos de tu pantalla hasta que salgas de la app”, haz clic en <b class="ui">Salir y volver a abrir</b>.</li>
+  </ol>
+  <figure>
+    <div class="stage" aria-hidden="true">
+      <div class="win">
+        <div class="bar"><i></i><i></i><i></i><span>Grabación de pantalla y del audio del sistema</span></div>
+        <div class="body">
+          <p class="group">Grabación de pantalla y del audio del sistema</p>
+          <div class="list">
+            <div class="row"><span class="ico"></span><span class="skel"></span><span class="switch"></span></div>
+            <div class="row hl"><img class="ico" src="../appicon.png" alt=""><span class="name">mBar</span><span class="switch on"></span></div>
+          </div>
+          <p class="group dim">Solo grabación del audio del sistema</p>
+          <div class="list"><div class="row"><span class="ico"></span><span class="skel"></span><span class="switch"></span></div></div>
+        </div>
+      </div>
+      <div class="arrow">
+        <svg width="64" height="24" viewBox="0 0 64 24"><path d="M2 12h56M50 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="6 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <div class="dialog">
+        <img src="../appicon.png" alt="">
+        <strong>Es posible que mBar no pueda grabar los contenidos de tu pantalla hasta que salgas de la app</strong>
+        <p>Puedes salir de mBar ahora o hacerlo cuando quieras más adelante.</p>
+        <div class="btns"><span class="btn">Más tarde</span><span class="btn primary">Salir y volver a abrir</span></div>
+      </div>
+    </div>
+    <figcaption>Ilustración: activa mBar en la sección superior y haz clic en “Salir y volver a abrir”</figcaption>
+  </figure>
+  <p class="muted">¿Has hecho clic en “Más tarde”? No pasa nada: la ventana de ayuda muestra un botón “Reiniciar mBar”. Si mBar no se vuelve a abrir solo, ábrelo desde Aplicaciones.</p>
+</section>
+
+<section id="done">
+  <h2><span class="num">4</span>Comprobar que funciona</h2>
+  <ul>
+    <li>En la parte superior de la página “Permisos” aparece <b class="ui">Todos los permisos concedidos</b>.</li>
+    <li>Para asegurarte, haz clic en <b class="ui">Comprobar permisos</b> en la página “Permisos”. mBar lee de verdad los iconos de la barra de menús, hace una captura y te indica si cada permiso funciona realmente.</li>
+    <li>Haz clic en el icono de mBar de la barra de menús (o pulsa Control + Opción + B). Debajo de la barra de menús aparece una fila de iconos ocultos; haz clic en uno para abrir su menú. ¡Listo!</li>
+  </ul>
+  <figure>
+    <div class="stage" aria-hidden="true">
+      <div class="mbshot">
+        <div class="menubar"><i></i><i></i><img src="../appicon.png" alt=""><i></i><i></i><i></i></div>
+        <div class="panel"><i class="sel"></i><i></i><i></i><i></i><i></i></div>
+      </div>
+    </div>
+    <figcaption>Ilustración: haz clic en el icono de mBar y los iconos ocultos aparecen debajo de la barra de menús</figcaption>
+  </figure>
+</section>
+
+<section id="manual">
+  <h2>Abrir Ajustes del Sistema manualmente</h2>
+  <p>¿Has cerrado el aviso y la ventana de ayuda? Vuelve a hacer clic en “Conceder…” en la página “Permisos” o sigue esta ruta:</p>
+  <p class="path">Menú Apple › Ajustes del Sistema… › Privacidad y seguridad › Accesibilidad</p>
+  <p class="path">Menú Apple › Ajustes del Sistema… › Privacidad y seguridad › Grabación de pantalla y del audio del sistema</p>
+  <p class="muted">“Privacidad y seguridad” está hacia el final de la barra lateral de Ajustes del Sistema.</p>
+</section>
+
+<section id="faq" class="faq">
+  <h2>Preguntas frecuentes</h2>
+  <details><summary>El interruptor está activado, pero mBar sigue mostrando “No concedido” o “Concedido pero no funciona”.</summary><p>Normalmente, después de reinstalar o actualizar mBar queda un registro antiguo del permiso. En Ajustes del Sistema, selecciona mBar en la lista y haz clic en <kbd>−</kbd> para eliminarlo; después, vuelve a arrastrar mBar a la lista y activa su interruptor. También puedes hacer clic en “Restablecer” junto a ese permiso en la página “Permisos” de mBar y volver a concederlo como se explica arriba.</p></details>
+  <details><summary>El panel muestra iconos de apps (macOS 15) o, al hacer clic en el icono de mBar, se abre la página “Permisos” (macOS 26).</summary><p>La grabación de pantalla aún no está activa. En macOS 26, mBar la necesita para saber qué iconos hay en la barra de menús, así que sin ella el panel no se abre. Comprueba que el interruptor de mBar en “Grabación de pantalla y del audio del sistema” está activado y, después, sal de mBar y vuelve a abrirlo. (Al hacer clic en “Comprobar permisos” en la página “Permisos”, también aparece un botón “Reiniciar mBar”).</p></details>
+  <details><summary>Al hacer clic en el icono de mBar se abre la página “Permisos” en lugar del panel.</summary><p>Aún no se ha concedido <b class="ui">Accesibilidad</b> (en macOS 26 también puede deberse a la grabación de pantalla; consulta la pregunta anterior). Haz clic en “Conceder…” junto a <b class="ui">Accesibilidad</b> y activa el interruptor como en el paso 2.</p></details>
+  <details><summary>He hecho clic en “Denegar” en el aviso.</summary><p>No pasa nada. mBar ya está en la lista, pero con el interruptor desactivado. Haz clic en “Conceder…” en la página “Permisos” para abrir Ajustes del Sistema y activa tú el interruptor de mBar. Normalmente, macOS no vuelve a mostrar el aviso.</p></details>
+  <details><summary>Al cabo de un tiempo, macOS vuelve a preguntar si mBar puede seguir grabando la pantalla.</summary><p>A partir de macOS 15, macOS vuelve a preguntar de vez en cuando por las apps que pueden grabar la pantalla. Si quieres seguir usando el modo avanzado, elige seguir permitiéndolo.</p></details>
+  <details><summary>¿Qué hace mBar con estos permisos?</summary><p>Solo los usa para saber dónde están los iconos de la barra de menús, capturar su aspecto y mover y abrir el icono que eliges en el panel. mBar no se conecta a internet, no lee el contenido de las ventanas, no registra lo que escribes con el teclado y nunca guarda ni envía las capturas.</p></details>
+  <details><summary>¿Cómo retiro los permisos?</summary><p>Haz clic con el botón derecho en el icono de mBar y vuelve al <b class="ui">Modo normal</b> (que no necesita permisos). Después, desactiva los interruptores de mBar en Ajustes del Sistema, o selecciona mBar y haz clic en <kbd>−</kbd>.</p></details>
+  <details><summary>No encuentro el modo avanzado en macOS 27.</summary><p>A partir de macOS 27, macOS gestiona por sí mismo los iconos de la barra de menús. En esas versiones, mBar no ofrece el modo avanzado ni solicita estos permisos.</p></details>
+  <details open><summary>¿Sigue sin funcionar?</summary><p>Escribe a <a href="mailto:345499860@qq.com">345499860@qq.com</a> e indica tu versión de macOS y tu versión de mBar, con una captura de pantalla de la página “Permisos”. Te responderemos lo antes posible.</p></details>
+</section>
+</main>
+
+<footer>
+  © 2026 Hangzhou Yimi Cultural and Creative Co., Ltd. · <a href="../index.html">Soporte</a> · <a href="../privacy.html">Política de privacidad</a>
+  <div class="langs"><a href="../zh-Hans/permissions.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a> <a href="../zh-Hant/permissions.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a> <a href="../en/permissions.html" lang="en" hreflang="en">English</a> <a href="../ja/permissions.html" lang="ja" hreflang="ja">日本語</a> <a href="../ko/permissions.html" lang="ko" hreflang="ko">한국어</a> <a href="../de/permissions.html" lang="de" hreflang="de">Deutsch</a> <a href="../fr/permissions.html" lang="fr" hreflang="fr">Français</a> <a href="../it/permissions.html" lang="it" hreflang="it">Italiano</a> <a href="../pt-BR/permissions.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a> <a href="../nl/permissions.html" lang="nl" hreflang="nl">Nederlands</a> <a href="../sv/permissions.html" lang="sv" hreflang="sv">Svenska</a> <a href="../pl/permissions.html" lang="pl" hreflang="pl">Polski</a> <a href="../cs/permissions.html" lang="cs" hreflang="cs">Čeština</a> <a href="../ru/permissions.html" lang="ru" hreflang="ru">Русский</a></div>
+</footer>
+</body>
+</html>

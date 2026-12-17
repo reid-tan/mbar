@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guida alle autorizzazioni di mBar</title>
+<meta name="description" content="Passo dopo passo: attiva Accessibilità e Registrazione schermo e audio di sistema per mBar e sblocca la modalità avanzata.">
+<link rel="icon" href="../appicon.png">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../guide.css">
+<link rel="alternate" hreflang="zh-Hans" href="https://reid-tan.github.io/mbar/zh-Hans/permissions.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://reid-tan.github.io/mbar/zh-Hant/permissions.html">
+<link rel="alternate" hreflang="en" href="https://reid-tan.github.io/mbar/en/permissions.html">
+<link rel="alternate" hreflang="ja" href="https://reid-tan.github.io/mbar/ja/permissions.html">
+<link rel="alternate" hreflang="ko" href="https://reid-tan.github.io/mbar/ko/permissions.html">
+<link rel="alternate" hreflang="de" href="https://reid-tan.github.io/mbar/de/permissions.html">
+<link rel="alternate" hreflang="fr" href="https://reid-tan.github.io/mbar/fr/permissions.html">
+<link rel="alternate" hreflang="es" href="https://reid-tan.github.io/mbar/es/permissions.html">
+<link rel="alternate" hreflang="it" href="https://reid-tan.github.io/mbar/it/permissions.html">
+<link rel="alternate" hreflang="pt-BR" href="https://reid-tan.github.io/mbar/pt-BR/permissions.html">
+<link rel="alternate" hreflang="nl" href="https://reid-tan.github.io/mbar/nl/permissions.html">
+<link rel="alternate" hreflang="sv" href="https://reid-tan.github.io/mbar/sv/permissions.html">
+<link rel="alternate" hreflang="pl" href="https://reid-tan.github.io/mbar/pl/permissions.html">
+<link rel="alternate" hreflang="cs" href="https://reid-tan.github.io/mbar/cs/permissions.html">
+<link rel="alternate" hreflang="ru" href="https://reid-tan.github.io/mbar/ru/permissions.html">
+<link rel="alternate" hreflang="x-default" href="https://reid-tan.github.io/mbar/permissions.html">
+</head>
+<body>
+<!-- 由 mBar 主仓库 Design/Site/build.py 生成，不要直接改这个文件 -->
+<header>
+  <details class="lang">
+    <summary aria-label="Language">🌐 Italiano</summary>
+    <div class="menu-list"><a href="../zh-Hans/permissions.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="../zh-Hant/permissions.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="../en/permissions.html" lang="en" hreflang="en">English</a><a href="../ja/permissions.html" lang="ja" hreflang="ja">日本語</a><a href="../ko/permissions.html" lang="ko" hreflang="ko">한국어</a><a href="../de/permissions.html" lang="de" hreflang="de">Deutsch</a><a href="../fr/permissions.html" lang="fr" hreflang="fr">Français</a><a href="../es/permissions.html" lang="es" hreflang="es">Español</a><a href="../it/permissions.html" lang="it" hreflang="it" aria-current="page">Italiano</a><a href="../pt-BR/permissions.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="../nl/permissions.html" lang="nl" hreflang="nl">Nederlands</a><a href="../sv/permissions.html" lang="sv" hreflang="sv">Svenska</a><a href="../pl/permissions.html" lang="pl" hreflang="pl">Polski</a><a href="../cs/permissions.html" lang="cs" hreflang="cs">Čeština</a><a href="../ru/permissions.html" lang="ru" hreflang="ru">Русский</a></div>
+  </details>
+  <img src="../appicon.png" alt="mBar">
+  <h1>Guida alle autorizzazioni</h1>
+  <p>La modalità avanzata richiede due autorizzazioni. Basta circa un minuto.</p>
+  <nav>
+    <a href="#start">Inizia</a>
+    <a href="#ax">Accessibilità</a>
+    <a href="#sr">Registrazione schermo</a>
+    <a href="#faq">FAQ</a>
+    <a href="../index.html">Supporto</a>
+  </nav>
+</header>
+
+<main>
+<section id="before">
+  <h2>Prima di iniziare</h2>
+  <ul>
+    <li>Solo la <b class="ui">Modalità avanzata</b> richiede autorizzazioni ed è disponibile da macOS 15 a macOS 26. La <b class="ui">Modalità normale</b> non ne richiede nessuna: se usi quella, puoi saltare questa guida.</li>
+    <li>Sono due: <b class="ui">Accessibilità</b> e <b class="ui">Registrazione schermo e audio di sistema</b> (in mBar si chiama <b class="ui">Registrazione schermo</b>).</li>
+    <li>Quando scegli la modalità avanzata, mBar <strong>le richiede una dopo l’altra</strong>. Ogni volta macOS mostra una richiesta e apre la pagina giusta di Impostazioni di Sistema. Tu devi solo <strong>attivare l’interruttore di mBar</strong>.</li>
+  </ul>
+  <div class="uses">
+    <div><strong>Accessibilità</strong><span>Quando fai clic su un’icona nel pannello, mBar la sposta per un attimo nella barra dei menu e ne apre il menu (come un trascinamento con il tasto Comando seguito da un clic). Serve anche per usare il pannello con la tastiera, VoiceOver o Controllo vocale.</span></div>
+    <div><strong>Registrazione schermo e audio di sistema</strong><span>Acquisisce le icone nascoste della barra dei menu per mostrarle nel pannello. Su macOS 26 serve a mBar anche per capire quali icone ci sono nella barra dei menu. L’audio non viene registrato.</span></div>
+  </div>
+  <p class="muted">mBar non si connette a Internet. Le immagini acquisite restano solo in memoria per disegnare il pannello: non vengono mai salvate su disco né inviate altrove.</p>
+</section>
+
+<section id="start">
+  <h2><span class="num">1</span>Scegli la modalità avanzata</h2>
+  <p>Fai clic con il tasto destro sull’icona di mBar nella barra dei menu e scegli <b class="ui">Modalità avanzata</b> (oppure, nella pagina <b class="ui">Generali</b> della finestra principale, imposta <b class="ui">Modalità</b> su <b class="ui">Modalità avanzata</b>). Se mancano delle autorizzazioni, mBar apre la pagina <b class="ui">Autorizzazioni</b> della finestra principale e inizia subito con <b class="ui">Accessibilità</b>. Continua con il passaggio 2.</p>
+  <figure>
+    <div class="stage" aria-hidden="true">
+      <div class="popmenu">
+        <div class="mi">Mostra icone nascoste<span class="sc">⌃⌥B</span></div>
+        <div class="sep"></div>
+        <div class="mi">Modalità normale</div>
+        <div class="mi on hl">Modalità avanzata</div>
+        <div class="sep"></div>
+        <div class="mi">Apri finestra principale…</div>
+        <div class="mi">Esci da mBar</div>
+      </div>
+      <div class="arrow">
+        <svg width="64" height="24" viewBox="0 0 64 24"><path d="M2 12h56M50 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="6 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <div class="pane">
+        <div class="h"><span>Autorizzazioni</span><span class="link">Guida passo passo ↗</span></div>
+        <div class="pcard"><span class="name">Accessibilità<span class="pill">● Non concessa</span></span><span class="mini primary ring">Concedi…</span><span class="mini">Ripristina</span></div>
+        <div class="pcard"><span class="name">Registrazione schermo<span class="pill">● Non concessa</span></span><span class="mini primary">Concedi…</span><span class="mini">Ripristina</span></div>
+      </div>
+    </div>
+    <figcaption>Illustrazione: scegli Modalità avanzata nel menu e mBar apre la pagina Autorizzazioni</figcaption>
+  </figure>
+  <p class="muted">Per concederle tu in seguito: fai clic con il tasto destro sull’icona di mBar → “Apri finestra principale…” → “Autorizzazioni” nella barra laterale, poi fai clic su “Concedi…” accanto a un’autorizzazione. “Guida passo passo” nella pagina Autorizzazioni apre questa guida.</p>
+</section>
+
+<section id="ax">
+  <h2><span class="num">2</span>Attiva Accessibilità</h2>
+  <ol class="steps">
+    <li>macOS mostra una richiesta (il testo cambia un po’ a seconda della versione). Fai clic su <b class="ui">Apri Impostazioni di Sistema</b>.</li>
+    <li>Impostazioni di Sistema si apre su “Privacy e sicurezza › Accessibilità” e mBar è già nell’elenco. Attiva <strong>l’interruttore</strong> accanto a mBar.</li>
+    <li>Se macOS chiede una conferma, inserisci la password di login o usa Touch ID.</li>
+  </ol>
+  <figure>
+    <div class="stage" aria-hidden="true">
+      <div class="dialog">
+        <img src="../appicon.png" alt="">
+        <strong>“mBar” vorrebbe controllare questo computer utilizzando le funzionalità di accessibilità.</strong>
+        <p>Consenti l’accesso a questa applicazione tramite le impostazioni “Privacy e sicurezza” in Impostazioni di Sistema.</p>
+        <div class="btns"><span class="btn">Non consentire</span><span class="btn primary">Apri Impostazioni di Sistema</span></div>
+      </div>
+      <div class="arrow">
+        <svg width="64" height="24" viewBox="0 0 64 24"><path d="M2 12h56M50 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="6 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Attiva
+      </div>
+      <div class="win">
+        <div class="bar"><i></i><i></i><i></i><span>Accessibilità</span></div>
+        <div class="body">
+          <p class="desc">Consenti alle applicazioni sotto di controllare il computer.</p>
+          <div class="list">
+            <div class="row"><span class="ico"></span><span class="skel"></span><span class="switch on"></span></div>
+            <div class="row"><span class="ico"></span><span class="skel" style="max-width:90px"></span><span class="switch"></span></div>
+            <div class="row hl"><img class="ico" src="../appicon.png" alt=""><span class="name">mBar</span><span class="switch on"></span></div>
+          </div>
+          <div class="tools"><span>+</span><span>−</span></div>
+        </div>
+      </div>
+    </div>
+    <figcaption>Illustrazione: fai clic su “Apri Impostazioni di Sistema”, poi attiva l’interruttore di mBar nell’elenco</figcaption>
+  </figure>
+  <p class="ok">Quando l’interruttore è attivo, la finestra delle istruzioni di mBar mostra ✅ Autorizzazione “Accessibilità” concessa e dopo circa 1,5 secondi passa a <b class="ui">Registrazione schermo</b> (passaggio 3).</p>
+  <p class="note"><strong>mBar non è nell’elenco?</strong> Trascina l’icona di mBar dalla finestra delle istruzioni nell’elenco, oppure fai clic su <kbd>+</kbd> sotto l’elenco, seleziona mBar in Applicazioni e fai clic su Apri. Poi attiva il suo interruttore.</p>
+
+  <h3 id="helper">La finestra delle istruzioni accanto a Impostazioni di Sistema</h3>
+  <p>Per ogni autorizzazione, mBar mostra una piccola finestra accanto a Impostazioni di Sistema che ti dice cosa fare. Si aggiorna da sola quando l’autorizzazione viene concessa e poi ti porta alla successiva. Se la chiudi, fai clic su “Concedi…” nella pagina Autorizzazioni per farla ricomparire.</p>
+  <figure>
+    <div class="stage" aria-hidden="true">
+      <div class="gpanel">
+        <div class="gp-title">Concedi l’autorizzazione “Accessibilità”</div>
+        <div class="gp-steps">
+          <p>1. Trova mBar nell’elenco di Impostazioni di Sistema e attiva il relativo interruttore.</p>
+          <p>2. Se mBar non è nell’elenco, trascina l’icona qui sotto nell’elenco.</p>
+          <p>3. Se l’interruttore è attivo ma l’autorizzazione risulta ancora non concessa: seleziona mBar, fai clic su “−” per rimuoverlo e trascina di nuovo l’icona; oppure fai clic su “Ripristina autorizzazione” e concedila di nuovo.</p>
+          <p class="link">Guida passo passo ↗</p>
+        </div>
+        <div class="gp-drag"><img src="../appicon.png" alt=""><span class="tag">A</span>Trascina</div>
+        <div class="gp-status"><span class="tag">B</span>⏳ In attesa… (si aggiorna automaticamente dopo la concessione)</div>
+        <div class="gp-btns"><span class="mini"><span class="tag">C</span>Riapri Impostazioni di Sistema</span><span class="mini"><span class="tag">D</span>Ripristina autorizzazione</span><span class="grow"></span><span class="mini">Fine</span></div>
+      </div>
+    </div>
+    <figcaption>Illustrazione: la finestra delle istruzioni di mBar</figcaption>
+  </figure>
+  <ul class="parts">
+    <li><span class="tag">A</span>Se mBar non è nell’elenco, trascina questa icona nell’elenco di Impostazioni di Sistema.</li>
+    <li><span class="tag">B</span>Stato dell’autorizzazione. Diventa ✅ da solo quando attivi l’interruttore: non serve aggiornare.</li>
+    <li><span class="tag">C</span>Riapre la pagina giusta di Impostazioni di Sistema se l’hai chiusa o ne hai aperta un’altra.</li>
+    <li><span class="tag">D</span>Se l’interruttore è attivo ma non ha effetto, cancella il registro dell’autorizzazione di mBar, così puoi riattivare l’interruttore.</li>
+  </ul>
+</section>
+
+<section id="sr">
+  <h2><span class="num">3</span>Attiva Registrazione schermo e audio di sistema</h2>
+  <ol class="steps">
+    <li>Dopo Accessibilità, mBar richiede questa autorizzazione. macOS mostra il messaggio: “mBar” vorrebbe registrare lo schermo e l’audio del computer. Fai clic su <b class="ui">Apri Impostazioni di Sistema</b>. (Se non succede nulla, fai clic su “Concedi…” accanto a “Registrazione schermo” nella pagina Autorizzazioni.)</li>
+    <li>Impostazioni di Sistema si apre su “Privacy e sicurezza › Registrazione schermo e audio di sistema”. Trova mBar nella sezione <b class="ui">Registrazione schermo e audio di sistema</b> in alto e attiva il suo interruttore (ignora <b class="ui">Solo registrazione audio di sistema</b> più in basso). Se mBar non è nell’elenco, trascinaci l’icona dalla finestra delle istruzioni, come nel passaggio 2.</li>
+    <li>macOS avvisa: “Finché non esci da “mBar”, l’app potrebbe non essere in grado di registrare i contenuti dello schermo.” Fai clic su <b class="ui">Esci e riapri</b>.</li>
+  </ol>
+  <figure>
+    <div class="stage" aria-hidden="true">
+      <div class="win">
+        <div class="bar"><i></i><i></i><i></i><span>Registrazione schermo e audio di sistema</span></div>
+        <div class="body">
+          <p class="group">Registrazione schermo e audio di sistema</p>
+          <div class="list">
+            <div class="row"><span class="ico"></span><span class="skel"></span><span class="switch"></span></div>
+            <div class="row hl"><img class="ico" src="../appicon.png" alt=""><span class="name">mBar</span><span class="switch on"></span></div>
+          </div>
+          <p class="group dim">Solo registrazione audio di sistema</p>
+          <div class="list"><div class="row"><span class="ico"></span><span class="skel"></span><span class="switch"></span></div></div>
+        </div>
+      </div>
+      <div class="arrow">
+        <svg width="64" height="24" viewBox="0 0 64 24"><path d="M2 12h56M50 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="6 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <div class="dialog">
+        <img src="../appicon.png" alt="">
+        <strong>Finché non esci da “mBar”, l’app potrebbe non essere in grado di registrare i contenuti dello schermo.</strong>
+        <p>Puoi scegliere di uscire da “mBar” adesso o farlo manualmente più tardi.</p>
+        <div class="btns"><span class="btn">Più tardi</span><span class="btn primary">Esci e riapri</span></div>
+      </div>
+    </div>
+    <figcaption>Illustrazione: attiva mBar nella sezione in alto, poi fai clic su “Esci e riapri”</figcaption>
+  </figure>
+  <p class="muted">Hai fatto clic su “Più tardi”? Nessun problema: la finestra delle istruzioni mostra il pulsante “Riavvia mBar”. Se mBar non si riapre da solo, aprilo dalla cartella Applicazioni.</p>
+</section>
+
+<section id="done">
+  <h2><span class="num">4</span>Verifica che funzioni</h2>
+  <ul>
+    <li>In cima alla pagina Autorizzazioni compare <b class="ui">Tutte le autorizzazioni concesse</b>.</li>
+    <li>Per un’ulteriore verifica, fai clic su <b class="ui">Verifica autorizzazioni</b> nella pagina Autorizzazioni. mBar legge le icone della barra dei menu e ne acquisisce un’immagine, poi ti dice se ogni autorizzazione funziona davvero.</li>
+    <li>Fai clic sull’icona di mBar nella barra dei menu (o premi Ctrl-Opzione-B). Sotto la barra dei menu compare una fila di icone nascoste: fai clic su una di esse per aprirne il menu. Ecco fatto.</li>
+  </ul>
+  <figure>
+    <div class="stage" aria-hidden="true">
+      <div class="mbshot">
+        <div class="menubar"><i></i><i></i><img src="../appicon.png" alt=""><i></i><i></i><i></i></div>
+        <div class="panel"><i class="sel"></i><i></i><i></i><i></i><i></i></div>
+      </div>
+    </div>
+    <figcaption>Illustrazione: fai clic sull’icona di mBar e le icone nascoste compaiono sotto la barra dei menu</figcaption>
+  </figure>
+</section>
+
+<section id="manual">
+  <h2>Apri Impostazioni di Sistema manualmente</h2>
+  <p>Hai chiuso la richiesta e la finestra delle istruzioni? Fai di nuovo clic su “Concedi…” nella pagina Autorizzazioni, oppure segui questo percorso:</p>
+  <p class="path">Menu Apple › Impostazioni di Sistema… › Privacy e sicurezza › Accessibilità</p>
+  <p class="path">Menu Apple › Impostazioni di Sistema… › Privacy e sicurezza › Registrazione schermo e audio di sistema</p>
+  <p class="muted">“Privacy e sicurezza” si trova verso il fondo della barra laterale di Impostazioni di Sistema.</p>
+</section>
+
+<section id="faq" class="faq">
+  <h2>Domande frequenti</h2>
+  <details><summary>L’interruttore è attivo, ma mBar indica ancora “Non concessa” o “Concessa ma non funziona”.</summary><p>Di solito, dopo aver reinstallato o aggiornato mBar, rimane un vecchio registro dell’autorizzazione. Seleziona mBar nell’elenco di Impostazioni di Sistema, fai clic su <kbd>−</kbd> per rimuoverlo, poi trascina di nuovo mBar nell’elenco e attiva il suo interruttore. Oppure fai clic su “Ripristina” accanto a quell’autorizzazione nella pagina Autorizzazioni di mBar e concedila di nuovo come descritto sopra.</p></details>
+  <details><summary>Il pannello mostra le icone delle app (macOS 15), oppure facendo clic sull’icona di mBar si apre la pagina Autorizzazioni (macOS 26).</summary><p>L’autorizzazione Registrazione schermo non è ancora attiva. Su macOS 26 mBar ne ha bisogno per capire quali icone ci sono nella barra dei menu, quindi senza di essa il pannello non si apre. Assicurati che l’interruttore di mBar in “Registrazione schermo e audio di sistema” sia attivo, poi esci da mBar e riaprilo. (Dopo aver fatto clic su “Verifica autorizzazioni” nella pagina Autorizzazioni compare anche il pulsante “Riavvia mBar”.)</p></details>
+  <details><summary>Facendo clic sull’icona di mBar si apre la pagina Autorizzazioni invece del pannello.</summary><p>L’autorizzazione <b class="ui">Accessibilità</b> non è ancora stata concessa (su macOS 26 può dipendere anche da Registrazione schermo: vedi la domanda precedente). Fai clic su “Concedi…” accanto ad <b class="ui">Accessibilità</b> e attiva l’interruttore come nel passaggio 2.</p></details>
+  <details><summary>Nella richiesta ho fatto clic su “Non consentire”.</summary><p>Nessun problema. mBar è già nell’elenco, ma con l’interruttore disattivato. Fai clic su “Concedi…” nella pagina Autorizzazioni per aprire Impostazioni di Sistema e attiva tu l’interruttore di mBar. Di solito macOS non mostra di nuovo la richiesta.</p></details>
+  <details><summary>Dopo un po’ di tempo, macOS chiede di nuovo se mBar può continuare a registrare lo schermo.</summary><p>A partire da macOS 15, macOS chiede periodicamente una nuova conferma per le app che possono registrare lo schermo. Se vuoi continuare a usare la modalità avanzata, scegli di consentirlo ancora.</p></details>
+  <details><summary>Cosa fa mBar con queste autorizzazioni?</summary><p>Le usa solo per leggere la posizione delle icone della barra dei menu, acquisirne l’aspetto e spostare e aprire l’icona che scegli nel pannello. mBar non si connette a Internet, non legge il contenuto delle finestre, non registra ciò che digiti e non salva né carica mai le immagini acquisite.</p></details>
+  <details><summary>Come revoco le autorizzazioni?</summary><p>Fai clic con il tasto destro sull’icona di mBar e passa alla <b class="ui">Modalità normale</b> (che non richiede autorizzazioni). Poi disattiva gli interruttori di mBar in Impostazioni di Sistema, oppure seleziona mBar e fai clic su <kbd>−</kbd>.</p></details>
+  <details><summary>Non trovo la modalità avanzata su macOS 27.</summary><p>A partire da macOS 27, macOS gestisce da solo le icone della barra dei menu. Su queste versioni mBar non offre la modalità avanzata e non richiede queste autorizzazioni.</p></details>
+  <details open><summary>Ancora problemi?</summary><p>Scrivi a <a href="mailto:345499860@qq.com">345499860@qq.com</a> indicando la versione di macOS e quella di mBar e allegando uno screenshot della pagina Autorizzazioni. Ti risponderemo il prima possibile.</p></details>
+</section>
+</main>
+
+<footer>
+  © 2026 Hangzhou Yimi Cultural and Creative Co., Ltd. · <a href="../index.html">Supporto</a> · <a href="../privacy.html">Informativa sulla privacy</a>
+  <div class="langs"><a href="../zh-Hans/permissions.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a> <a href="../zh-Hant/permissions.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a> <a href="../en/permissions.html" lang="en" hreflang="en">English</a> <a href="../ja/permissions.html" lang="ja" hreflang="ja">日本語</a> <a href="../ko/permissions.html" lang="ko" hreflang="ko">한국어</a> <a href="../de/permissions.html" lang="de" hreflang="de">Deutsch</a> <a href="../fr/permissions.html" lang="fr" hreflang="fr">Français</a> <a href="../es/permissions.html" lang="es" hreflang="es">Español</a> <a href="../pt-BR/permissions.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a> <a href="../nl/permissions.html" lang="nl" hreflang="nl">Nederlands</a> <a href="../sv/permissions.html" lang="sv" hreflang="sv">Svenska</a> <a href="../pl/permissions.html" lang="pl" hreflang="pl">Polski</a> <a href="../cs/permissions.html" lang="cs" hreflang="cs">Čeština</a> <a href="../ru/permissions.html" lang="ru" hreflang="ru">Русский</a></div>
+</footer>
+</body>
+</html>

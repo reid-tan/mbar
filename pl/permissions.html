@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mBar – konfiguracja uprawnień</title>
+<meta name="description" content="Krok po kroku: włącz dla mBar uprawnienia „Dostępność” oraz „Nagrywanie ekranu i dźwięku systemowego”, aby odblokować tryb zaawansowany.">
+<link rel="icon" href="../appicon.png">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../guide.css">
+<link rel="alternate" hreflang="zh-Hans" href="https://reid-tan.github.io/mbar/zh-Hans/permissions.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://reid-tan.github.io/mbar/zh-Hant/permissions.html">
+<link rel="alternate" hreflang="en" href="https://reid-tan.github.io/mbar/en/permissions.html">
+<link rel="alternate" hreflang="ja" href="https://reid-tan.github.io/mbar/ja/permissions.html">
+<link rel="alternate" hreflang="ko" href="https://reid-tan.github.io/mbar/ko/permissions.html">
+<link rel="alternate" hreflang="de" href="https://reid-tan.github.io/mbar/de/permissions.html">
+<link rel="alternate" hreflang="fr" href="https://reid-tan.github.io/mbar/fr/permissions.html">
+<link rel="alternate" hreflang="es" href="https://reid-tan.github.io/mbar/es/permissions.html">
+<link rel="alternate" hreflang="it" href="https://reid-tan.github.io/mbar/it/permissions.html">
+<link rel="alternate" hreflang="pt-BR" href="https://reid-tan.github.io/mbar/pt-BR/permissions.html">
+<link rel="alternate" hreflang="nl" href="https://reid-tan.github.io/mbar/nl/permissions.html">
+<link rel="alternate" hreflang="sv" href="https://reid-tan.github.io/mbar/sv/permissions.html">
+<link rel="alternate" hreflang="pl" href="https://reid-tan.github.io/mbar/pl/permissions.html">
+<link rel="alternate" hreflang="cs" href="https://reid-tan.github.io/mbar/cs/permissions.html">
+<link rel="alternate" hreflang="ru" href="https://reid-tan.github.io/mbar/ru/permissions.html">
+<link rel="alternate" hreflang="x-default" href="https://reid-tan.github.io/mbar/permissions.html">
+</head>
+<body>
+<!-- 由 mBar 主仓库 Design/Site/build.py 生成，不要直接改这个文件 -->
+<header>
+  <details class="lang">
+    <summary aria-label="Language">🌐 Polski</summary>
+    <div class="menu-list"><a href="../zh-Hans/permissions.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="../zh-Hant/permissions.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="../en/permissions.html" lang="en" hreflang="en">English</a><a href="../ja/permissions.html" lang="ja" hreflang="ja">日本語</a><a href="../ko/permissions.html" lang="ko" hreflang="ko">한국어</a><a href="../de/permissions.html" lang="de" hreflang="de">Deutsch</a><a href="../fr/permissions.html" lang="fr" hreflang="fr">Français</a><a href="../es/permissions.html" lang="es" hreflang="es">Español</a><a href="../it/permissions.html" lang="it" hreflang="it">Italiano</a><a href="../pt-BR/permissions.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="../nl/permissions.html" lang="nl" hreflang="nl">Nederlands</a><a href="../sv/permissions.html" lang="sv" hreflang="sv">Svenska</a><a href="../pl/permissions.html" lang="pl" hreflang="pl" aria-current="page">Polski</a><a href="../cs/permissions.html" lang="cs" hreflang="cs">Čeština</a><a href="../ru/permissions.html" lang="ru" hreflang="ru">Русский</a></div>
+  </details>
+  <img src="../appicon.png" alt="mBar">
+  <h1>Konfiguracja uprawnień</h1>
+  <p>Tryb zaawansowany wymaga dwóch uprawnień. Zajmie to około minuty.</p>
+  <nav>
+    <a href="#start">Start</a>
+    <a href="#ax">Dostępność</a>
+    <a href="#sr">Nagrywanie ekranu</a>
+    <a href="#faq">FAQ</a>
+    <a href="../index.html">Wsparcie</a>
+  </nav>
+</header>
+
+<main>
+<section id="before">
+  <h2>Zanim zaczniesz</h2>
+  <ul>
+    <li>Uprawnień wymaga tylko <b class="ui">Tryb zaawansowany</b>, dostępny w macOS 15–26. <b class="ui">Tryb standardowy</b> nie wymaga żadnych uprawnień, więc jeśli go używasz, możesz pominąć tę instrukcję.</li>
+    <li>Są to dwa uprawnienia: „<b class="ui">Dostępność</b>” oraz „<b class="ui">Nagrywanie ekranu i dźwięku systemowego</b>” (w mBar nazywa się ono „<b class="ui">Nagrywanie ekranu</b>”).</li>
+    <li>Gdy wybierzesz tryb zaawansowany, mBar <strong>poprosi o nie po kolei</strong>. Za każdym razem macOS wyświetli pytanie i otworzy właściwą stronę w Ustawieniach systemowych. Wystarczy, że <strong>włączysz przełącznik mBar</strong>.</li>
+  </ul>
+  <div class="uses">
+    <div><strong>Dostępność</strong><span>Gdy klikniesz w ikonę w panelu, mBar na chwilę przenosi ją na pasek menu i otwiera jej menu (tak jak przeciągnięcie z klawiszem Command i kliknięcie). Korzysta z niego również obsługa panelu za pomocą klawiatury, VoiceOver lub Sterowania głosem.</span></div>
+    <div><strong>Nagrywanie ekranu i dźwięku systemowego</strong><span>Przechwytuje schowane ikony paska menu, aby można je było pokazać w panelu. W macOS 26 mBar potrzebuje go także do rozpoznania, które ikony są na pasku menu. Dźwięk nie jest nagrywany.</span></div>
+  </div>
+  <p class="muted">mBar nie łączy się z Internetem. Zrzuty są przechowywane tylko w pamięci, aby narysować panel. Nigdy nie są zapisywane na dysku ani nigdzie wysyłane.</p>
+</section>
+
+<section id="start">
+  <h2><span class="num">1</span>Wybierz tryb zaawansowany</h2>
+  <p>Kliknij prawym przyciskiem w ikonę mBar na pasku menu i wybierz <b class="ui">Tryb zaawansowany</b> (albo na stronie „<b class="ui">Ogólne</b>” w oknie głównym ustaw opcję „<b class="ui">Tryb</b>” na „<b class="ui">Tryb zaawansowany</b>”). Jeśli brakuje uprawnień, mBar otworzy stronę „<b class="ui">Uprawnienia</b>” w oknie głównym i od razu zacznie od uprawnienia „<b class="ui">Dostępność</b>”. Przejdź do kroku 2.</p>
+  <figure>
+    <div class="stage" aria-hidden="true">
+      <div class="popmenu">
+        <div class="mi">Pokaż ukryte ikony<span class="sc">⌃⌥B</span></div>
+        <div class="sep"></div>
+        <div class="mi">Tryb standardowy</div>
+        <div class="mi on hl">Tryb zaawansowany</div>
+        <div class="sep"></div>
+        <div class="mi">Otwórz okno główne…</div>
+        <div class="mi">Zakończ mBar</div>
+      </div>
+      <div class="arrow">
+        <svg width="64" height="24" viewBox="0 0 64 24"><path d="M2 12h56M50 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="6 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <div class="pane">
+        <div class="h"><span>Uprawnienia</span><span class="link">Instrukcja krok po kroku ↗</span></div>
+        <div class="pcard"><span class="name">Dostępność<span class="pill">● Nieprzyznane</span></span><span class="mini primary ring">Przyznaj…</span><span class="mini">Resetuj</span></div>
+        <div class="pcard"><span class="name">Nagrywanie ekranu<span class="pill">● Nieprzyznane</span></span><span class="mini primary">Przyznaj…</span><span class="mini">Resetuj</span></div>
+      </div>
+    </div>
+    <figcaption>Ilustracja: wybierz „Tryb zaawansowany” w menu, a mBar otworzy stronę „Uprawnienia”</figcaption>
+  </figure>
+  <p class="muted">Aby przyznać je później samodzielnie: kliknij prawym przyciskiem w ikonę mBar → „Otwórz okno główne…” → „Uprawnienia” na pasku bocznym, a następnie kliknij „Przyznaj…” obok uprawnienia. Przycisk „Instrukcja krok po kroku” na stronie „Uprawnienia” otwiera tę instrukcję.</p>
+</section>
+
+<section id="ax">
+  <h2><span class="num">2</span>Włącz uprawnienie „Dostępność”</h2>
+  <ol class="steps">
+    <li>macOS wyświetli pytanie (jego treść może się nieco różnić w zależności od wersji). Kliknij przycisk „<b class="ui">Otwórz Ustawienia systemowe</b>”.</li>
+    <li>Ustawienia systemowe otworzą się w sekcji „Prywatność i ochrona › Dostępność”, a mBar będzie już na liście. Włącz <strong>przełącznik</strong> obok.</li>
+    <li>Jeśli macOS poprosi o potwierdzenie, wprowadź hasło logowania lub użyj Touch ID.</li>
+  </ol>
+  <figure>
+    <div class="stage" aria-hidden="true">
+      <div class="dialog">
+        <img src="../appicon.png" alt="">
+        <strong>„mBar” chce sterować tym komputerem za pomocą funkcji dostępności.</strong>
+        <p>Aby udzielić dostępu tej aplikacji, przejdź do panelu Prywatność i ochrona w Ustawieniach systemowych.</p>
+        <div class="btns"><span class="btn">Zabroń</span><span class="btn primary">Otwórz Ustawienia systemowe</span></div>
+      </div>
+      <div class="arrow">
+        <svg width="64" height="24" viewBox="0 0 64 24"><path d="M2 12h56M50 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="6 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Włącz
+      </div>
+      <div class="win">
+        <div class="bar"><i></i><i></i><i></i><span>Dostępność</span></div>
+        <div class="body">
+          <p class="desc">Pozwól poniższym aplikacjom sterować komputerem.</p>
+          <div class="list">
+            <div class="row"><span class="ico"></span><span class="skel"></span><span class="switch on"></span></div>
+            <div class="row"><span class="ico"></span><span class="skel" style="max-width:90px"></span><span class="switch"></span></div>
+            <div class="row hl"><img class="ico" src="../appicon.png" alt=""><span class="name">mBar</span><span class="switch on"></span></div>
+          </div>
+          <div class="tools"><span>+</span><span>−</span></div>
+        </div>
+      </div>
+    </div>
+    <figcaption>Ilustracja: kliknij „Otwórz Ustawienia systemowe”, a następnie włącz przełącznik mBar na liście</figcaption>
+  </figure>
+  <p class="ok">Po włączeniu okienko z instrukcjami mBar pokaże komunikat: ✅ Uprawnienie „Dostępność” zostało przyznane. Po około 1,5 sekundy mBar przejdzie do uprawnienia „<b class="ui">Nagrywanie ekranu</b>” (krok 3).</p>
+  <p class="note"><strong>Nie ma mBar na liście?</strong> Przeciągnij ikonę mBar z okienka z instrukcjami na listę albo kliknij <kbd>+</kbd> pod listą, zaznacz mBar w folderze Aplikacje i kliknij Otwórz. Następnie włącz jego przełącznik.</p>
+
+  <h3 id="helper">Okienko z instrukcjami obok Ustawień systemowych</h3>
+  <p>Przy każdym uprawnieniu mBar pokazuje obok Ustawień systemowych małe okienko z opisem, co trzeba zrobić. Po przyznaniu uprawnienia aktualizuje się ono samo i prowadzi do następnego kroku. Jeśli je zamkniesz, kliknij „Przyznaj…” na stronie „Uprawnienia”, a pojawi się ponownie.</p>
+  <figure>
+    <div class="stage" aria-hidden="true">
+      <div class="gpanel">
+        <div class="gp-title">Przyznaj uprawnienie „Dostępność”</div>
+        <div class="gp-steps">
+          <p>1. Znajdź mBar na liście w Ustawieniach systemowych i włącz przełącznik obok.</p>
+          <p>2. Jeśli mBar nie ma na liście, przeciągnij na nią ikonę poniżej.</p>
+          <p>3. Jeśli przełącznik jest włączony, a uprawnienie nadal jest nieprzyznane: zaznacz mBar, kliknij „−”, aby go usunąć, a potem znów przeciągnij ikonę na listę. Możesz też kliknąć „Resetuj uprawnienie” i przyznać je ponownie.</p>
+          <p class="link">Instrukcja krok po kroku ↗</p>
+        </div>
+        <div class="gp-drag"><img src="../appicon.png" alt=""><span class="tag">A</span>Przeciągnij</div>
+        <div class="gp-status"><span class="tag">B</span>⏳ Oczekiwanie… (zaktualizuje się automatycznie po przyznaniu)</div>
+        <div class="gp-btns"><span class="mini"><span class="tag">C</span>Otwórz ponownie Ustawienia systemowe</span><span class="mini"><span class="tag">D</span>Resetuj uprawnienie</span><span class="grow"></span><span class="mini">Gotowe</span></div>
+      </div>
+    </div>
+    <figcaption>Ilustracja: okienko z instrukcjami mBar</figcaption>
+  </figure>
+  <ul class="parts">
+    <li><span class="tag">A</span>Jeśli mBar nie ma na liście, przeciągnij tę ikonę na listę w Ustawieniach systemowych.</li>
+    <li><span class="tag">B</span>Stan uprawnienia. Po włączeniu przełącznika sam zmieni się na ✅, nie trzeba niczego odświeżać.</li>
+    <li><span class="tag">C</span>Przywraca właściwą stronę Ustawień systemowych, jeśli zostały zamknięte lub przełączone na inną stronę.</li>
+    <li><span class="tag">D</span>Jeśli przełącznik jest włączony, ale nie działa, usuwa zapis uprawnienia mBar, aby można było ponownie włączyć przełącznik.</li>
+  </ul>
+</section>
+
+<section id="sr">
+  <h2><span class="num">3</span>Włącz uprawnienie „Nagrywanie ekranu i dźwięku systemowego”</h2>
+  <ol class="steps">
+    <li>Po uprawnieniu „Dostępność” mBar poprosi o to uprawnienie. macOS wyświetli komunikat: „mBar” chce rejestrować zawartość ekranu komputera i dźwięk. Kliknij przycisk „<b class="ui">Otwórz Ustawienia systemowe</b>”. (Jeśli nic się nie stanie, kliknij „Przyznaj…” obok pozycji „Nagrywanie ekranu” na stronie „Uprawnienia”.)</li>
+    <li>Ustawienia systemowe otworzą się w sekcji „Prywatność i ochrona › Nagrywanie ekranu i dźwięku systemowego”. Znajdź mBar w górnej części „<b class="ui">Nagrywanie ekranu i dźwięku systemowego</b>” i włącz przełącznik obok (dolną część „<b class="ui">Tylko nagrywanie dźwięku systemowego</b>” pomiń). Jeśli mBar nie ma na liście, przeciągnij na nią ikonę z okienka z instrukcjami, tak jak w kroku 2.</li>
+    <li>Gdy pojawi się komunikat „Aplikacja mBar może nie być w stanie nagrywać zawartości ekranu do czasu jej zamknięcia”, kliknij przycisk „<b class="ui">Zakończ i otwórz ponownie</b>”.</li>
+  </ol>
+  <figure>
+    <div class="stage" aria-hidden="true">
+      <div class="win">
+        <div class="bar"><i></i><i></i><i></i><span>Nagrywanie ekranu i dźwięku systemowego</span></div>
+        <div class="body">
+          <p class="group">Nagrywanie ekranu i dźwięku systemowego</p>
+          <div class="list">
+            <div class="row"><span class="ico"></span><span class="skel"></span><span class="switch"></span></div>
+            <div class="row hl"><img class="ico" src="../appicon.png" alt=""><span class="name">mBar</span><span class="switch on"></span></div>
+          </div>
+          <p class="group dim">Tylko nagrywanie dźwięku systemowego</p>
+          <div class="list"><div class="row"><span class="ico"></span><span class="skel"></span><span class="switch"></span></div></div>
+        </div>
+      </div>
+      <div class="arrow">
+        <svg width="64" height="24" viewBox="0 0 64 24"><path d="M2 12h56M50 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="6 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <div class="dialog">
+        <img src="../appicon.png" alt="">
+        <strong>Aplikacja mBar może nie być w stanie nagrywać zawartości ekranu do czasu jej zamknięcia</strong>
+        <p>Możesz zakończyć „mBar” teraz lub zrobić to samodzielnie później.</p>
+        <div class="btns"><span class="btn">Później</span><span class="btn primary">Zakończ i otwórz ponownie</span></div>
+      </div>
+    </div>
+    <figcaption>Ilustracja: włącz mBar w górnej części, a następnie kliknij „Zakończ i otwórz ponownie”</figcaption>
+  </figure>
+  <p class="muted">Wybrano „Później”? Nic nie szkodzi: w okienku z instrukcjami pojawi się przycisk „Uruchom ponownie mBar”. Jeśli mBar nie otworzy się ponownie sam, otwórz go z folderu Aplikacje.</p>
+</section>
+
+<section id="done">
+  <h2><span class="num">4</span>Sprawdź, czy wszystko działa</h2>
+  <ul>
+    <li>Na górze strony „Uprawnienia” widać komunikat „<b class="ui">Przyznano wszystkie uprawnienia</b>”.</li>
+    <li>Aby to dodatkowo sprawdzić, kliknij przycisk „<b class="ui">Sprawdź</b>” na stronie „Uprawnienia”. mBar faktycznie odczyta ikony paska menu i zrobi zrzut, a potem pokaże, czy każde uprawnienie naprawdę działa.</li>
+    <li>Kliknij w ikonę mBar na pasku menu (lub naciśnij Control-Option-B). Pod paskiem menu pojawi się rząd schowanych ikon. Kliknij w ikonę, aby otworzyć jej menu. To wszystko.</li>
+  </ul>
+  <figure>
+    <div class="stage" aria-hidden="true">
+      <div class="mbshot">
+        <div class="menubar"><i></i><i></i><img src="../appicon.png" alt=""><i></i><i></i><i></i></div>
+        <div class="panel"><i class="sel"></i><i></i><i></i><i></i><i></i></div>
+      </div>
+    </div>
+    <figcaption>Ilustracja: kliknij w ikonę mBar, a pod paskiem menu pojawią się ukryte ikony</figcaption>
+  </figure>
+</section>
+
+<section id="manual">
+  <h2>Samodzielne otwieranie Ustawień systemowych</h2>
+  <p>Pytanie i okienko z instrukcjami zostały zamknięte? Kliknij ponownie „Przyznaj…” na stronie „Uprawnienia” albo przejdź tam samodzielnie:</p>
+  <p class="path">Menu Apple › Ustawienia systemowe… › Prywatność i ochrona › Dostępność</p>
+  <p class="path">Menu Apple › Ustawienia systemowe… › Prywatność i ochrona › Nagrywanie ekranu i dźwięku systemowego</p>
+  <p class="muted">Sekcja „Prywatność i ochrona” znajduje się w dolnej części paska bocznego Ustawień systemowych.</p>
+</section>
+
+<section id="faq" class="faq">
+  <h2>Często zadawane pytania</h2>
+  <details><summary>Przełącznik jest włączony, ale mBar nadal pokazuje „Nieprzyznane” lub „Przyznane, ale nie działa”.</summary><p>Zwykle po ponownej instalacji lub aktualizacji mBar w systemie zostaje stary zapis uprawnienia. Zaznacz mBar na liście w Ustawieniach systemowych, kliknij <kbd>−</kbd>, aby go usunąć, a następnie przeciągnij mBar z powrotem na listę i włącz przełącznik. Możesz też kliknąć „Resetuj” obok tego uprawnienia na stronie „Uprawnienia” w mBar i przyznać je ponownie, jak opisano wyżej.</p></details>
+  <details><summary>Panel pokazuje ikony aplikacji (macOS 15) albo kliknięcie w ikonę mBar otwiera stronę „Uprawnienia” (macOS 26).</summary><p>Uprawnienie „Nagrywanie ekranu” jeszcze nie działa. W macOS 26 mBar potrzebuje go do rozpoznania ikon na pasku menu, więc bez niego panel się nie otworzy. Upewnij się, że przełącznik mBar w sekcji „Nagrywanie ekranu i dźwięku systemowego” jest włączony, a następnie zakończ mBar i otwórz go ponownie. (Po kliknięciu „Sprawdź” na stronie „Uprawnienia” pojawi się też przycisk „Uruchom ponownie mBar”.)</p></details>
+  <details><summary>Kliknięcie w ikonę mBar otwiera stronę „Uprawnienia” zamiast panelu.</summary><p>Uprawnienie „<b class="ui">Dostępność</b>” nie zostało jeszcze przyznane (w macOS 26 przyczyną może być też „Nagrywanie ekranu”, patrz poprzednie pytanie). Kliknij „Przyznaj…” obok pozycji „<b class="ui">Dostępność</b>” i włącz przełącznik, jak w kroku 2.</p></details>
+  <details><summary>W pytaniu kliknięto „Zabroń”.</summary><p>Nic nie szkodzi. mBar jest już na liście, tylko jego przełącznik jest wyłączony. Kliknij „Przyznaj…” na stronie „Uprawnienia”, aby otworzyć Ustawienia systemowe, i samodzielnie włącz przełącznik mBar. Zwykle macOS nie pokazuje już ponownie tego pytania.</p></details>
+  <details><summary>Po pewnym czasie macOS ponownie pyta, czy mBar może dalej nagrywać ekran.</summary><p>Od macOS 15 system co jakiś czas ponownie pyta o aplikacje, które mogą nagrywać ekran. Jeśli chcesz dalej korzystać z trybu zaawansowanego, pozwól na dalsze nagrywanie.</p></details>
+  <details><summary>Co mBar robi z tymi uprawnieniami?</summary><p>Tylko odczytuje położenie ikon na pasku menu, przechwytuje ich wygląd oraz przenosi i otwiera ikonę wybraną w panelu. mBar nie łączy się z Internetem, nie odczytuje zawartości okien, nie rejestruje naciśnięć klawiszy i nigdy nie zapisuje ani nie wysyła zrzutów.</p></details>
+  <details><summary>Jak cofnąć uprawnienia?</summary><p>Kliknij prawym przyciskiem w ikonę mBar i przełącz z powrotem na „<b class="ui">Tryb standardowy</b>” (nie wymaga on żadnych uprawnień). Następnie wyłącz przełączniki mBar w Ustawieniach systemowych albo zaznacz mBar i kliknij <kbd>−</kbd>.</p></details>
+  <details><summary>Nie mogę znaleźć trybu zaawansowanego w macOS 27.</summary><p>Od macOS 27 system sam zarządza ikonami na pasku menu. mBar nie oferuje tam trybu zaawansowanego i nie prosi o te uprawnienia.</p></details>
+  <details open><summary>Nadal nie działa?</summary><p>Napisz na adres <a href="mailto:345499860@qq.com">345499860@qq.com</a>, podaj wersję macOS i wersję mBar oraz dołącz zrzut ekranu strony „Uprawnienia”. Odpowiemy najszybciej, jak to możliwe.</p></details>
+</section>
+</main>
+
+<footer>
+  © 2026 Hangzhou Yimi Cultural and Creative Co., Ltd. · <a href="../index.html">Wsparcie</a> · <a href="../privacy.html">Polityka prywatności</a>
+  <div class="langs"><a href="../zh-Hans/permissions.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a> <a href="../zh-Hant/permissions.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a> <a href="../en/permissions.html" lang="en" hreflang="en">English</a> <a href="../ja/permissions.html" lang="ja" hreflang="ja">日本語</a> <a href="../ko/permissions.html" lang="ko" hreflang="ko">한국어</a> <a href="../de/permissions.html" lang="de" hreflang="de">Deutsch</a> <a href="../fr/permissions.html" lang="fr" hreflang="fr">Français</a> <a href="../es/permissions.html" lang="es" hreflang="es">Español</a> <a href="../it/permissions.html" lang="it" hreflang="it">Italiano</a> <a href="../pt-BR/permissions.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a> <a href="../nl/permissions.html" lang="nl" hreflang="nl">Nederlands</a> <a href="../sv/permissions.html" lang="sv" hreflang="sv">Svenska</a> <a href="../cs/permissions.html" lang="cs" hreflang="cs">Čeština</a> <a href="../ru/permissions.html" lang="ru" hreflang="ru">Русский</a></div>
+</footer>
+</body>
+</html>

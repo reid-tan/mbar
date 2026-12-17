@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mBar — настройка разрешений</title>
+<meta name="description" content="Пошагово: включите для mBar разрешения «Универсальный доступ» и «Запись экрана и системного звука», чтобы открыть расширенный режим.">
+<link rel="icon" href="../appicon.png">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../guide.css">
+<link rel="alternate" hreflang="zh-Hans" href="https://reid-tan.github.io/mbar/zh-Hans/permissions.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://reid-tan.github.io/mbar/zh-Hant/permissions.html">
+<link rel="alternate" hreflang="en" href="https://reid-tan.github.io/mbar/en/permissions.html">
+<link rel="alternate" hreflang="ja" href="https://reid-tan.github.io/mbar/ja/permissions.html">
+<link rel="alternate" hreflang="ko" href="https://reid-tan.github.io/mbar/ko/permissions.html">
+<link rel="alternate" hreflang="de" href="https://reid-tan.github.io/mbar/de/permissions.html">
+<link rel="alternate" hreflang="fr" href="https://reid-tan.github.io/mbar/fr/permissions.html">
+<link rel="alternate" hreflang="es" href="https://reid-tan.github.io/mbar/es/permissions.html">
+<link rel="alternate" hreflang="it" href="https://reid-tan.github.io/mbar/it/permissions.html">
+<link rel="alternate" hreflang="pt-BR" href="https://reid-tan.github.io/mbar/pt-BR/permissions.html">
+<link rel="alternate" hreflang="nl" href="https://reid-tan.github.io/mbar/nl/permissions.html">
+<link rel="alternate" hreflang="sv" href="https://reid-tan.github.io/mbar/sv/permissions.html">
+<link rel="alternate" hreflang="pl" href="https://reid-tan.github.io/mbar/pl/permissions.html">
+<link rel="alternate" hreflang="cs" href="https://reid-tan.github.io/mbar/cs/permissions.html">
+<link rel="alternate" hreflang="ru" href="https://reid-tan.github.io/mbar/ru/permissions.html">
+<link rel="alternate" hreflang="x-default" href="https://reid-tan.github.io/mbar/permissions.html">
+</head>
+<body>
+<!-- 由 mBar 主仓库 Design/Site/build.py 生成，不要直接改这个文件 -->
+<header>
+  <details class="lang">
+    <summary aria-label="Language">🌐 Русский</summary>
+    <div class="menu-list"><a href="../zh-Hans/permissions.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="../zh-Hant/permissions.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="../en/permissions.html" lang="en" hreflang="en">English</a><a href="../ja/permissions.html" lang="ja" hreflang="ja">日本語</a><a href="../ko/permissions.html" lang="ko" hreflang="ko">한국어</a><a href="../de/permissions.html" lang="de" hreflang="de">Deutsch</a><a href="../fr/permissions.html" lang="fr" hreflang="fr">Français</a><a href="../es/permissions.html" lang="es" hreflang="es">Español</a><a href="../it/permissions.html" lang="it" hreflang="it">Italiano</a><a href="../pt-BR/permissions.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="../nl/permissions.html" lang="nl" hreflang="nl">Nederlands</a><a href="../sv/permissions.html" lang="sv" hreflang="sv">Svenska</a><a href="../pl/permissions.html" lang="pl" hreflang="pl">Polski</a><a href="../cs/permissions.html" lang="cs" hreflang="cs">Čeština</a><a href="../ru/permissions.html" lang="ru" hreflang="ru" aria-current="page">Русский</a></div>
+  </details>
+  <img src="../appicon.png" alt="mBar">
+  <h1>Настройка разрешений</h1>
+  <p>Для расширенного режима нужны два разрешения. Это займет около минуты.</p>
+  <nav>
+    <a href="#start">Начало</a>
+    <a href="#ax">Универсальный доступ</a>
+    <a href="#sr">Запись экрана</a>
+    <a href="#faq">Вопросы и ответы</a>
+    <a href="../index.html">Поддержка</a>
+  </nav>
+</header>
+
+<main>
+<section id="before">
+  <h2>Перед началом</h2>
+  <ul>
+    <li>Разрешения нужны, только если выбран <b class="ui">Расширенный режим</b>; он доступен в macOS 15–26. <b class="ui">Обычный режим</b> не требует никаких разрешений, поэтому, если вы пользуетесь им, эту инструкцию можно не читать.</li>
+    <li>Их два: «<b class="ui">Универсальный доступ</b>» и «<b class="ui">Запись экрана и системного звука</b>» (в mBar оно называется «<b class="ui">Запись экрана</b>»).</li>
+    <li>Когда вы выберете расширенный режим, mBar <strong>запросит их по очереди</strong>. Каждый раз macOS покажет запрос и откроет нужный раздел Системных настроек. Вам нужно только <strong>включить переключатель mBar</strong>.</li>
+  </ul>
+  <div class="uses">
+    <div><strong>Универсальный доступ</strong><span>Когда вы нажимаете значок в панели, mBar ненадолго переносит его в строку меню и открывает его меню (как перетягивание с нажатой клавишей Command и нажатие). Это разрешение также нужно для управления панелью с клавиатуры, с помощью VoiceOver или Управления голосом.</span></div>
+    <div><strong>Запись экрана и системного звука</strong><span>Делает снимки убранных значков строки меню, чтобы показать их в панели. В macOS 26 оно также нужно mBar, чтобы определить, какие значки есть в строке меню. Звук не записывается.</span></div>
+  </div>
+  <p class="muted">mBar не подключается к интернету. Снимки хранятся только в памяти, чтобы отрисовать панель. Они никогда не сохраняются на диск и никуда не отправляются.</p>
+</section>
+
+<section id="start">
+  <h2><span class="num">1</span>Выберите расширенный режим</h2>
+  <p>Нажмите значок mBar в строке меню правой кнопкой мыши и выберите «<b class="ui">Расширенный режим</b>» (или в главном окне на странице «<b class="ui">Основные</b>» выберите для параметра «<b class="ui">Режим</b>» значение «<b class="ui">Расширенный режим</b>»). Если разрешений не хватает, mBar откроет страницу «<b class="ui">Разрешения</b>» в главном окне и сразу начнет с разрешения «<b class="ui">Универсальный доступ</b>». Переходите к шагу 2.</p>
+  <figure>
+    <div class="stage" aria-hidden="true">
+      <div class="popmenu">
+        <div class="mi">Показать скрытые значки<span class="sc">⌃⌥B</span></div>
+        <div class="sep"></div>
+        <div class="mi">Обычный режим</div>
+        <div class="mi on hl">Расширенный режим</div>
+        <div class="sep"></div>
+        <div class="mi">Открыть главное окно…</div>
+        <div class="mi">Завершить mBar</div>
+      </div>
+      <div class="arrow">
+        <svg width="64" height="24" viewBox="0 0 64 24"><path d="M2 12h56M50 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="6 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <div class="pane">
+        <div class="h"><span>Разрешения</span><span class="link">Пошаговая инструкция ↗</span></div>
+        <div class="pcard"><span class="name">Универсальный доступ<span class="pill">● Не разрешено</span></span><span class="mini primary ring">Разрешить…</span><span class="mini">Сбросить</span></div>
+        <div class="pcard"><span class="name">Запись экрана<span class="pill">● Не разрешено</span></span><span class="mini primary">Разрешить…</span><span class="mini">Сбросить</span></div>
+      </div>
+    </div>
+    <figcaption>Иллюстрация: выберите в меню «Расширенный режим», и mBar откроет страницу «Разрешения»</figcaption>
+  </figure>
+  <p class="muted">Чтобы предоставить их позже самостоятельно: нажмите значок mBar правой кнопкой мыши → «Открыть главное окно…» → «Разрешения» в боковом меню, затем нажмите «Разрешить…» рядом с нужным разрешением. Кнопка «Пошаговая инструкция» на странице «Разрешения» открывает эту инструкцию.</p>
+</section>
+
+<section id="ax">
+  <h2><span class="num">2</span>Включите «Универсальный доступ»</h2>
+  <ol class="steps">
+    <li>macOS покажет запрос (его формулировка немного отличается в разных версиях). Нажмите «<b class="ui">Открыть Системные настройки</b>».</li>
+    <li>Откроются Системные настройки в разделе «Конфиденциальность и безопасность › Универсальный доступ», и mBar уже будет в списке. Включите <strong>переключатель</strong> рядом с ним.</li>
+    <li>Если macOS попросит подтверждения, введите пароль для входа или используйте Touch ID.</li>
+  </ol>
+  <figure>
+    <div class="stage" aria-hidden="true">
+      <div class="dialog">
+        <img src="../appicon.png" alt="">
+        <strong>«mBar» запрашивает разрешение на управление этим компьютером с помощью функций универсального доступа.</strong>
+        <p>Предоставьте права доступа этому приложению в разделе «Конфиденциальность и безопасность» Системных настроек.</p>
+        <div class="btns"><span class="btn">Запретить</span><span class="btn primary">Открыть Системные настройки</span></div>
+      </div>
+      <div class="arrow">
+        <svg width="64" height="24" viewBox="0 0 64 24"><path d="M2 12h56M50 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="6 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Включите
+      </div>
+      <div class="win">
+        <div class="bar"><i></i><i></i><i></i><span>Универсальный доступ</span></div>
+        <div class="body">
+          <p class="desc">Разрешить приложениям ниже управлять компьютером.</p>
+          <div class="list">
+            <div class="row"><span class="ico"></span><span class="skel"></span><span class="switch on"></span></div>
+            <div class="row"><span class="ico"></span><span class="skel" style="max-width:90px"></span><span class="switch"></span></div>
+            <div class="row hl"><img class="ico" src="../appicon.png" alt=""><span class="name">mBar</span><span class="switch on"></span></div>
+          </div>
+          <div class="tools"><span>+</span><span>−</span></div>
+        </div>
+      </div>
+    </div>
+    <figcaption>Иллюстрация: нажмите «Открыть Системные настройки», затем включите переключатель mBar в списке</figcaption>
+  </figure>
+  <p class="ok">После включения в окне с подсказками mBar появится сообщение: ✅ Разрешение «Универсальный доступ» предоставлено. Примерно через 1,5 секунды mBar перейдет к разрешению «<b class="ui">Запись экрана</b>» (шаг 3).</p>
+  <p class="note"><strong>mBar нет в списке?</strong> Перетяните значок mBar из окна с подсказками в список или нажмите <kbd>+</kbd> под списком, выберите mBar в папке «Программы» и нажмите «Открыть». Затем включите его переключатель.</p>
+
+  <h3 id="helper">Окно с подсказками рядом с Системными настройками</h3>
+  <p>Для каждого разрешения mBar показывает рядом с Системными настройками небольшое окно, в котором написано, что нужно сделать. После предоставления разрешения оно обновляется само и ведет вас к следующему. Если вы его закрыли, нажмите «Разрешить…» на странице «Разрешения», и оно появится снова.</p>
+  <figure>
+    <div class="stage" aria-hidden="true">
+      <div class="gpanel">
+        <div class="gp-title">Предоставьте разрешение «Универсальный доступ»</div>
+        <div class="gp-steps">
+          <p>1. Найдите mBar в списке в Системных настройках и включите переключатель рядом с ним.</p>
+          <p>2. Если mBar нет в списке, перетяните в него значок ниже.</p>
+          <p>3. Если переключатель включен, но разрешение по-прежнему не предоставлено: выберите mBar, нажмите «−», чтобы удалить его, и снова перетяните значок в список. Или нажмите «Сбросить разрешение» и предоставьте разрешение заново.</p>
+          <p class="link">Пошаговая инструкция ↗</p>
+        </div>
+        <div class="gp-drag"><img src="../appicon.png" alt=""><span class="tag">A</span>Перетяните</div>
+        <div class="gp-status"><span class="tag">B</span>⏳ Ожидание… (обновится автоматически после предоставления разрешения)</div>
+        <div class="gp-btns"><span class="mini"><span class="tag">C</span>Снова открыть Системные настройки</span><span class="mini"><span class="tag">D</span>Сбросить разрешение</span><span class="grow"></span><span class="mini">Готово</span></div>
+      </div>
+    </div>
+    <figcaption>Иллюстрация: окно с подсказками mBar</figcaption>
+  </figure>
+  <ul class="parts">
+    <li><span class="tag">A</span>Если mBar нет в списке, перетяните этот значок в список в Системных настройках.</li>
+    <li><span class="tag">B</span>Состояние разрешения. После включения переключателя оно само сменится на ✅, обновлять ничего не нужно.</li>
+    <li><span class="tag">C</span>Возвращает Системные настройки к нужному разделу, если вы их закрыли или перешли в другое место.</li>
+    <li><span class="tag">D</span>Если переключатель включен, но не действует, удаляет запись о разрешении mBar, чтобы можно было снова включить переключатель.</li>
+  </ul>
+</section>
+
+<section id="sr">
+  <h2><span class="num">3</span>Включите «Запись экрана и системного звука»</h2>
+  <ol class="steps">
+    <li>Следом mBar запросит это разрешение. macOS покажет запрос: «mBar» запрашивает разрешение на запись экрана и звука этого компьютера. Нажмите «<b class="ui">Открыть Системные настройки</b>». (Если ничего не происходит, нажмите «Разрешить…» рядом с пунктом «Запись экрана» на странице «Разрешения».)</li>
+    <li>Откроются Системные настройки в разделе «Конфиденциальность и безопасность › Запись экрана и системного звука». Найдите mBar в верхней части «<b class="ui">Запись экрана и системного звука</b>» и включите переключатель (нижнюю часть «<b class="ui">Только запись системного звука</b>» не трогайте). Если mBar нет в списке, перетяните в него значок из окна с подсказками, как в шаге 2.</li>
+    <li>Затем macOS покажет сообщение: Возможно, приложение «mBar» не сможет вести запись экрана, пока его работа не будет завершена. Нажмите «<b class="ui">Перезапустить</b>».</li>
+  </ol>
+  <figure>
+    <div class="stage" aria-hidden="true">
+      <div class="win">
+        <div class="bar"><i></i><i></i><i></i><span>Запись экрана и системного звука</span></div>
+        <div class="body">
+          <p class="group">Запись экрана и системного звука</p>
+          <div class="list">
+            <div class="row"><span class="ico"></span><span class="skel"></span><span class="switch"></span></div>
+            <div class="row hl"><img class="ico" src="../appicon.png" alt=""><span class="name">mBar</span><span class="switch on"></span></div>
+          </div>
+          <p class="group dim">Только запись системного звука</p>
+          <div class="list"><div class="row"><span class="ico"></span><span class="skel"></span><span class="switch"></span></div></div>
+        </div>
+      </div>
+      <div class="arrow">
+        <svg width="64" height="24" viewBox="0 0 64 24"><path d="M2 12h56M50 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="6 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <div class="dialog">
+        <img src="../appicon.png" alt="">
+        <strong>Возможно, приложение «mBar» не сможет вести запись экрана, пока его работа не будет завершена.</strong>
+        <p>Вы можете завершить приложение «mBar» сейчас или сделать это позже.</p>
+        <div class="btns"><span class="btn">Позже</span><span class="btn primary">Перезапустить</span></div>
+      </div>
+    </div>
+    <figcaption>Иллюстрация: включите mBar в верхней части, затем нажмите «Перезапустить»</figcaption>
+  </figure>
+  <p class="muted">Нажали «Позже»? Ничего страшного: в окне с подсказками появится кнопка «Перезапустить mBar». Если mBar не откроется сам, откройте его из папки «Программы».</p>
+</section>
+
+<section id="done">
+  <h2><span class="num">4</span>Убедитесь, что все работает</h2>
+  <ul>
+    <li>Вверху страницы «Разрешения» написано «<b class="ui">Все разрешения предоставлены</b>».</li>
+    <li>Для надежности нажмите «<b class="ui">Проверить</b>» на странице «Разрешения». mBar на деле прочитает значки строки меню и сделает снимок, а затем сообщит, действительно ли работает каждое разрешение.</li>
+    <li>Нажмите значок mBar в строке меню (или нажмите сочетание клавиш Control-Option-B). Под строкой меню появится ряд убранных значков. Нажмите значок, чтобы открыть его меню. Готово.</li>
+  </ul>
+  <figure>
+    <div class="stage" aria-hidden="true">
+      <div class="mbshot">
+        <div class="menubar"><i></i><i></i><img src="../appicon.png" alt=""><i></i><i></i><i></i></div>
+        <div class="panel"><i class="sel"></i><i></i><i></i><i></i><i></i></div>
+      </div>
+    </div>
+    <figcaption>Иллюстрация: нажмите значок mBar, и под строкой меню появятся скрытые значки</figcaption>
+  </figure>
+</section>
+
+<section id="manual">
+  <h2>Как открыть Системные настройки вручную</h2>
+  <p>Закрыли запрос и окно с подсказками? Снова нажмите «Разрешить…» на странице «Разрешения» или перейдите туда сами:</p>
+  <p class="path">Меню Apple › Системные настройки… › Конфиденциальность и безопасность › Универсальный доступ</p>
+  <p class="path">Меню Apple › Системные настройки… › Конфиденциальность и безопасность › Запись экрана и системного звука</p>
+  <p class="muted">Раздел «Конфиденциальность и безопасность» находится в нижней части бокового меню Системных настроек.</p>
+</section>
+
+<section id="faq" class="faq">
+  <h2>Вопросы и ответы</h2>
+  <details><summary>Переключатель включен, но mBar по-прежнему показывает «Не разрешено» или «Разрешено, но не работает».</summary><p>Обычно после переустановки или обновления mBar в системе остается старая запись о разрешении. Выберите mBar в списке в Системных настройках, нажмите <kbd>−</kbd>, чтобы удалить его, затем снова перетяните mBar в список и включите переключатель. Или нажмите «Сбросить» рядом с этим разрешением на странице «Разрешения» в mBar и предоставьте его заново, как описано выше.</p></details>
+  <details><summary>Панель показывает значки приложений (macOS 15), или при нажатии значка mBar открывается страница «Разрешения» (macOS 26).</summary><p>Разрешение «Запись экрана» еще не действует. В macOS 26 оно нужно mBar, чтобы определить, какие значки есть в строке меню, поэтому без него панель не открывается. Убедитесь, что переключатель mBar в разделе «Запись экрана и системного звука» включен, затем завершите mBar и откройте его снова. (После нажатия «Проверить» на странице «Разрешения» также появится кнопка «Перезапустить mBar».)</p></details>
+  <details><summary>При нажатии значка mBar вместо панели открывается страница «Разрешения».</summary><p>Разрешение «<b class="ui">Универсальный доступ</b>» еще не предоставлено (в macOS 26 причиной может быть и «Запись экрана», см. предыдущий вопрос). Нажмите «Разрешить…» рядом с пунктом «<b class="ui">Универсальный доступ</b>» и включите переключатель, как в шаге 2.</p></details>
+  <details><summary>В запросе была нажата кнопка «Запретить».</summary><p>Ничего страшного. mBar уже есть в списке, просто его переключатель выключен. Нажмите «Разрешить…» на странице «Разрешения», чтобы открыть Системные настройки, и включите переключатель mBar вручную. Обычно macOS больше не показывает этот запрос.</p></details>
+  <details><summary>Через некоторое время macOS снова спрашивает, можно ли mBar продолжать записывать экран.</summary><p>Начиная с macOS 15 система периодически переспрашивает о приложениях, которые могут записывать экран. Если хотите и дальше пользоваться расширенным режимом, разрешите запись снова.</p></details>
+  <details><summary>Что mBar делает с этими разрешениями?</summary><p>Только определяет, где находятся значки строки меню, делает снимки их вида, а также перемещает и открывает значок, выбранный в панели. mBar не подключается к интернету, не читает содержимое окон, не записывает нажатия клавиш и никогда не сохраняет и не отправляет снимки.</p></details>
+  <details><summary>Как отозвать разрешения?</summary><p>Нажмите значок mBar правой кнопкой мыши и переключитесь обратно на «<b class="ui">Обычный режим</b>» (ему не нужны разрешения). Затем выключите переключатели mBar в Системных настройках или выберите mBar и нажмите <kbd>−</kbd>.</p></details>
+  <details><summary>Не могу найти расширенный режим в macOS 27.</summary><p>Начиная с macOS 27 система сама управляет значками в строке меню. mBar не предлагает там расширенный режим и не запрашивает эти разрешения.</p></details>
+  <details open><summary>Все равно не работает?</summary><p>Напишите на <a href="mailto:345499860@qq.com">345499860@qq.com</a>, укажите версию macOS и версию mBar и приложите снимок экрана страницы «Разрешения». Мы ответим как можно скорее.</p></details>
+</section>
+</main>
+
+<footer>
+  © 2026 Hangzhou Yimi Cultural and Creative Co., Ltd. · <a href="../index.html">Поддержка</a> · <a href="../privacy.html">Политика конфиденциальности</a>
+  <div class="langs"><a href="../zh-Hans/permissions.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a> <a href="../zh-Hant/permissions.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a> <a href="../en/permissions.html" lang="en" hreflang="en">English</a> <a href="../ja/permissions.html" lang="ja" hreflang="ja">日本語</a> <a href="../ko/permissions.html" lang="ko" hreflang="ko">한국어</a> <a href="../de/permissions.html" lang="de" hreflang="de">Deutsch</a> <a href="../fr/permissions.html" lang="fr" hreflang="fr">Français</a> <a href="../es/permissions.html" lang="es" hreflang="es">Español</a> <a href="../it/permissions.html" lang="it" hreflang="it">Italiano</a> <a href="../pt-BR/permissions.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a> <a href="../nl/permissions.html" lang="nl" hreflang="nl">Nederlands</a> <a href="../sv/permissions.html" lang="sv" hreflang="sv">Svenska</a> <a href="../pl/permissions.html" lang="pl" hreflang="pl">Polski</a> <a href="../cs/permissions.html" lang="cs" hreflang="cs">Čeština</a></div>
+</footer>
+</body>
+</html>

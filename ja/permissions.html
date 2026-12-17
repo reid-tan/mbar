@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mBar 権限設定ガイド</title>
+<meta name="description" content="mBarの「アクセシビリティ」と「画面収録とシステムオーディオ録音」をオンにして、拡張モードを使えるようにする手順を説明します。">
+<link rel="icon" href="../appicon.png">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../guide.css">
+<link rel="alternate" hreflang="zh-Hans" href="https://reid-tan.github.io/mbar/zh-Hans/permissions.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://reid-tan.github.io/mbar/zh-Hant/permissions.html">
+<link rel="alternate" hreflang="en" href="https://reid-tan.github.io/mbar/en/permissions.html">
+<link rel="alternate" hreflang="ja" href="https://reid-tan.github.io/mbar/ja/permissions.html">
+<link rel="alternate" hreflang="ko" href="https://reid-tan.github.io/mbar/ko/permissions.html">
+<link rel="alternate" hreflang="de" href="https://reid-tan.github.io/mbar/de/permissions.html">
+<link rel="alternate" hreflang="fr" href="https://reid-tan.github.io/mbar/fr/permissions.html">
+<link rel="alternate" hreflang="es" href="https://reid-tan.github.io/mbar/es/permissions.html">
+<link rel="alternate" hreflang="it" href="https://reid-tan.github.io/mbar/it/permissions.html">
+<link rel="alternate" hreflang="pt-BR" href="https://reid-tan.github.io/mbar/pt-BR/permissions.html">
+<link rel="alternate" hreflang="nl" href="https://reid-tan.github.io/mbar/nl/permissions.html">
+<link rel="alternate" hreflang="sv" href="https://reid-tan.github.io/mbar/sv/permissions.html">
+<link rel="alternate" hreflang="pl" href="https://reid-tan.github.io/mbar/pl/permissions.html">
+<link rel="alternate" hreflang="cs" href="https://reid-tan.github.io/mbar/cs/permissions.html">
+<link rel="alternate" hreflang="ru" href="https://reid-tan.github.io/mbar/ru/permissions.html">
+<link rel="alternate" hreflang="x-default" href="https://reid-tan.github.io/mbar/permissions.html">
+</head>
+<body>
+<!-- 由 mBar 主仓库 Design/Site/build.py 生成，不要直接改这个文件 -->
+<header>
+  <details class="lang">
+    <summary aria-label="Language">🌐 日本語</summary>
+    <div class="menu-list"><a href="../zh-Hans/permissions.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="../zh-Hant/permissions.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="../en/permissions.html" lang="en" hreflang="en">English</a><a href="../ja/permissions.html" lang="ja" hreflang="ja" aria-current="page">日本語</a><a href="../ko/permissions.html" lang="ko" hreflang="ko">한국어</a><a href="../de/permissions.html" lang="de" hreflang="de">Deutsch</a><a href="../fr/permissions.html" lang="fr" hreflang="fr">Français</a><a href="../es/permissions.html" lang="es" hreflang="es">Español</a><a href="../it/permissions.html" lang="it" hreflang="it">Italiano</a><a href="../pt-BR/permissions.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="../nl/permissions.html" lang="nl" hreflang="nl">Nederlands</a><a href="../sv/permissions.html" lang="sv" hreflang="sv">Svenska</a><a href="../pl/permissions.html" lang="pl" hreflang="pl">Polski</a><a href="../cs/permissions.html" lang="cs" hreflang="cs">Čeština</a><a href="../ru/permissions.html" lang="ru" hreflang="ru">Русский</a></div>
+  </details>
+  <img src="../appicon.png" alt="mBar">
+  <h1>権限設定ガイド</h1>
+  <p>拡張モードには2つの権限が必要です。設定は1分ほどで終わります</p>
+  <nav>
+    <a href="#start">はじめる</a>
+    <a href="#ax">アクセシビリティ</a>
+    <a href="#sr">画面収録</a>
+    <a href="#faq">よくある質問</a>
+    <a href="../index.html">サポート</a>
+  </nav>
+</header>
+
+<main>
+<section id="before">
+  <h2>最初にお読みください</h2>
+  <ul>
+    <li>権限が必要なのは<b class="ui">拡張モード</b>だけで、macOS 15〜26でのみ利用できます。<b class="ui">標準モード</b>では権限は一切必要ないため、このガイドを読む必要はありません。</li>
+    <li>必要な権限は、<b class="ui">アクセシビリティ</b>と、<b class="ui">画面収録とシステムオーディオ録音</b>（mBarでの表示は<b class="ui">画面収録</b>）の2つです。</li>
+    <li>拡張モードを選択すると、mBarは<strong>2つの権限を順番に求めます</strong>。そのたびにシステムのダイアログが表示され、システム設定の該当するページが開くので、<strong>mBarのスイッチをオンにする</strong>だけです。</li>
+  </ul>
+  <div class="uses">
+    <div><strong>アクセシビリティ</strong><span>パネルのアイコンをクリックしたときに、そのアイコンを一時的にメニューバーに移動してメニューを開きます（⌘キーを押しながらのドラッグとクリックを再現します）。キーボード、VoiceOver、音声コントロールでパネルを操作するときにも使用します。</span></div>
+    <div><strong>画面収録とシステムオーディオ録音</strong><span>隠したメニューバーアイコンを取り込んで、パネルに表示します。macOS 26では、メニューバーにどのアイコンがあるかを判別するためにも使用します。音声は録音しません。</span></div>
+  </div>
+  <p class="muted">mBarはインターネットに接続しません。取り込んだ画像はパネルの表示のためにメモリ上でのみ使用され、ディスクに保存されることも、どこかに送信されることもありません。</p>
+</section>
+
+<section id="start">
+  <h2><span class="num">1</span>拡張モードを選択する</h2>
+  <p>メニューバーのmBarアイコンを右クリックして、<b class="ui">拡張モード</b>を選択します（メインウインドウの<b class="ui">一般</b>ページで<b class="ui">モード</b>を<b class="ui">拡張モード</b>に変更することもできます）。まだ許可していない場合は、mBarがメインウインドウの<b class="ui">権限</b>ページを開き、すぐに1つ目の<b class="ui">アクセシビリティ</b>の許可を求めます。手順2に進んでください。</p>
+  <figure>
+    <div class="stage" aria-hidden="true">
+      <div class="popmenu">
+        <div class="mi">隠したアイコンを表示<span class="sc">⌃⌥B</span></div>
+        <div class="sep"></div>
+        <div class="mi">標準モード</div>
+        <div class="mi on hl">拡張モード</div>
+        <div class="sep"></div>
+        <div class="mi">メインウインドウを開く…</div>
+        <div class="mi">mBarを終了</div>
+      </div>
+      <div class="arrow">
+        <svg width="64" height="24" viewBox="0 0 64 24"><path d="M2 12h56M50 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="6 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <div class="pane">
+        <div class="h"><span>権限</span><span class="link">設定ガイド ↗</span></div>
+        <div class="pcard"><span class="name">アクセシビリティ<span class="pill">● 未許可</span></span><span class="mini primary ring">許可する</span><span class="mini">リセット</span></div>
+        <div class="pcard"><span class="name">画面収録<span class="pill">● 未許可</span></span><span class="mini primary">許可する</span><span class="mini">リセット</span></div>
+      </div>
+    </div>
+    <figcaption>図：メニューで「拡張モード」を選択すると、mBarが「権限」ページを開く</figcaption>
+  </figure>
+  <p class="muted">あとで自分で許可するには：mBarアイコンを右クリック →「メインウインドウを開く…」→ サイドバーで「権限」を選択し、許可したい権限の右側にある「許可する」をクリックします。「権限」ページの「設定ガイド」をクリックすると、このガイドが開きます。</p>
+</section>
+
+<section id="ax">
+  <h2><span class="num">2</span>「アクセシビリティ」をオンにする</h2>
+  <ol class="steps">
+    <li>確認のダイアログが表示されます（文言はmacOSのバージョンによって少し異なります）。<b class="ui">システム設定を開く</b>をクリックします。</li>
+    <li>システム設定の「プライバシーとセキュリティ › アクセシビリティ」が開きます。リストにはすでにmBarが表示されています。その右側の<strong>スイッチ</strong>をオンにします。</li>
+    <li>認証を求められたら、ログインパスワードを入力するか、Touch IDを使用します。</li>
+  </ol>
+  <figure>
+    <div class="stage" aria-hidden="true">
+      <div class="dialog">
+        <img src="../appicon.png" alt="">
+        <strong>“mBar”がアクセシビリティ機能を使用してこのコンピュータを制御しようとしています。</strong>
+        <p>システム設定の“プライバシーとセキュリティ”設定で、このアプリケーションへのアクセスを許可してください。</p>
+        <div class="btns"><span class="btn">拒否</span><span class="btn primary">システム設定を開く</span></div>
+      </div>
+      <div class="arrow">
+        <svg width="64" height="24" viewBox="0 0 64 24"><path d="M2 12h56M50 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="6 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        スイッチをオン
+      </div>
+      <div class="win">
+        <div class="bar"><i></i><i></i><i></i><span>アクセシビリティ</span></div>
+        <div class="body">
+          <p class="desc">以下のアプリケーションにコンピュータの制御を許可します。</p>
+          <div class="list">
+            <div class="row"><span class="ico"></span><span class="skel"></span><span class="switch on"></span></div>
+            <div class="row"><span class="ico"></span><span class="skel" style="max-width:90px"></span><span class="switch"></span></div>
+            <div class="row hl"><img class="ico" src="../appicon.png" alt=""><span class="name">mBar</span><span class="switch on"></span></div>
+          </div>
+          <div class="tools"><span>+</span><span>−</span></div>
+        </div>
+      </div>
+    </div>
+    <figcaption>図：「システム設定を開く」をクリックして、リストでmBarのスイッチをオンにする</figcaption>
+  </figure>
+  <p class="ok">オンにすると、mBarの案内ウインドウに「✅ “アクセシビリティ”を許可しました」と表示され、約1.5秒後に自動的に<b class="ui">画面収録</b>の許可を求めます（手順3）。</p>
+  <p class="note"><strong>リストにmBarがない場合：</strong>案内ウインドウのmBarアイコンをリストにドラッグします。または、リストの下の<kbd>+</kbd>をクリックし、「アプリケーション」フォルダでmBarを選択して「開く」をクリックします。そのあと、スイッチをオンにします。</p>
+
+  <h3 id="helper">システム設定の横に表示される案内ウインドウ</h3>
+  <p>権限を1つ求めるたびに、mBarはシステム設定の横に小さなウインドウを表示し、その手順で何をすればよいかを案内します。許可されると自動的に更新され、続けて次の権限に進みます。閉じてしまっても、「権限」ページで「許可する」をクリックすれば再び表示されます。</p>
+  <figure>
+    <div class="stage" aria-hidden="true">
+      <div class="gpanel">
+        <div class="gp-title">“アクセシビリティ”を許可</div>
+        <div class="gp-steps">
+          <p>1. 開いたシステム設定のリストで“mBar”を探し、右側のスイッチをオンにします。</p>
+          <p>2. リストに“mBar”がない場合は、下のアイコンをリストにドラッグします。</p>
+          <p>3. スイッチがオンなのに未許可と表示される場合は、“mBar”を選択して下の“−”をクリックして削除し、アイコンをもう一度ドラッグします。または、“許可の記録をリセット”をクリックしてから、もう一度許可します。</p>
+          <p class="link">設定ガイド ↗</p>
+        </div>
+        <div class="gp-drag"><img src="../appicon.png" alt=""><span class="tag">A</span>ここからドラッグ</div>
+        <div class="gp-status"><span class="tag">B</span>⏳ 許可を待っています…（許可されると自動的に更新されます）</div>
+        <div class="gp-btns"><span class="mini"><span class="tag">C</span>システム設定をもう一度開く</span><span class="mini"><span class="tag">D</span>許可の記録をリセット</span><span class="grow"></span><span class="mini">完了</span></div>
+      </div>
+    </div>
+    <figcaption>図：mBarの案内ウインドウ</figcaption>
+  </figure>
+  <ul class="parts">
+    <li><span class="tag">A</span>リストにmBarがない場合は、このアイコンをシステム設定のリストにドラッグします。</li>
+    <li><span class="tag">B</span>許可の状態です。スイッチをオンにすると自動的に ✅ に変わるので、手動で更新する必要はありません。</li>
+    <li><span class="tag">C</span>システム設定を閉じたり、別のページに移動したりした場合に、クリックすると該当する権限のページに戻ります。</li>
+    <li><span class="tag">D</span>スイッチがオンなのに反映されない場合に、mBarの許可の記録を消去します。そのあと、もう一度スイッチをオンにします。</li>
+  </ul>
+</section>
+
+<section id="sr">
+  <h2><span class="num">3</span>「画面収録とシステムオーディオ録音」をオンにする</h2>
+  <ol class="steps">
+    <li>アクセシビリティを許可すると、mBarは続けてこの権限を求めます。「“mBar”でこのコンピュータの画面とオーディオを記録しようとしています。」というダイアログが表示されたら、<b class="ui">システム設定を開く</b>をクリックします。（自動的に始まらない場合は、「権限」ページで「画面収録」の右側にある「許可する」をクリックします。）</li>
+    <li>システム設定の「プライバシーとセキュリティ › 画面収録とシステムオーディオ録音」が開きます。上側の<b class="ui">画面収録とシステムオーディオ録音</b>のセクションでmBarを見つけ、右側のスイッチをオンにします（下側の<b class="ui">システムオーディオ録音のみ</b>はそのままで構いません）。リストにmBarがない場合は、手順2と同じように案内ウインドウのアイコンをドラッグします。</li>
+    <li>「“mBar”は、終了するまで画面の内容を収録できない場合があります。」と表示されたら、<b class="ui">終了して再度開く</b>をクリックします。</li>
+  </ol>
+  <figure>
+    <div class="stage" aria-hidden="true">
+      <div class="win">
+        <div class="bar"><i></i><i></i><i></i><span>画面収録とシステムオーディオ録音</span></div>
+        <div class="body">
+          <p class="group">画面収録とシステムオーディオ録音</p>
+          <div class="list">
+            <div class="row"><span class="ico"></span><span class="skel"></span><span class="switch"></span></div>
+            <div class="row hl"><img class="ico" src="../appicon.png" alt=""><span class="name">mBar</span><span class="switch on"></span></div>
+          </div>
+          <p class="group dim">システムオーディオ録音のみ</p>
+          <div class="list"><div class="row"><span class="ico"></span><span class="skel"></span><span class="switch"></span></div></div>
+        </div>
+      </div>
+      <div class="arrow">
+        <svg width="64" height="24" viewBox="0 0 64 24"><path d="M2 12h56M50 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="6 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <div class="dialog">
+        <img src="../appicon.png" alt="">
+        <strong>“mBar”は、終了するまで画面の内容を収録できない場合があります。</strong>
+        <p>“mBar”を今すぐ終了するか、あとで自分で終了するかを選択できます。</p>
+        <div class="btns"><span class="btn">あとで行う</span><span class="btn primary">終了して再度開く</span></div>
+      </div>
+    </div>
+    <figcaption>図：上側の「画面収録とシステムオーディオ録音」でスイッチをオンにしてから、「終了して再度開く」をクリック</figcaption>
+  </figure>
+  <p class="muted">「あとで行う」をクリックしても大丈夫です。案内ウインドウに「mBarを再起動」ボタンが表示されます。mBarが自動的に再度開かない場合は、「アプリケーション」フォルダから開いてください。</p>
+</section>
+
+<section id="done">
+  <h2><span class="num">4</span>有効になったか確認する</h2>
+  <ul>
+    <li>「権限」ページの上部に<b class="ui">すべての権限が許可されています</b>と表示されます。</li>
+    <li>さらに確かめたい場合は、「権限」ページの右上にある<b class="ui">権限を確認</b>をクリックします。mBarが実際にメニューバーアイコンを読み取って画面を取り込み、それぞれの権限が本当に有効かどうかを表示します。</li>
+    <li>メニューバーのmBarアイコンをクリックする（または⌃⌥Bを押す）と、隠れていたアイコンがメニューバーの下に一列に表示されます。アイコンをクリックすると、そのメニューが開きます。これで設定は完了です。</li>
+  </ul>
+  <figure>
+    <div class="stage" aria-hidden="true">
+      <div class="mbshot">
+        <div class="menubar"><i></i><i></i><img src="../appicon.png" alt=""><i></i><i></i><i></i></div>
+        <div class="panel"><i class="sel"></i><i></i><i></i><i></i><i></i></div>
+      </div>
+    </div>
+    <figcaption>図：mBarアイコンをクリックすると、メニューバーの下に隠れていたアイコンが表示される</figcaption>
+  </figure>
+</section>
+
+<section id="manual">
+  <h2>システム設定を自分で開く</h2>
+  <p>ダイアログと案内ウインドウを両方閉じてしまっても大丈夫です。「権限」ページでもう一度「許可する」をクリックするか、以下の順に自分で開きます。</p>
+  <p class="path">アップルメニュー › システム設定… › プライバシーとセキュリティ › アクセシビリティ</p>
+  <p class="path">アップルメニュー › システム設定… › プライバシーとセキュリティ › 画面収録とシステムオーディオ録音</p>
+  <p class="muted">「プライバシーとセキュリティ」は、システム設定のサイドバーの下の方にあります。</p>
+</section>
+
+<section id="faq" class="faq">
+  <h2>よくある質問</h2>
+  <details><summary>スイッチはオンなのに、mBarに「未許可」または「許可済み（未反映）」と表示される</summary><p>多くの場合、mBarを再インストールまたはアップデートしたあとに、古い許可の記録がシステムに残っていることが原因です。システム設定のリストでmBarを選択し、下の<kbd>−</kbd>をクリックして削除してから、mBarをもう一度ドラッグしてスイッチをオンにします。または、mBarの「権限」ページでその項目の「リセット」をクリックし、上の手順でもう一度許可します。</p></details>
+  <details><summary>パネルにアプリのアイコンが表示される（macOS 15）、またはmBarアイコンをクリックすると「権限」ページが開く（macOS 26）</summary><p>画面収録の権限がまだ反映されていません。macOS 26では、mBarはこの権限を使ってメニューバーにどのアイコンがあるかを判別するため、反映されていないとパネルは開きません。「画面収録とシステムオーディオ録音」でmBarのスイッチがオンになっていることを確認してから、mBarを終了してもう一度開きます（「権限」ページで「権限を確認」をクリックしたあとにも、「mBarを再起動」ボタンが表示されます）。</p></details>
+  <details><summary>mBarアイコンをクリックすると、パネルではなく「権限」ページが開く</summary><p><b class="ui">アクセシビリティ</b>がまだ許可されていません（macOS 26では、画面収録の権限が反映されていない場合もあります。前の質問を参照してください）。<b class="ui">アクセシビリティ</b>の右側にある「許可する」をクリックし、手順2のとおりにスイッチをオンにします。</p></details>
+  <details><summary>ダイアログで「拒否」をクリックしてしまった</summary><p>問題ありません。mBarはすでにリストに追加されていて、スイッチがオフになっているだけです。「権限」ページで「許可する」をクリックしてシステム設定を開き、mBarのスイッチを手動でオンにしてください。通常、ダイアログはもう表示されません。</p></details>
+  <details><summary>しばらくすると、mBarに画面収録を引き続き許可するかどうか再び確認される</summary><p>macOS 15以降では、画面を収録できるアプリについて、システムが定期的に再確認します。拡張モードを引き続き使う場合は、許可を続ける方を選択してください。</p></details>
+  <details><summary>これらの権限でmBarは何をしますか？</summary><p>メニューバーアイコンの位置を読み取る、アイコンの画像を取り込む、パネルで選んだアイコンを移動して開く、という目的にのみ使用します。mBarはインターネットに接続せず、ウインドウの内容を読み取らず、キー入力も記録しません。取り込んだ画像は保存もアップロードもしません。</p></details>
+  <details><summary>権限を取り消すには</summary><p>mBarアイコンを右クリックして<b class="ui">標準モード</b>に戻します（権限は必要ありません）。そのあと、システム設定でmBarのスイッチをオフにするか、mBarを選択して<kbd>−</kbd>をクリックして削除します。</p></details>
+  <details><summary>macOS 27で拡張モードが見つからない</summary><p>macOS 27以降では、メニューバーアイコンの管理機能がmacOSに組み込まれているため、mBarは拡張モードを提供せず、これらの権限も求めません。</p></details>
+  <details open><summary>それでも解決しない場合</summary><p><a href="mailto:345499860@qq.com">345499860@qq.com</a>宛てにメールでお問い合わせください。macOSのバージョンとmBarのバージョンを記載し、「権限」ページのスクリーンショットを添付してください。できるだけ早くお返事します。</p></details>
+</section>
+</main>
+
+<footer>
+  © 2026 Hangzhou Yimi Cultural and Creative Co., Ltd. · <a href="../index.html">サポート</a> · <a href="../privacy.html">プライバシーポリシー</a>
+  <div class="langs"><a href="../zh-Hans/permissions.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a> <a href="../zh-Hant/permissions.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a> <a href="../en/permissions.html" lang="en" hreflang="en">English</a> <a href="../ko/permissions.html" lang="ko" hreflang="ko">한국어</a> <a href="../de/permissions.html" lang="de" hreflang="de">Deutsch</a> <a href="../fr/permissions.html" lang="fr" hreflang="fr">Français</a> <a href="../es/permissions.html" lang="es" hreflang="es">Español</a> <a href="../it/permissions.html" lang="it" hreflang="it">Italiano</a> <a href="../pt-BR/permissions.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a> <a href="../nl/permissions.html" lang="nl" hreflang="nl">Nederlands</a> <a href="../sv/permissions.html" lang="sv" hreflang="sv">Svenska</a> <a href="../pl/permissions.html" lang="pl" hreflang="pl">Polski</a> <a href="../cs/permissions.html" lang="cs" hreflang="cs">Čeština</a> <a href="../ru/permissions.html" lang="ru" hreflang="ru">Русский</a></div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mBar · Permission Guide · 权限设置教程</title>
+<meta name="description" content="Step-by-step guide to the permissions mBar needs for Advanced Mode, in 15 languages.">
+<link rel="icon" href="appicon.png">
+<link rel="stylesheet" href="style.css">
+<script>
+(function () {
+  var codes = ["zh-Hans", "zh-Hant", "en", "ja", "ko", "de", "fr", "es", "it", "pt-BR", "nl", "sv", "pl", "cs", "ru"];
+  function match(tag) {
+    var t = String(tag || '').toLowerCase();
+    if (t.indexOf('zh') === 0) return /hant|-tw|-hk|-mo/.test(t) ? 'zh-Hant' : 'zh-Hans';
+    var base = t.split(/[-_]/)[0];
+    if (base === 'pt') return 'pt-BR';
+    for (var i = 0; i < codes.length; i++) if (codes[i].toLowerCase() === base) return codes[i];
+    return null;
+  }
+  var prefs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language];
+  var lang = 'en';
+  for (var i = 0; i < prefs.length; i++) { var m = match(prefs[i]); if (m) { lang = m; break; } }
+  location.replace(lang + '/permissions.html' + location.hash);
+})();
+</script>
+</head>
+<body>
+<!-- 由 mBar 主仓库 Design/Site/build.py 生成，不要直接改这个文件 -->
+<header>
+  <img src="appicon.png" alt="mBar">
+  <h1>Permission Guide</h1>
+  <p>权限设置教程 · Choose your language</p>
+</header>
+<main>
+<section>
+  <ul>
+    <li><a href="zh-Hans/permissions.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li>
+    <li><a href="zh-Hant/permissions.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li>
+    <li><a href="en/permissions.html" lang="en" hreflang="en">English</a></li>
+    <li><a href="ja/permissions.html" lang="ja" hreflang="ja">日本語</a></li>
+    <li><a href="ko/permissions.html" lang="ko" hreflang="ko">한국어</a></li>
+    <li><a href="de/permissions.html" lang="de" hreflang="de">Deutsch</a></li>
+    <li><a href="fr/permissions.html" lang="fr" hreflang="fr">Français</a></li>
+    <li><a href="es/permissions.html" lang="es" hreflang="es">Español</a></li>
+    <li><a href="it/permissions.html" lang="it" hreflang="it">Italiano</a></li>
+    <li><a href="pt-BR/permissions.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li>
+    <li><a href="nl/permissions.html" lang="nl" hreflang="nl">Nederlands</a></li>
+    <li><a href="sv/permissions.html" lang="sv" hreflang="sv">Svenska</a></li>
+    <li><a href="pl/permissions.html" lang="pl" hreflang="pl">Polski</a></li>
+    <li><a href="cs/permissions.html" lang="cs" hreflang="cs">Čeština</a></li>
+    <li><a href="ru/permissions.html" lang="ru" hreflang="ru">Русский</a></li>
+  </ul>
+</section>
+</main>
+<footer>© 2026 Hangzhou Yimi Cultural and Creative Co., Ltd. · <a href="index.html">Support</a> · <a href="privacy.html">Privacy Policy</a></footer>
+</body>
+</html>
