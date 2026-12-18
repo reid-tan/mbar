@@ -32,7 +32,7 @@
   <ul>
     <li><strong>设置</strong>：模式、自动收起时间、快捷键、展开方式、自动显示的条件、语言等。使用聚合模式时，还会保存你设为「始终隐藏」的图标，以及每个 App 上次成功打开菜单的方式；这两项一般只记录 App 的标识（例如 com.example.app）。如果你设为「始终隐藏」的图标认不出属于哪个 App，则改为保存系统给这个图标的名称（例如 Item-0）、图标的大小，以及由图标形状和颜色算出的一段校验码，用来在下次启动时认出它；校验码不是图片，也无法还原成图片。以上都不包含图标画面。这些设置保存在本 App 的沙盒容器里，只存在于你的 Mac 上，删除本 App 后可一并删除。</li>
     <li><strong>菜单栏图标的位置和鼠标位置</strong>：本 App 读取菜单栏上图标的位置和大小，以及鼠标是否停在菜单栏上，用来判断是否该展开或收起图标、菜单是否已经打开。除了上面说的「始终隐藏」图标的大小，这些信息只在运行时使用，不会保存；所有信息都不会上传。</li>
-    <li><strong>聚合模式（可选，1.2.0 起，macOS 15～26）</strong>：只有你选择聚合模式并授予下面的权限后，本 App 才会读取菜单栏图标所属 App 的名称和图标的名称、截取被隐藏的菜单栏图标的画面，并在你点击面板里的图标时模拟拖动和点击来打开它。截图只保存在内存里用来显示面板，不写入磁盘，退出 App 后即消失。这些信息都不会上传。</li>
+    <li><strong>聚合模式（可选，1.2.0 起，macOS 15～26）</strong>：只有你选择聚合模式并授予下面的权限后，本 App 才会读取菜单栏图标所属 App 的名称和图标的名称、截取菜单栏图标的画面（包括正常显示的和被隐藏的），并在你点击面板里的图标，或在右键菜单、「菜单栏图标」页里移动图标时，模拟拖动和点击来打开或移动它。截图只保存在内存里，用来显示面板和「菜单栏图标」页、识别设为「始终隐藏」的图标，不写入磁盘，退出 App 后即消失。这些信息都不会上传。</li>
     <li><strong>显示器和电源状态</strong>：本 App 读取是否连接了外接显示器、是否接通电源，用于「自动显示」。这些信息只在运行时使用，不会保存或上传。</li>
     <li><strong>诊断信息</strong>：本 App 会向 macOS 的系统日志写入少量运行信息（例如没能识别的菜单栏图标所属 App 的名称），用于排查问题。它们只保存在你的 Mac 上，由系统按自己的规则清理，我们无法读取。</li>
   </ul>
@@ -40,8 +40,8 @@
   <h2>系统权限</h2>
   <p>普通模式不需要任何系统权限。聚合模式需要以下两项，只有你选择聚合模式时才会申请，你可以随时在「系统设置 › 隐私与安全性」里撤销：</p>
   <ul>
-    <li><strong>辅助功能</strong>：读取菜单栏图标的名称和位置，模拟 ⌘ 拖动和点击来移动、打开你在面板里选中的图标，也让你能用键盘、旁白（VoiceOver）和语音控制操作面板。本 App 不读取其他窗口的内容，不监听键盘输入。</li>
-    <li><strong>屏幕录制（录屏与系统录音）</strong>：截取菜单栏图标的画面显示在面板里；macOS 26 上还用来识别菜单栏上有哪些图标。只截取菜单栏图标本身，不录制屏幕上的其他内容，也不录制声音。</li>
+    <li><strong>辅助功能</strong>：读取菜单栏图标的名称和位置，模拟 ⌘ 拖动和点击来打开你在面板里选中的图标，或移动你在右键菜单、「菜单栏图标」页里指定的图标，也让你能用键盘、旁白（VoiceOver）和语音控制操作面板。本 App 不读取其他窗口的内容，不监听键盘输入。</li>
+    <li><strong>屏幕录制（录屏与系统录音）</strong>：截取菜单栏图标的画面，显示在面板和「菜单栏图标」页里；macOS 26 上还用来识别菜单栏上有哪些图标。只截取菜单栏图标本身，不录制屏幕上的其他内容，也不录制声音。</li>
   </ul>
   <p>本 App 不请求自动化等其他权限。授权步骤见<a href="zh-Hans/permissions.html">权限设置教程</a>。</p>
 
@@ -66,7 +66,7 @@
   <ul>
     <li><strong>Settings</strong>: mode, auto-hide delay, shortcut, how icons are shown, the Show Automatically conditions, language and similar preferences. In Advanced Mode the App also remembers which icons you set to always stay hidden and how it last opened each app’s menu; these normally record only app identifiers (such as com.example.app). If the App cannot tell which app an icon you set to always stay hidden belongs to, it instead saves the name macOS gives that icon (such as Item-0), the icon’s size and a short code (hash) computed from its shape and colors, so it can recognize the icon the next time it starts. The code is not an image and cannot be turned back into one. Icon images are never saved. Settings are stored in the App’s sandbox container on your Mac only, and can be removed together with the App.</li>
     <li><strong>Menu bar icon and pointer positions</strong>: the App reads the position and size of menu bar icons and whether the pointer is over the menu bar, to decide when to show or hide icons and whether a menu is open. Apart from the size of always-hidden icons described above, this information is used only while the App is running and is not saved. None of it is uploaded.</li>
-    <li><strong>Advanced Mode (optional, from version 1.2.0, macOS 15 to 26)</strong>: only after you choose Advanced Mode and grant the permissions below, the App reads the names of menu bar icons and of the apps they belong to, captures images of the hidden menu bar icons, and simulates a drag and a click to open the icon you pick in its panel. Captures are kept in memory only to draw the panel; they are never written to disk and are gone when the App quits. None of this is uploaded.</li>
+    <li><strong>Advanced Mode (optional, from version 1.2.0, macOS 15 to 26)</strong>: only after you choose Advanced Mode and grant the permissions below, the App reads the names of menu bar icons and of the apps they belong to, captures images of menu bar icons (both visible and hidden), and simulates a drag and a click to open the icon you pick in its panel or to move an icon when you choose a new place for it from its right-click menu or on the Menu Bar Icons page. Captures are kept in memory only, to draw the panel and the Menu Bar Icons page and to recognize icons set to always stay hidden; they are never written to disk and are gone when the App quits. None of this is uploaded.</li>
     <li><strong>Display and power status</strong>: the App checks whether an external display is connected and whether the Mac is on power, for Show Automatically. This information is used only while the App is running and is never saved or uploaded.</li>
     <li><strong>Diagnostics</strong>: the App writes a few status messages to the macOS system log (for example, the name of the app that owns a menu bar icon it could not identify) to help with troubleshooting. They stay on your Mac, are removed by macOS on its own schedule, and are not accessible to us.</li>
   </ul>
@@ -74,8 +74,8 @@
   <h2>System permissions</h2>
   <p>Normal Mode needs no system permissions. Advanced Mode needs the two below. The App asks for them only when you choose Advanced Mode, and you can revoke them at any time in System Settings › Privacy &amp; Security:</p>
   <ul>
-    <li><strong>Accessibility</strong>: reads the names and positions of menu bar icons and simulates a Command-drag and a click to move and open the icon you pick in the panel. It also lets you use the panel with the keyboard, VoiceOver and Voice Control. The App does not read the contents of other windows and does not monitor keystrokes.</li>
-    <li><strong>Screen Recording (Screen &amp; System Audio Recording)</strong>: captures images of menu bar icons to show them in the panel; on macOS 26 it is also used to tell which icons are in the menu bar. Only the menu bar icons themselves are captured, never anything else on screen, and no audio is recorded.</li>
+    <li><strong>Accessibility</strong>: reads the names and positions of menu bar icons and simulates a Command-drag and a click to open the icon you pick in the panel, or to move an icon you choose from its right-click menu or on the Menu Bar Icons page. It also lets you use the panel with the keyboard, VoiceOver and Voice Control. The App does not read the contents of other windows and does not monitor keystrokes.</li>
+    <li><strong>Screen Recording (Screen &amp; System Audio Recording)</strong>: captures images of menu bar icons to show them in the panel and on the Menu Bar Icons page; on macOS 26 it is also used to tell which icons are in the menu bar. Only the menu bar icons themselves are captured, never anything else on screen, and no audio is recorded.</li>
   </ul>
   <p>The App does not request Automation or any other permission. See the <a href="en/permissions.html">permission setup guide</a> for how to grant them.</p>
 
