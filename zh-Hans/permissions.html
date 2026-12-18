@@ -32,45 +32,45 @@
     <summary aria-label="Language">🌐 简体中文</summary>
     <div class="menu-list"><a href="../zh-Hans/permissions.html" lang="zh-Hans" hreflang="zh-Hans" aria-current="page">简体中文</a><a href="../zh-Hant/permissions.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="../en/permissions.html" lang="en" hreflang="en">English</a><a href="../ja/permissions.html" lang="ja" hreflang="ja">日本語</a><a href="../ko/permissions.html" lang="ko" hreflang="ko">한국어</a><a href="../de/permissions.html" lang="de" hreflang="de">Deutsch</a><a href="../fr/permissions.html" lang="fr" hreflang="fr">Français</a><a href="../es/permissions.html" lang="es" hreflang="es">Español</a><a href="../it/permissions.html" lang="it" hreflang="it">Italiano</a><a href="../pt-BR/permissions.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="../nl/permissions.html" lang="nl" hreflang="nl">Nederlands</a><a href="../sv/permissions.html" lang="sv" hreflang="sv">Svenska</a><a href="../pl/permissions.html" lang="pl" hreflang="pl">Polski</a><a href="../cs/permissions.html" lang="cs" hreflang="cs">Čeština</a><a href="../ru/permissions.html" lang="ru" hreflang="ru">Русский</a></div>
   </details>
-  <img src="../appicon.png" alt="mBar">
+  <img src="../guide-icon.png" alt="">
   <h1>权限设置教程</h1>
-  <p>解锁聚合模式需要两项权限，跟着做大约 1 分钟</p>
-  <nav>
-    <a href="#start">开始</a>
-    <a href="#ax">辅助功能</a>
-    <a href="#sr">屏幕录制</a>
-    <a href="#faq">常见问题</a>
-    <a href="../index.html">技术支持</a>
-  </nav>
+  <p>聚合模式要用两项权限，打开两个开关就好</p>
 </header>
+<nav class="toc">
+  <a href="#start"><i>1</i>聚合模式</a>
+  <a href="#ax"><i>2</i>辅助功能</a>
+  <a href="#sr"><i>3</i>屏幕录制</a>
+  <a href="#done"><i>4</i>检查权限</a>
+  <a href="#faq">常见问题</a>
+</nav>
 
 <main>
 <section id="before">
   <h2>先看这里</h2>
   <ul>
     <li>只有<b class="ui">聚合模式</b>需要权限，它只在 macOS 15～26 上提供。用<b class="ui">普通模式</b>不需要任何权限，可以不看这篇。</li>
-    <li>一共两项：<b class="ui">辅助功能</b>和<b class="ui">录屏与系统录音</b>（mBar 里叫<b class="ui">屏幕录制</b>）。</li>
-    <li>选聚合模式后，mBar 会<strong>依次申请这两项</strong>：每一项都会弹出系统询问框、打开系统设置对应的页面，你只要<strong>打开 mBar 的开关</strong>。</li>
+    <li>选聚合模式后，mBar 会<strong>依次申请两项权限</strong>。每一项都一样：点掉系统询问框，系统设置会自动打开，再<strong>打开 mBar 的开关</strong>。</li>
   </ul>
   <div class="uses">
-    <div><strong>辅助功能</strong><span>点面板里的图标时，把它临时移进菜单栏并点开它的菜单（模拟一次 ⌘ 拖动和点击）。帮你移动图标，以及用键盘、旁白（VoiceOver）和语音控制操作面板时也靠它。</span></div>
-    <div><strong>录屏与系统录音</strong><span>截取菜单栏图标，显示在面板和「菜单栏图标」页里；macOS 26 上还要靠它认出菜单栏上有哪些图标。不录制声音。</span></div>
+    <div><strong>辅助功能</strong><span>打开或移动你选中的图标（模拟一次 ⌘ 拖动和点击）。不管是用鼠标、键盘、旁白（VoiceOver）还是语音控制选中，都靠它。</span></div>
+    <div><strong>录屏与系统录音 <small>mBar: 屏幕录制</small></strong><span>截取菜单栏图标，显示在面板和「菜单栏图标」页里。macOS 26 上还要靠它认出有哪些图标。不录制声音。</span></div>
   </div>
-  <p class="muted">mBar 不联网。截图只放在内存里，用来显示和识别菜单栏图标，不保存到磁盘，也不会发送到任何地方。</p>
+  <p class="muted">mBar 不联网。截图只放在内存里，不保存也不上传。只有把认不出所属 App 的图标设为「始终隐藏」时，才会在这台 Mac 上保存一个由外观算出的特征值（不是图片），用来下次认出它。</p>
 </section>
 
 <section id="start">
   <h2><span class="num">1</span>选择聚合模式</h2>
-  <p>右键点菜单栏上的 mBar 图标，选<b class="ui">聚合模式</b>（也可以在主窗口的<b class="ui">通用</b>页把<b class="ui">模式</b>改成<b class="ui">聚合模式</b>）。还没授权时，mBar 会打开主窗口的<b class="ui">权限</b>页，并马上开始申请第一项<b class="ui">辅助功能</b>，直接看第 2 步。</p>
+  <p>右键点菜单栏上的 mBar 图标，选<b class="ui">聚合模式</b>。mBar 会打开主窗口的<b class="ui">权限</b>页，并马上开始申请第一项<b class="ui">辅助功能</b>。</p>
   <figure>
     <div class="stage" aria-hidden="true">
       <div class="popmenu">
         <div class="mi">显示隐藏的图标<span class="sc">⌃⌥B</span></div>
         <div class="sep"></div>
-        <div class="mi">普通模式</div>
-        <div class="mi on hl">聚合模式</div>
+        <div class="mi on">普通模式</div>
+        <div class="mi hl">聚合模式</div>
         <div class="sep"></div>
         <div class="mi">打开主窗口…</div>
+        <div class="mi">管理菜单栏图标…</div>
         <div class="mi">退出 mBar</div>
       </div>
       <div class="arrow">
@@ -78,13 +78,13 @@
       </div>
       <div class="pane">
         <div class="h"><span>权限</span><span class="link">图文教程 ↗</span></div>
-        <div class="pcard"><span class="name">辅助功能<span class="pill">● 未授权</span></span><span class="mini primary ring">去授权</span><span class="mini">重置</span></div>
-        <div class="pcard"><span class="name">屏幕录制<span class="pill">● 未授权</span></span><span class="mini primary">去授权</span><span class="mini">重置</span></div>
+        <div class="pcard"><span class="name">辅助功能 <span class="pill">● 未授权</span></span><span class="acts"><span class="mini primary">去授权</span><span class="mini">重置</span></span></div>
+        <div class="pcard"><span class="name">屏幕录制 <span class="pill">● 未授权</span></span><span class="acts"><span class="mini primary">去授权</span><span class="mini">重置</span></span></div>
       </div>
     </div>
     <figcaption>示意图：右键菜单里选「聚合模式」，mBar 打开「权限」页</figcaption>
   </figure>
-  <p class="muted">以后想自己授权：右键 mBar 图标 →「打开主窗口…」→ 左侧选「权限」，点对应权限右边的「去授权」。「权限」页上的「图文教程」会打开这篇教程。</p>
+  <p class="muted">也可以从右键菜单点「打开主窗口…」，在「通用」页选聚合模式。以后要补授权，到「权限」页点「去授权」。</p>
 </section>
 
 <section id="ax">
@@ -97,10 +97,10 @@
   <figure>
     <div class="stage" aria-hidden="true">
       <div class="dialog">
-        <img src="../appicon.png" alt="">
+        <img src="../guide-icon.png" alt="">
         <strong>“mBar”想要使用辅助功能来控制这台电脑。</strong>
         <p>在“系统设置”的“隐私与安全性”设置中允许此应用程序访问。</p>
-        <div class="btns"><span class="btn">拒绝</span><span class="btn primary">打开系统设置</span></div>
+        <div class="btns"><span class="btn">拒绝</span><span class="btn primary"><span class="tag pin">1</span>打开系统设置</span></div>
       </div>
       <div class="arrow">
         <svg width="64" height="24" viewBox="0 0 64 24"><path d="M2 12h56M50 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="6 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -113,7 +113,7 @@
           <div class="list">
             <div class="row"><span class="ico"></span><span class="skel"></span><span class="switch on"></span></div>
             <div class="row"><span class="ico"></span><span class="skel" style="max-width:90px"></span><span class="switch"></span></div>
-            <div class="row hl"><img class="ico" src="../appicon.png" alt=""><span class="name">mBar</span><span class="switch on"></span></div>
+            <div class="row hl"><img class="ico" src="../guide-icon.png" alt=""><span class="name">mBar</span><span class="tag">2</span><span class="switch on"></span></div>
           </div>
           <div class="tools"><span>+</span><span>−</span></div>
         </div>
@@ -122,33 +122,9 @@
     <figcaption>示意图：点「打开系统设置」，在列表里打开 mBar 的开关</figcaption>
   </figure>
   <p class="ok">打开后，mBar 的引导小窗会显示「✅ “辅助功能”已授权」，大约 1.5 秒后自动开始申请<b class="ui">屏幕录制</b>（第 3 步）。</p>
+  <p class="note"><strong>系统设置没有打开？</strong>先找一下系统询问框，它可能被别的窗口挡住了。mBar 会等你点掉它，再打开系统设置。</p>
   <p class="note"><strong>列表里没有 mBar？</strong>把引导小窗里的 mBar 图标拖进列表；或者点列表下方的 <kbd>+</kbd>，在「应用程序」里选中 mBar，点「打开」。然后打开它的开关。</p>
-
-  <h3 id="helper">旁边浮出的引导小窗</h3>
-  <p>每申请一项权限，mBar 都会在系统设置旁边浮出一个小窗，写着这一步要做什么。授权后它会自动更新，并接着带你做下一项；关掉也没关系，在「权限」页点「去授权」就会重新出现。</p>
-  <figure>
-    <div class="stage" aria-hidden="true">
-      <div class="gpanel">
-        <div class="gp-title">授予“辅助功能”权限</div>
-        <div class="gp-steps">
-          <p>1、在打开的系统设置列表里找到“mBar”，打开它右边的开关。</p>
-          <p>2、如果列表里没有“mBar”，把下面的图标拖进列表。</p>
-          <p>3、如果开关已经打开却仍显示未授权：选中“mBar”点下方的“−”删除，再把图标拖进去；或者点“重置授权记录”后重新授权。</p>
-          <p class="link">图文教程 ↗</p>
-        </div>
-        <div class="gp-drag"><img src="../appicon.png" alt=""><span class="tag">A</span>拖动此处</div>
-        <div class="gp-status"><span class="tag">B</span>⏳ 等待授权…（授权后这里会自动更新）</div>
-        <div class="gp-btns"><span class="mini"><span class="tag">C</span>重新打开系统设置</span><span class="mini"><span class="tag">D</span>重置授权记录</span><span class="grow"></span><span class="mini">完成</span></div>
-      </div>
-    </div>
-    <figcaption>示意图：mBar 的引导小窗</figcaption>
-  </figure>
-  <ul class="parts">
-    <li><span class="tag">A</span>列表里没有 mBar 时，把这个图标拖进系统设置的列表。</li>
-    <li><span class="tag">B</span>授权状态，打开开关后会自动变成 ✅，不用手动刷新。</li>
-    <li><span class="tag">C</span>系统设置被关掉或切到了别的页面时，点它回到对应的权限页。</li>
-    <li><span class="tag">D</span>开关开着却不生效时，清除 mBar 的授权记录，再重新打开开关。</li>
-  </ul>
+  <p class="muted"><a href="#helper">旁边浮出的引导小窗 ↓</a></p>
 </section>
 
 <section id="sr">
@@ -166,7 +142,7 @@
           <p class="group">录屏与系统录音</p>
           <div class="list">
             <div class="row"><span class="ico"></span><span class="skel"></span><span class="switch"></span></div>
-            <div class="row hl"><img class="ico" src="../appicon.png" alt=""><span class="name">mBar</span><span class="switch on"></span></div>
+            <div class="row hl"><img class="ico" src="../guide-icon.png" alt=""><span class="name">mBar</span><span class="tag">2</span><span class="switch on"></span></div>
           </div>
           <p class="group dim">仅系统录音</p>
           <div class="list"><div class="row"><span class="ico"></span><span class="skel"></span><span class="switch"></span></div></div>
@@ -176,10 +152,10 @@
         <svg width="64" height="24" viewBox="0 0 64 24"><path d="M2 12h56M50 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="6 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </div>
       <div class="dialog">
-        <img src="../appicon.png" alt="">
+        <img src="../guide-icon.png" alt="">
         <strong>“mBar”将无法录制屏幕内容，直至退出。</strong>
         <p>你可以选择现在退出“mBar”，或者稍后自行退出。</p>
-        <div class="btns"><span class="btn">以后</span><span class="btn primary">退出并重新打开</span></div>
+        <div class="btns"><span class="btn">以后</span><span class="btn primary"><span class="tag pin">3</span>退出并重新打开</span></div>
       </div>
     </div>
     <figcaption>示意图：开的是上面「录屏与系统录音」一栏，然后点「退出并重新打开」</figcaption>
@@ -194,10 +170,11 @@
     <li>想再确认一下，点「权限」页右上的<b class="ui">检查权限</b>：mBar 会实际读一次菜单栏图标并截图，告诉你每项权限是不是真的生效。</li>
     <li>点菜单栏上的 mBar 图标（或按 ⌃⌥B），下方弹出一排被收起的图标，点哪个就打开哪个的菜单。到这里就设置好了。</li>
   </ul>
+  <p class="muted">旁白（VoiceOver）开着时，Control + Option 归旁白使用，请改按 ⌃⌘M。</p>
   <figure>
     <div class="stage" aria-hidden="true">
       <div class="mbshot">
-        <div class="menubar"><i></i><i></i><img src="../appicon.png" alt=""><i></i><i></i><i></i></div>
+        <div class="menubar"><i></i><i></i><img src="../guide-icon.png" alt=""><i></i><i></i><i></i></div>
         <div class="panel"><i class="sel"></i><i></i><i></i><i></i><i></i></div>
       </div>
     </div>
@@ -205,8 +182,36 @@
   </figure>
 </section>
 
-<section id="manual">
-  <h2>自己打开系统设置</h2>
+<section id="helper">
+  <h2>旁边浮出的引导小窗</h2>
+  <p>每申请一项权限，mBar 都会在系统设置旁边浮出一个小窗，写着这一步要做什么。授权后它会自动更新，并接着带你做下一项；关掉也没关系，在「权限」页点「去授权」就会重新出现。</p>
+  <div class="split">
+    <figure>
+      <div class="stage" aria-hidden="true">
+        <div class="gpanel">
+          <div class="gp-title">授予“辅助功能”权限</div>
+          <div class="gp-steps">
+            <p>1、在打开的系统设置列表里找到“mBar”，打开它右边的开关。</p>
+            <p>2、如果列表里没有“mBar”，把下面的图标拖进列表。</p>
+            <p>3、如果开关已经打开却仍显示未授权：选中“mBar”点下方的“−”删除，再把图标拖进去；或者点“重置授权记录”后重新授权。</p>
+            <p class="link">图文教程 ↗</p>
+          </div>
+          <div class="gp-drag"><img src="../guide-icon.png" alt=""><span class="tag">A</span>拖动此处</div>
+          <div class="gp-status"><span class="tag">B</span>⏳ 等待授权…（授权后这里会自动更新）</div>
+          <div class="gp-btns"><span class="mini"><span class="tag pin">C</span>重新打开系统设置</span><span class="mini"><span class="tag pin">D</span>重置授权记录</span><span class="grow"></span><span class="mini">完成</span></div>
+        </div>
+      </div>
+      <figcaption>示意图：mBar 的引导小窗</figcaption>
+    </figure>
+    <ul class="parts">
+      <li><span class="tag">A</span>列表里没有 mBar 时，把这个图标拖进系统设置的列表。</li>
+      <li><span class="tag">B</span>授权状态，打开开关后会自动变成 ✅，不用手动刷新。</li>
+      <li><span class="tag">C</span>系统设置被关掉或切到了别的页面时，点它回到对应的权限页。</li>
+      <li><span class="tag">D</span>开关开着却不生效时，清除 mBar 的授权记录，再重新打开开关。</li>
+    </ul>
+  </div>
+
+  <h3 id="manual">自己打开系统设置</h3>
   <p>询问框和引导小窗都关掉了也没关系：在「权限」页再点一次「去授权」，或者按下面的路径自己打开。</p>
   <p class="path">苹果菜单 › 系统设置… › 隐私与安全性 › 辅助功能</p>
   <p class="path">苹果菜单 › 系统设置… › 隐私与安全性 › 录屏与系统录音</p>
@@ -216,11 +221,12 @@
 <section id="faq" class="faq">
   <h2>常见问题</h2>
   <details><summary>开关已经打开了，mBar 还显示「未授权」或「已授权但不生效」？</summary><p>多半是重新安装或更新 mBar 后，系统里还留着旧的授权记录。在系统设置的列表里选中 mBar，点下方的 <kbd>−</kbd> 删掉，再把 mBar 拖进去、打开开关。也可以在 mBar「权限」页点这一项的「重置」，然后按上面的步骤重新授权。</p></details>
-  <details><summary>面板里显示的是 App 图标（macOS 15），或者点 mBar 图标打开的是「权限」页（macOS 26）？</summary><p>录屏权限还没生效。macOS 26 上 mBar 要靠它才能认出菜单栏上有哪些图标，所以没生效时面板不会打开。确认「录屏与系统录音」里 mBar 的开关已打开，然后退出 mBar 再重新打开（在「权限」页点「检查权限」后，也会出现「重启 mBar」按钮）。</p></details>
-  <details><summary>点 mBar 图标后打开的是「权限」页，没有弹出面板？</summary><p>说明<b class="ui">辅助功能</b>还没授权（macOS 26 上也可能是屏幕录制没生效，见上一条）。点<b class="ui">辅助功能</b>右边的「去授权」，按第 2 步打开开关即可。</p></details>
-  <details><summary>询问框里点了「拒绝」？</summary><p>没关系，mBar 已经在列表里了，只是开关是关的。在「权限」页点「去授权」打开系统设置，手动打开 mBar 的开关就行。系统一般不会再弹询问框。</p></details>
+  <details><summary>点 mBar 图标打开的是「权限」页，没有弹出面板？</summary><p>说明有权限还没生效。哪一项显示「未授权」，就点它右边的「去授权」，打开开关。两个开关都已经打开的话，退出 mBar 再重新打开；还是不行就看上一条。</p></details>
+  <details><summary>面板里显示的是 App 图标，不是菜单栏上的样子（macOS 15）？</summary><p><b class="ui">屏幕录制</b>还没生效。确认「录屏与系统录音」里 mBar 的开关已打开，然后退出 mBar 再重新打开。</p></details>
+  <details><summary>有的图标叫「未知图标」，是权限没生效吗？</summary><p>不是。macOS 26 不告诉 mBar 这些图标属于哪个 App，所以只能这样显示。点它一样能打开菜单。</p></details>
+  <details><summary>询问框里点了「拒绝」？</summary><p>没关系，mBar 一样会打开系统设置，而且已经在列表里了。打开它的开关就行。</p></details>
   <details><summary>过一段时间系统又问是否继续允许 mBar 录屏？</summary><p>macOS 15 起，系统会定期向有录屏权限的 App 再确认一次。想继续用聚合模式就选择继续允许。</p></details>
-  <details><summary>给了这两项权限，mBar 会做什么？</summary><p>只用来读取菜单栏图标的位置、截取图标画面、移动和点开你选中的图标。mBar 不联网，不读取窗口内容，不记录键盘输入，截图不保存也不上传。</p></details>
+  <details><summary>给了这两项权限，mBar 会做什么？</summary><p>只用来读取菜单栏图标的位置、截取图标画面、移动和点开你选中的图标。mBar 不联网，不读取窗口内容，不记录键盘输入，截图不保存也不上传。 <a href="../privacy.html">隐私政策</a></p></details>
   <details><summary>不想给权限了，怎么撤销？</summary><p>右键 mBar 图标切回<b class="ui">普通模式</b>（不需要任何权限），再到系统设置里关掉 mBar 的开关，或选中它点 <kbd>−</kbd> 删除。</p></details>
   <details><summary>macOS 27 上找不到聚合模式？</summary><p>macOS 27 起系统自带菜单栏图标管理，mBar 在这些系统上不提供聚合模式，也不会申请这两项权限。</p></details>
   <details open><summary>还是不行？</summary><p>发邮件到 <a href="mailto:345499860@qq.com">345499860@qq.com</a>，写上 macOS 版本、mBar 版本，附上「权限」页的截图，我们会尽快回复。</p></details>

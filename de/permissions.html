@@ -32,45 +32,45 @@
     <summary aria-label="Language">🌐 Deutsch</summary>
     <div class="menu-list"><a href="../zh-Hans/permissions.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="../zh-Hant/permissions.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="../en/permissions.html" lang="en" hreflang="en">English</a><a href="../ja/permissions.html" lang="ja" hreflang="ja">日本語</a><a href="../ko/permissions.html" lang="ko" hreflang="ko">한국어</a><a href="../de/permissions.html" lang="de" hreflang="de" aria-current="page">Deutsch</a><a href="../fr/permissions.html" lang="fr" hreflang="fr">Français</a><a href="../es/permissions.html" lang="es" hreflang="es">Español</a><a href="../it/permissions.html" lang="it" hreflang="it">Italiano</a><a href="../pt-BR/permissions.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="../nl/permissions.html" lang="nl" hreflang="nl">Nederlands</a><a href="../sv/permissions.html" lang="sv" hreflang="sv">Svenska</a><a href="../pl/permissions.html" lang="pl" hreflang="pl">Polski</a><a href="../cs/permissions.html" lang="cs" hreflang="cs">Čeština</a><a href="../ru/permissions.html" lang="ru" hreflang="ru">Русский</a></div>
   </details>
-  <img src="../appicon.png" alt="mBar">
+  <img src="../guide-icon.png" alt="">
   <h1>Berechtigungen einrichten</h1>
-  <p>Der erweiterte Modus braucht zwei Berechtigungen. Das dauert etwa eine Minute.</p>
-  <nav>
-    <a href="#start">Start</a>
-    <a href="#ax">Bedienungshilfen</a>
-    <a href="#sr">Bildschirmaufnahme</a>
-    <a href="#faq">Häufige Fragen</a>
-    <a href="../index.html">Support</a>
-  </nav>
+  <p>Der erweiterte Modus braucht zwei Berechtigungen. Du musst nur zwei Schalter aktivieren.</p>
 </header>
+<nav class="toc">
+  <a href="#start"><i>1</i>Erweiterter Modus</a>
+  <a href="#ax"><i>2</i>Bedienungshilfen</a>
+  <a href="#sr"><i>3</i>Bildschirmaufnahme</a>
+  <a href="#done"><i>4</i>Prüfen</a>
+  <a href="#faq">Häufige Fragen</a>
+</nav>
 
 <main>
 <section id="before">
   <h2>Bevor du beginnst</h2>
   <ul>
     <li>Nur <b class="ui">Erweiterter Modus</b> braucht Berechtigungen, und diesen Modus gibt es unter macOS 15 bis 26. <b class="ui">Normaler Modus</b> kommt ganz ohne Berechtigungen aus. Wenn du ihn verwendest, kannst du diese Anleitung überspringen.</li>
-    <li>Es sind zwei: <b class="ui">Bedienungshilfen</b> und <b class="ui">Aufnahme von Bildschirm &amp; Systemaudio</b> (in mBar heißt sie <b class="ui">Bildschirmaufnahme</b>).</li>
-    <li>Wenn du den erweiterten Modus wählst, fragt mBar <strong>nacheinander nach beiden</strong>. Jedes Mal zeigt macOS eine Abfrage an und öffnet die passende Seite in den Systemeinstellungen. Du musst nur <strong>den Schalter für mBar aktivieren</strong>.</li>
+    <li>Wenn du den erweiterten Modus wählst, fragt mBar <strong>nacheinander nach zwei Berechtigungen</strong>. Beide Male läuft es gleich: Du beantwortest die Abfrage von macOS, die Systemeinstellungen öffnen sich und du <strong>aktivierst den Schalter für mBar</strong>.</li>
   </ul>
   <div class="uses">
-    <div><strong>Bedienungshilfen</strong><span>Wenn du im Panel auf ein Symbol klickst, holt mBar es kurz in die Menüleiste und öffnet sein Menü (wie Ziehen bei gedrückter Befehlstaste und ein Klick). Auch das Verschieben von Symbolen und die Bedienung des Panels per Tastatur, VoiceOver oder Sprachsteuerung brauchen diese Berechtigung.</span></div>
-    <div><strong>Aufnahme von Bildschirm &amp; Systemaudio</strong><span>Nimmt die Menüleistensymbole auf, damit sie im Panel und auf der Seite „Menüleiste“ angezeigt werden können. Unter macOS 26 braucht mBar sie außerdem, um zu erkennen, welche Symbole in der Menüleiste sind. Es wird kein Ton aufgenommen.</span></div>
+    <div><strong>Bedienungshilfen</strong><span>Öffnet oder bewegt das Symbol, das du auswählst (wie Ziehen bei gedrückter Befehlstaste und ein Klick), egal ob mit Maus, Tastatur, VoiceOver oder Sprachsteuerung.</span></div>
+    <div><strong>Aufnahme von Bildschirm &amp; Systemaudio <small>mBar: Bildschirmaufnahme</small></strong><span>Nimmt die Menüleistensymbole auf, um sie im Panel und auf der Seite „Menüleiste“ anzuzeigen. Unter macOS 26 braucht mBar sie außerdem, um zu erkennen, welche Symbole es gibt. Es wird kein Ton aufgenommen.</span></div>
   </div>
-  <p class="muted">mBar stellt keine Internetverbindung her. Aufnahmen bleiben nur im Arbeitsspeicher, um Menüleistensymbole anzuzeigen und wiederzuerkennen. Sie werden nie auf dem Mac gespeichert oder irgendwohin gesendet.</p>
+  <p class="muted">mBar stellt keine Internetverbindung her. Aufnahmen bleiben nur im Arbeitsspeicher und werden nie gespeichert oder gesendet. Nur wenn du ein Symbol, dessen App mBar nicht erkennt, auf „Immer versteckt“ stellst, wird auf diesem Mac ein aus dem Aussehen berechneter Wert gespeichert (kein Bild), damit mBar das Symbol wiedererkennt.</p>
 </section>
 
 <section id="start">
   <h2><span class="num">1</span>Den erweiterten Modus wählen</h2>
-  <p>Klicke mit der rechten Maustaste auf das mBar-Symbol in der Menüleiste und wähle <b class="ui">Erweiterter Modus</b> (oder stelle im Hauptfenster auf der Seite <b class="ui">Allgemein</b> die Option <b class="ui">Modus</b> auf <b class="ui">Erweiterter Modus</b>). Fehlen noch Berechtigungen, öffnet mBar im Hauptfenster die Seite <b class="ui">Berechtigungen</b> und fragt sofort nach <b class="ui">Bedienungshilfen</b>. Mach dann mit Schritt 2 weiter.</p>
+  <p>Klicke mit der rechten Maustaste auf das mBar-Symbol in der Menüleiste und wähle <b class="ui">Erweiterter Modus</b>. mBar öffnet im Hauptfenster die Seite <b class="ui">Berechtigungen</b> und fragt sofort nach <b class="ui">Bedienungshilfen</b>.</p>
   <figure>
     <div class="stage" aria-hidden="true">
       <div class="popmenu">
         <div class="mi">Versteckte Symbole einblenden<span class="sc">⌃⌥B</span></div>
         <div class="sep"></div>
-        <div class="mi">Normaler Modus</div>
-        <div class="mi on hl">Erweiterter Modus</div>
+        <div class="mi on">Normaler Modus</div>
+        <div class="mi hl">Erweiterter Modus</div>
         <div class="sep"></div>
         <div class="mi">Hauptfenster öffnen …</div>
+        <div class="mi">Menüleistensymbole verwalten …</div>
         <div class="mi">mBar beenden</div>
       </div>
       <div class="arrow">
@@ -78,13 +78,13 @@
       </div>
       <div class="pane">
         <div class="h"><span>Berechtigungen</span><span class="link">Anleitung ↗</span></div>
-        <div class="pcard"><span class="name">Bedienungshilfen<span class="pill">● Nicht erteilt</span></span><span class="mini primary ring">Erteilen …</span><span class="mini">Zurücksetzen</span></div>
-        <div class="pcard"><span class="name">Bildschirmaufnahme<span class="pill">● Nicht erteilt</span></span><span class="mini primary">Erteilen …</span><span class="mini">Zurücksetzen</span></div>
+        <div class="pcard"><span class="name">Bedienungshilfen <span class="pill">● Nicht erteilt</span></span><span class="acts"><span class="mini primary">Erteilen …</span><span class="mini">Zurücksetzen</span></span></div>
+        <div class="pcard"><span class="name">Bildschirmaufnahme <span class="pill">● Nicht erteilt</span></span><span class="acts"><span class="mini primary">Erteilen …</span><span class="mini">Zurücksetzen</span></span></div>
       </div>
     </div>
     <figcaption>Abbildung: Im Menü „Erweiterter Modus“ wählen, dann öffnet mBar die Seite „Berechtigungen“</figcaption>
   </figure>
-  <p class="muted">Um die Berechtigungen später selbst zu erteilen: Rechtsklick auf das mBar-Symbol → „Hauptfenster öffnen …“ → „Berechtigungen“ in der Seitenleiste. Klicke dann neben einer Berechtigung auf „Erteilen …“. Über „Anleitung“ auf der Seite „Berechtigungen“ kommst du zu dieser Anleitung.</p>
+  <p class="muted">Du kannst den erweiterten Modus auch im Hauptfenster wählen: „Hauptfenster öffnen …“ im Kontextmenü, dann die Seite „Allgemein“. Fehlende Berechtigungen erteilst du später auf der Seite „Berechtigungen“ mit „Erteilen …“.</p>
 </section>
 
 <section id="ax">
@@ -97,10 +97,10 @@
   <figure>
     <div class="stage" aria-hidden="true">
       <div class="dialog">
-        <img src="../appicon.png" alt="">
+        <img src="../guide-icon.png" alt="">
         <strong>„mBar“ möchte diesen Computer mithilfe der Bedienungshilfen steuern.</strong>
         <p>Erlaube den Zugriff auf diese App in den Systemeinstellungen unter „Datenschutz &amp; Sicherheit“.</p>
-        <div class="btns"><span class="btn">Nicht erlauben</span><span class="btn primary">Systemeinstellungen öffnen</span></div>
+        <div class="btns"><span class="btn">Nicht erlauben</span><span class="btn primary"><span class="tag pin">1</span>Systemeinstellungen öffnen</span></div>
       </div>
       <div class="arrow">
         <svg width="64" height="24" viewBox="0 0 64 24"><path d="M2 12h56M50 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="6 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -113,7 +113,7 @@
           <div class="list">
             <div class="row"><span class="ico"></span><span class="skel"></span><span class="switch on"></span></div>
             <div class="row"><span class="ico"></span><span class="skel" style="max-width:90px"></span><span class="switch"></span></div>
-            <div class="row hl"><img class="ico" src="../appicon.png" alt=""><span class="name">mBar</span><span class="switch on"></span></div>
+            <div class="row hl"><img class="ico" src="../guide-icon.png" alt=""><span class="name">mBar</span><span class="tag">2</span><span class="switch on"></span></div>
           </div>
           <div class="tools"><span>+</span><span>−</span></div>
         </div>
@@ -122,33 +122,9 @@
     <figcaption>Abbildung: Auf „Systemeinstellungen öffnen“ klicken, dann in der Liste den Schalter für mBar aktivieren</figcaption>
   </figure>
   <p class="ok">Sobald der Schalter aktiviert ist, steht im Hilfefenster von mBar: ✅ Berechtigung „Bedienungshilfen“ erteilt. Etwa 1,5 Sekunden später geht es automatisch mit <b class="ui">Bildschirmaufnahme</b> weiter (Schritt 3).</p>
+  <p class="note"><strong>Die Systemeinstellungen öffnen sich nicht?</strong> Suche nach der Abfrage von macOS, sie liegt vielleicht hinter einem anderen Fenster. mBar öffnet die Systemeinstellungen erst, wenn du sie beantwortet hast.</p>
   <p class="note"><strong>mBar fehlt in der Liste?</strong> Ziehe das mBar-Symbol aus dem Hilfefenster in die Liste. Oder klicke unter der Liste auf <kbd>+</kbd>, wähle mBar im Ordner „Programme“ aus und klicke auf „Öffnen“. Aktiviere dann den Schalter.</p>
-
-  <h3 id="helper">Das Hilfefenster neben den Systemeinstellungen</h3>
-  <p>Für jede Berechtigung zeigt mBar neben den Systemeinstellungen ein kleines Fenster an, das dir sagt, was zu tun ist. Sobald die Berechtigung erteilt ist, aktualisiert es sich von selbst und führt dich zur nächsten. Hast du es geschlossen, klicke auf der Seite „Berechtigungen“ auf „Erteilen …“, um es wieder anzuzeigen.</p>
-  <figure>
-    <div class="stage" aria-hidden="true">
-      <div class="gpanel">
-        <div class="gp-title">Berechtigung „Bedienungshilfen“ erteilen</div>
-        <div class="gp-steps">
-          <p>1. Suche in der geöffneten Liste der Systemeinstellungen nach „mBar“ und aktiviere den Schalter rechts daneben.</p>
-          <p>2. Wenn „mBar“ nicht in der Liste steht, ziehe das Symbol unten in die Liste.</p>
-          <p>3. Wenn der Schalter aktiviert ist, die Berechtigung aber weiterhin als nicht erteilt angezeigt wird: Wähle „mBar“ aus, klicke unten auf „−“, um es zu entfernen, und ziehe das Symbol erneut hinein. Oder klicke auf „Berechtigung zurücksetzen“ und erteile die Berechtigung erneut.</p>
-          <p class="link">Anleitung ↗</p>
-        </div>
-        <div class="gp-drag"><img src="../appicon.png" alt=""><span class="tag">A</span>Ziehen</div>
-        <div class="gp-status"><span class="tag">B</span>⏳ Warten auf Berechtigung … (wird automatisch aktualisiert, sobald sie erteilt ist)</div>
-        <div class="gp-btns"><span class="mini"><span class="tag">C</span>Systemeinstellungen erneut öffnen</span><span class="mini"><span class="tag">D</span>Berechtigung zurücksetzen</span><span class="grow"></span><span class="mini">Fertig</span></div>
-      </div>
-    </div>
-    <figcaption>Abbildung: Das Hilfefenster von mBar</figcaption>
-  </figure>
-  <ul class="parts">
-    <li><span class="tag">A</span>Fehlt mBar in der Liste, ziehe dieses Symbol in die Liste in den Systemeinstellungen.</li>
-    <li><span class="tag">B</span>Status der Berechtigung. Er wechselt von selbst zu ✅, sobald du den Schalter aktivierst – du musst nichts aktualisieren.</li>
-    <li><span class="tag">C</span>Öffnet wieder die richtige Seite in den Systemeinstellungen, falls du sie geschlossen hast oder woanders bist.</li>
-    <li><span class="tag">D</span>Wenn der Schalter aktiviert ist, aber nicht wirkt: Löscht den Berechtigungseintrag von mBar, damit du den Schalter erneut aktivieren kannst.</li>
-  </ul>
+  <p class="muted"><a href="#helper">Das Hilfefenster neben den Systemeinstellungen ↓</a></p>
 </section>
 
 <section id="sr">
@@ -166,7 +142,7 @@
           <p class="group">Aufnahme von Bildschirm &amp; Systemaudio</p>
           <div class="list">
             <div class="row"><span class="ico"></span><span class="skel"></span><span class="switch"></span></div>
-            <div class="row hl"><img class="ico" src="../appicon.png" alt=""><span class="name">mBar</span><span class="switch on"></span></div>
+            <div class="row hl"><img class="ico" src="../guide-icon.png" alt=""><span class="name">mBar</span><span class="tag">2</span><span class="switch on"></span></div>
           </div>
           <p class="group dim">Nur Aufnahme von Systemaudio</p>
           <div class="list"><div class="row"><span class="ico"></span><span class="skel"></span><span class="switch"></span></div></div>
@@ -176,10 +152,10 @@
         <svg width="64" height="24" viewBox="0 0 64 24"><path d="M2 12h56M50 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="6 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </div>
       <div class="dialog">
-        <img src="../appicon.png" alt="">
+        <img src="../guide-icon.png" alt="">
         <strong>„mBar“ kann bis zum Beenden deinen Bildschirminhalt nicht aufzeichnen.</strong>
         <p>Du kannst wählen, ob „mBar“ jetzt beendet werden soll oder später selbst beenden.</p>
-        <div class="btns"><span class="btn">Später</span><span class="btn primary">Beenden &amp; erneut öffnen</span></div>
+        <div class="btns"><span class="btn">Später</span><span class="btn primary"><span class="tag pin">3</span>Beenden &amp; erneut öffnen</span></div>
       </div>
     </div>
     <figcaption>Abbildung: mBar im oberen Bereich aktivieren, dann auf „Beenden & erneut öffnen“ klicken</figcaption>
@@ -194,10 +170,11 @@
     <li>Zur Sicherheit kannst du auf der Seite „Berechtigungen“ auf <b class="ui">Prüfen</b> klicken. mBar liest dann tatsächlich die Menüleistensymbole aus, erstellt eine Aufnahme und sagt dir, ob jede Berechtigung wirklich funktioniert.</li>
     <li>Klicke in der Menüleiste auf das mBar-Symbol (oder drücke Control-Wahltaste-B). Unter der Menüleiste erscheint eine Reihe versteckter Symbole. Klicke auf eines, um sein Menü zu öffnen. Fertig!</li>
   </ul>
+  <p class="muted">Solange VoiceOver aktiviert ist, gehört Control + Wahltaste zu VoiceOver. Drücke stattdessen ⌃⌘M.</p>
   <figure>
     <div class="stage" aria-hidden="true">
       <div class="mbshot">
-        <div class="menubar"><i></i><i></i><img src="../appicon.png" alt=""><i></i><i></i><i></i></div>
+        <div class="menubar"><i></i><i></i><img src="../guide-icon.png" alt=""><i></i><i></i><i></i></div>
         <div class="panel"><i class="sel"></i><i></i><i></i><i></i><i></i></div>
       </div>
     </div>
@@ -205,8 +182,36 @@
   </figure>
 </section>
 
-<section id="manual">
-  <h2>Systemeinstellungen selbst öffnen</h2>
+<section id="helper">
+  <h2>Das Hilfefenster neben den Systemeinstellungen</h2>
+  <p>Für jede Berechtigung zeigt mBar neben den Systemeinstellungen ein kleines Fenster an, das dir sagt, was zu tun ist. Sobald die Berechtigung erteilt ist, aktualisiert es sich von selbst und führt dich zur nächsten. Hast du es geschlossen, klicke auf der Seite „Berechtigungen“ auf „Erteilen …“, um es wieder anzuzeigen.</p>
+  <div class="split">
+    <figure>
+      <div class="stage" aria-hidden="true">
+        <div class="gpanel">
+          <div class="gp-title">Berechtigung „Bedienungshilfen“ erteilen</div>
+          <div class="gp-steps">
+            <p>1. Suche in der geöffneten Liste der Systemeinstellungen nach „mBar“ und aktiviere den Schalter rechts daneben.</p>
+            <p>2. Wenn „mBar“ nicht in der Liste steht, ziehe das Symbol unten in die Liste.</p>
+            <p>3. Wenn der Schalter aktiviert ist, die Berechtigung aber weiterhin als nicht erteilt angezeigt wird: Wähle „mBar“ aus, klicke unten auf „−“, um es zu entfernen, und ziehe das Symbol erneut hinein. Oder klicke auf „Berechtigung zurücksetzen“ und erteile die Berechtigung erneut.</p>
+            <p class="link">Anleitung ↗</p>
+          </div>
+          <div class="gp-drag"><img src="../guide-icon.png" alt=""><span class="tag">A</span>Ziehen</div>
+          <div class="gp-status"><span class="tag">B</span>⏳ Warten auf Berechtigung … (wird automatisch aktualisiert, sobald sie erteilt ist)</div>
+          <div class="gp-btns"><span class="mini"><span class="tag pin">C</span>Systemeinstellungen erneut öffnen</span><span class="mini"><span class="tag pin">D</span>Berechtigung zurücksetzen</span><span class="grow"></span><span class="mini">Fertig</span></div>
+        </div>
+      </div>
+      <figcaption>Abbildung: Das Hilfefenster von mBar</figcaption>
+    </figure>
+    <ul class="parts">
+      <li><span class="tag">A</span>Fehlt mBar in der Liste, ziehe dieses Symbol in die Liste in den Systemeinstellungen.</li>
+      <li><span class="tag">B</span>Status der Berechtigung. Er wechselt von selbst zu ✅, sobald du den Schalter aktivierst – du musst nichts aktualisieren.</li>
+      <li><span class="tag">C</span>Öffnet wieder die richtige Seite in den Systemeinstellungen, falls du sie geschlossen hast oder woanders bist.</li>
+      <li><span class="tag">D</span>Wenn der Schalter aktiviert ist, aber nicht wirkt: Löscht den Berechtigungseintrag von mBar, damit du den Schalter erneut aktivieren kannst.</li>
+    </ul>
+  </div>
+
+  <h3 id="manual">Systemeinstellungen selbst öffnen</h3>
   <p>Abfrage und Hilfefenster geschlossen? Klicke auf der Seite „Berechtigungen“ noch einmal auf „Erteilen …“ oder öffne die Einstellung selbst:</p>
   <p class="path">Apple-Menü › Systemeinstellungen… › Datenschutz &amp; Sicherheit › Bedienungshilfen</p>
   <p class="path">Apple-Menü › Systemeinstellungen… › Datenschutz &amp; Sicherheit › Aufnahme von Bildschirm &amp; Systemaudio</p>
@@ -216,11 +221,12 @@
 <section id="faq" class="faq">
   <h2>Häufige Fragen</h2>
   <details><summary>Der Schalter ist aktiviert, aber mBar zeigt weiterhin „Nicht erteilt“ oder „Erteilt, funktioniert aber nicht“.</summary><p>Meist ist nach einer Neuinstallation oder einem Update von mBar noch ein alter Berechtigungseintrag übrig. Wähle mBar in den Systemeinstellungen in der Liste aus und klicke auf <kbd>−</kbd>, um es zu entfernen. Ziehe mBar dann wieder hinein und aktiviere den Schalter. Oder klicke in mBar auf der Seite „Berechtigungen“ neben dieser Berechtigung auf „Zurücksetzen“ und erteile sie wie oben beschrieben neu.</p></details>
-  <details><summary>Das Panel zeigt App-Symbole (macOS 15), oder ein Klick auf das mBar-Symbol öffnet die Seite „Berechtigungen“ (macOS 26).</summary><p>Die Bildschirmaufnahme wirkt noch nicht. Unter macOS 26 braucht mBar sie, um zu erkennen, welche Symbole in der Menüleiste sind. Ohne sie öffnet sich das Panel nicht. Prüfe, ob der Schalter für mBar unter „Aufnahme von Bildschirm &amp; Systemaudio“ aktiviert ist. Beende mBar dann und öffne es erneut. (Nachdem du auf der Seite „Berechtigungen“ auf „Prüfen“ geklickt hast, erscheint auch die Taste „mBar neu starten“.)</p></details>
-  <details><summary>Ein Klick auf das mBar-Symbol öffnet die Seite „Berechtigungen“ statt des Panels.</summary><p>Die Berechtigung <b class="ui">Bedienungshilfen</b> ist noch nicht erteilt (unter macOS 26 kann es auch an der Bildschirmaufnahme liegen, siehe vorige Frage). Klicke neben <b class="ui">Bedienungshilfen</b> auf „Erteilen …“ und aktiviere den Schalter wie in Schritt 2.</p></details>
-  <details><summary>Ich habe in der Abfrage auf „Nicht erlauben“ geklickt.</summary><p>Kein Problem. mBar ist schon in der Liste, nur der Schalter ist aus. Klicke auf der Seite „Berechtigungen“ auf „Erteilen …“, um die Systemeinstellungen zu öffnen, und aktiviere den Schalter für mBar selbst. macOS zeigt die Abfrage normalerweise nicht noch einmal.</p></details>
+  <details><summary>Ein Klick auf das mBar-Symbol öffnet die Seite „Berechtigungen“ statt des Panels.</summary><p>Eine Berechtigung wirkt noch nicht. Steht bei einer „Nicht erteilt“, klicke daneben auf „Erteilen …“ und aktiviere den Schalter. Sind beide Schalter schon aktiviert, beende mBar und öffne es erneut. Hilft das nicht, siehe vorige Frage.</p></details>
+  <details><summary>Das Panel zeigt App-Symbole statt der Symbole aus der Menüleiste (macOS 15).</summary><p>Die Berechtigung <b class="ui">Bildschirmaufnahme</b> wirkt noch nicht. Prüfe, ob der Schalter für mBar unter „Aufnahme von Bildschirm &amp; Systemaudio“ aktiviert ist. Beende mBar dann und öffne es erneut.</p></details>
+  <details><summary>Manche Symbole heißen „Unbekanntes Symbol“. Fehlt eine Berechtigung?</summary><p>Nein. macOS 26 teilt mBar nicht mit, zu welcher App diese Symbole gehören. Ein Klick darauf öffnet trotzdem ihr Menü.</p></details>
+  <details><summary>Ich habe in der Abfrage auf „Nicht erlauben“ geklickt.</summary><p>Kein Problem. mBar öffnet die Systemeinstellungen trotzdem und ist schon in der Liste. Aktiviere einfach den Schalter.</p></details>
   <details><summary>Nach einiger Zeit fragt macOS erneut, ob mBar den Bildschirm weiter aufnehmen darf.</summary><p>Seit macOS 15 fragt macOS regelmäßig nach, ob Apps den Bildschirm weiter aufnehmen dürfen. Erlaube es weiterhin, wenn du den erweiterten Modus weiter nutzen möchtest.</p></details>
-  <details><summary>Was macht mBar mit diesen Berechtigungen?</summary><p>mBar liest nur aus, wo die Menüleistensymbole sind, nimmt ihr Aussehen auf und bewegt und öffnet die Symbole, die du auswählst. mBar stellt keine Internetverbindung her, liest keine Fensterinhalte, zeichnet keine Tastatureingaben auf und speichert oder überträgt keine Aufnahmen.</p></details>
+  <details><summary>Was macht mBar mit diesen Berechtigungen?</summary><p>mBar liest nur aus, wo die Menüleistensymbole sind, nimmt ihr Aussehen auf und bewegt und öffnet die Symbole, die du auswählst. mBar stellt keine Internetverbindung her, liest keine Fensterinhalte, zeichnet keine Tastatureingaben auf und speichert oder überträgt keine Aufnahmen. <a href="../privacy.html">Datenschutzrichtlinie</a></p></details>
   <details><summary>Wie entziehe ich die Berechtigungen wieder?</summary><p>Klicke mit der rechten Maustaste auf das mBar-Symbol und wähle wieder <b class="ui">Normaler Modus</b> (braucht keine Berechtigungen). Deaktiviere dann in den Systemeinstellungen die Schalter für mBar oder wähle mBar aus und klicke auf <kbd>−</kbd>.</p></details>
   <details><summary>Unter macOS 27 finde ich den erweiterten Modus nicht.</summary><p>Ab macOS 27 verwaltet macOS die Menüleistensymbole selbst. mBar bietet dort keinen erweiterten Modus an und fragt nicht nach diesen Berechtigungen.</p></details>
   <details open><summary>Klappt es immer noch nicht?</summary><p>Schreib eine E-Mail an <a href="mailto:345499860@qq.com">345499860@qq.com</a> mit deiner macOS-Version, deiner mBar-Version und einem Bildschirmfoto der Seite „Berechtigungen“. Wir melden uns so schnell wie möglich.</p></details>

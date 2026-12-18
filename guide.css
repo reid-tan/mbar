@@ -1,9 +1,33 @@
 /* 权限设置教程（<语言>/permissions.html）专用样式，配合 style.css。页面由主仓库 Design/Site/build.py 生成。 */
 
-header { position: relative; }
+/* 顶部步骤导航固定后，跳到某一步时给它留出高度。不用平滑滚动：从 App 带 #ax / #sr 打开时要直接停在那一步 */
+html { scroll-padding-top: 60px; }
+
+/* 比其他页面宽一点，示意图里的两个窗口才能并排 */
+main { max-width: 860px; padding-top: 8px; }
+header { position: relative; padding: 28px 16px 24px; }
+/* guide-icon.png 是透明底、没有留白的图标，深色下不会露出白边（appicon.png 四角是白的） */
+header img { width: 56px; height: 56px; border-radius: 0; box-shadow: none; filter: drop-shadow(0 6px 14px rgba(20, 0, 70, .35)); }
+header h1 { margin: 8px 0 2px; font-size: 28px; }
+
+/* 步骤导航：滚动时固定在顶部，放不下就横向滚动 */
+.toc {
+  position: sticky; top: 0; z-index: 3; margin: 0; padding: 8px 16px; gap: 2px;
+  flex-wrap: nowrap; justify-content: safe center; overflow-x: auto; scrollbar-width: none;
+  background: var(--bg); border-bottom: 1px solid var(--line);
+}
+.toc::-webkit-scrollbar { display: none; }
+.toc a { flex: none; padding: 5px 12px; font-size: 14px; color: var(--text); background: none; }
+.toc a:hover { background: var(--line); }
+.toc i {
+  display: inline-grid; place-items: center; width: 20px; height: 20px; margin-right: 6px; border-radius: 50%;
+  background: var(--accent); color: var(--card); font: 600 12px/1 -apple-system, sans-serif;
+}
+/* 从 App 或导航跳过来时，标出是哪一步 */
+section:target { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
 
 /* 右上角语言选择：不用 JS，<details> 展开一列链接 */
-.lang { position: absolute; top: 14px; right: 16px; text-align: left; font-size: 14px; z-index: 2; }
+.lang { position: absolute; top: 14px; right: 16px; text-align: left; font-size: 14px; z-index: 4; }
 .lang summary {
   list-style: none; cursor: pointer; padding: 4px 12px; border-radius: 999px;
   background: rgba(255, 255, 255, .18); color: #fff; user-select: none;
@@ -22,7 +46,7 @@ header { position: relative; }
 
 .num {
   display: inline-grid; place-items: center; width: 28px; height: 28px; margin-right: 10px;
-  border-radius: 50%; background: var(--accent); color: #fff; font-size: 15px; vertical-align: 2px;
+  border-radius: 50%; background: var(--accent); color: var(--card); font-size: 15px; vertical-align: 2px;
 }
 ol.steps { padding-left: 1.4em; }
 ol.steps li { margin: 6px 0; }
@@ -34,7 +58,8 @@ kbd {
 .uses { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 14px 0 6px; }
 .uses div { border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
 .uses strong { display: block; margin-bottom: 2px; }
-.uses span { color: var(--muted); font-size: 14px; }
+.uses span { display: block; color: var(--muted); font-size: 14px; line-height: 1.6; }
+.uses small { display: inline-block; color: var(--muted); font-size: 12px; font-weight: 400; }
 .note, .ok {
   border-radius: 10px; padding: 10px 14px; margin: 14px 0; font-size: 15px;
   border: 1px solid var(--line); background: var(--bg);
@@ -45,8 +70,12 @@ kbd {
   font-size: 15px; padding: 8px 14px; border-radius: 10px; background: var(--bg);
   border: 1px solid var(--line); margin: 8px 0;
 }
-ul.parts { padding-left: 1.2em; }
-ul.parts li { margin: 4px 0; }
+/* 引导小窗：左边示意图，右边逐个说明 */
+.split { display: flex; align-items: center; gap: 20px; }
+.split figure { flex: 0 1 400px; min-width: 0; }
+ul.parts { flex: 1 1 260px; list-style: none; margin: 0; padding: 0; }
+ul.parts li { position: relative; margin: 10px 0; padding-left: 28px; }
+ul.parts .tag { position: absolute; left: 0; top: 5px; }
 
 /* 常见问题：可折叠 */
 .faq details { border-top: 1px solid var(--line); padding: 10px 0; }
@@ -57,15 +86,16 @@ ul.parts li { margin: 4px 0; }
 /* 示意图（全部用 HTML 画，跟着语言和深浅色走） */
 figure {
   margin: 16px 0 6px; padding: 22px 16px 14px; border-radius: 14px;
-  background: var(--bg); border: 1px solid var(--line);
+  background: var(--bg); border: 1px solid var(--line); container-type: inline-size;
 }
 figcaption { text-align: center; color: var(--muted); font-size: 13px; margin-top: 12px; }
-.stage { display: flex; align-items: center; justify-content: center; gap: 12px; flex-wrap: wrap; }
+/* 要么一行放下，要么整个竖排（见最后的 @container），不半路折行，免得箭头指向空白 */
+.stage { display: flex; align-items: center; justify-content: center; gap: 12px; }
 .win, .dialog, .pane, .popmenu, .gpanel, .panel {
   background: var(--card); border: 1px solid var(--line); border-radius: 12px;
   box-shadow: 0 10px 28px rgba(20, 20, 60, .12); font-size: 13px; line-height: 1.5;
 }
-.win { width: 300px; max-width: 100%; overflow: hidden; }
+.win { width: 310px; min-width: 0; max-width: 100%; overflow: hidden; }
 .bar { display: flex; align-items: center; gap: 6px; padding: 9px 12px; border-bottom: 1px solid var(--line); }
 .bar i { width: 10px; height: 10px; border-radius: 50%; background: var(--line); flex: none; }
 .bar span { margin-left: 8px; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
@@ -94,32 +124,33 @@ img.ico { background: none; }
   border: 1px solid var(--line); font-size: 14px;
 }
 .tools span + span { border-left: 0; }
-.arrow { color: var(--accent); text-align: center; font-size: 12px; font-weight: 600; max-width: 120px; }
+.arrow { flex: none; color: var(--accent); text-align: center; font-size: 12px; font-weight: 600; max-width: 100px; }
 .arrow svg { display: block; margin: 0 auto 2px; }
-.dialog { width: 260px; max-width: 100%; padding: 18px 16px 14px; text-align: center; }
-.dialog img { width: 48px; height: 48px; }
+.dialog { width: 270px; min-width: 0; max-width: 100%; padding: 18px 16px 14px; text-align: center; }
+.dialog img { width: 44px; height: 44px; }
 .dialog strong { display: block; margin: 8px 0 4px; font-size: 14px; }
 .dialog p { color: var(--muted); font-size: 12px; margin: 0 0 14px; }
 .btns { display: flex; gap: 8px; }
 .btn {
-  flex: 1; padding: 5px 6px; border-radius: 6px; font-size: 13px;
+  position: relative; flex: 1; padding: 5px 6px; border-radius: 6px; font-size: 13px;
   border: 1px solid var(--line); background: var(--bg);
 }
 .btn.primary { background: #0a84ff; border-color: #0a84ff; color: #fff; box-shadow: 0 0 0 3px var(--card), 0 0 0 5px var(--accent); }
-.pane { width: 420px; max-width: 100%; padding: 14px; }
+.pane { flex: 0 1 420px; min-width: 0; max-width: 100%; padding: 14px; }
 .pane .h { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 15px; margin-bottom: 10px; }
 .pane .h span:first-child { flex: 1; }
-.pcard { display: flex; align-items: center; gap: 8px; border: 1px solid var(--line); border-radius: 10px; padding: 9px 12px; flex-wrap: wrap; }
+.pcard { display: flex; align-items: center; gap: 8px; border: 1px solid var(--line); border-radius: 10px; padding: 9px 12px; }
 .pcard + .pcard { margin-top: 8px; }
-.pcard .name { flex: 1; font-weight: 600; min-width: 120px; }
-.pill { font-weight: 500; font-size: 12px; color: #e8930c; margin-left: 6px; white-space: nowrap; }
-.mini { padding: 3px 10px; border-radius: 6px; border: 1px solid var(--line); background: var(--bg); font-size: 12px; white-space: nowrap; }
+/* 放不下时状态换到名称下面，和 App 里一样 */
+.pcard .name { flex: 1 1 0; min-width: min-content; font-weight: 600; }
+.pcard .acts { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 6px; }
+.pill { display: inline-block; font-weight: 500; font-size: 12px; color: #e8930c; white-space: nowrap; }
+.mini { position: relative; padding: 3px 10px; border-radius: 6px; border: 1px solid var(--line); background: var(--bg); font-size: 12px; white-space: nowrap; }
 .mini.primary { background: #0a84ff; border-color: #0a84ff; color: #fff; }
-.mini.ring { box-shadow: 0 0 0 3px var(--card), 0 0 0 5px var(--accent); }
 .link { color: var(--accent); font-size: 12px; white-space: nowrap; }
 
 /* 右键菜单 */
-.popmenu { width: max-content; min-width: 220px; max-width: 100%; padding: 5px; border-radius: 10px; }
+.popmenu { flex: none; width: max-content; min-width: 220px; max-width: 100%; padding: 5px; border-radius: 10px; }
 .popmenu .mi { display: flex; gap: 8px; padding: 3px 10px 3px 24px; border-radius: 5px; position: relative; }
 .popmenu .mi .sc { margin-left: auto; color: var(--muted); }
 .popmenu .mi.on::before { content: "✓"; position: absolute; left: 8px; }
@@ -128,18 +159,21 @@ img.ico { background: none; }
 .popmenu .sep { height: 1px; background: var(--line); margin: 5px 10px; }
 
 /* mBar 的引导小窗 */
-.gpanel { width: 320px; max-width: 100%; padding: 16px; font-size: 12px; }
+.gpanel { width: 360px; max-width: 100%; padding: 16px; font-size: 12px; }
 .gpanel .gp-title { font-weight: 600; font-size: 14px; margin-bottom: 8px; }
 .gpanel .gp-steps p { margin: 0 0 8px; }
 .gpanel .gp-drag { text-align: center; margin: 10px 0; color: var(--muted); font-size: 11px; }
-.gpanel .gp-drag img { display: block; width: 48px; height: 48px; margin: 0 auto 2px; }
+.gpanel .gp-drag img { display: block; width: 48px; height: 48px; margin: 0 auto 4px; }
 .gpanel .gp-status { font-weight: 500; color: var(--muted); margin-bottom: 10px; }
-.gpanel .gp-btns { display: flex; gap: 6px; flex-wrap: wrap; }
+.gpanel .gp-btns { display: flex; gap: 8px 6px; flex-wrap: wrap; margin-top: 14px; }
 .gpanel .gp-btns .grow { flex: 1; }
 .tag {
   display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding: 0 4px; border-radius: 9px;
-  background: var(--accent); color: #fff; font-size: 11px; font-weight: 700; margin-right: 4px; vertical-align: 1px;
+  background: var(--accent); color: var(--card); font-size: 11px; font-weight: 700; margin-right: 4px; vertical-align: 1px;
 }
+.row .tag { margin-right: 0; }
+/* 贴在按钮左上角，不占按钮里的位置 */
+.tag.pin { position: absolute; top: -10px; left: -8px; margin: 0; z-index: 1; box-shadow: 0 0 0 2px var(--card); }
 
 /* 菜单栏 + 聚合面板 */
 .mbshot { width: 380px; max-width: 100%; }
@@ -148,7 +182,7 @@ img.ico { background: none; }
   border-radius: 8px; background: var(--card); border: 1px solid var(--line);
 }
 .menubar i { width: 14px; height: 14px; border-radius: 4px; background: var(--line); }
-.menubar img { width: 16px; height: 16px; border-radius: 4px; box-shadow: 0 0 0 2px var(--accent); }
+.menubar img { width: 16px; height: 16px; border-radius: 4px; box-shadow: 0 0 0 2px var(--card), 0 0 0 4px var(--accent); }
 .panel { display: flex; gap: 8px; padding: 8px; margin: 8px 40px 0 auto; width: max-content; border-radius: 10px; }
 .panel i { width: 28px; height: 22px; border-radius: 6px; background: var(--line); }
 .panel i.sel { box-shadow: 0 0 0 2px var(--accent); background: rgba(76, 94, 240, .25); }
@@ -156,12 +190,22 @@ img.ico { background: none; }
 .langs { margin-top: 6px; line-height: 2; }
 .langs a { margin: 0 6px; white-space: nowrap; }
 
+/* 示意图放不下一行时竖排，箭头朝下；旋转不改变占位，上下补出旋转后多出的 20px */
+@container (max-width: 660px) {
+  .stage { flex-direction: column; }
+  .pane { flex: none; width: 420px; }
+  .pcard { flex-wrap: wrap; }
+  .pane .link, .gp-btns .mini { white-space: normal; }
+  .arrow svg { transform: rotate(90deg); margin: 20px auto 22px; }
+}
+
 @media (max-width: 700px) {
-  .lang { position: relative; top: auto; right: auto; display: block; width: max-content; margin: -28px auto 16px; }
+  .lang { position: relative; top: auto; right: auto; display: block; width: max-content; margin: -12px auto 14px; }
   .lang .menu-list { left: 50%; right: auto; transform: translateX(-50%); }
   .uses { grid-template-columns: 1fr; }
-  .stage { flex-direction: column; }
-  /* 竖排时箭头朝下；旋转不改变占位，上下补出旋转后多出的 20px */
-  .arrow svg { transform: rotate(90deg); margin: 20px auto 22px; }
+  .split { flex-direction: column; align-items: stretch; gap: 8px; }
+  .split figure { flex: none; }
+  .toc { justify-content: flex-start; }
   section { padding: 8px 16px 18px; }
+  figure { padding: 18px 12px 12px; }
 }

@@ -32,45 +32,45 @@
     <summary aria-label="Language">🌐 Čeština</summary>
     <div class="menu-list"><a href="../zh-Hans/permissions.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="../zh-Hant/permissions.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="../en/permissions.html" lang="en" hreflang="en">English</a><a href="../ja/permissions.html" lang="ja" hreflang="ja">日本語</a><a href="../ko/permissions.html" lang="ko" hreflang="ko">한국어</a><a href="../de/permissions.html" lang="de" hreflang="de">Deutsch</a><a href="../fr/permissions.html" lang="fr" hreflang="fr">Français</a><a href="../es/permissions.html" lang="es" hreflang="es">Español</a><a href="../it/permissions.html" lang="it" hreflang="it">Italiano</a><a href="../pt-BR/permissions.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="../nl/permissions.html" lang="nl" hreflang="nl">Nederlands</a><a href="../sv/permissions.html" lang="sv" hreflang="sv">Svenska</a><a href="../pl/permissions.html" lang="pl" hreflang="pl">Polski</a><a href="../cs/permissions.html" lang="cs" hreflang="cs" aria-current="page">Čeština</a><a href="../ru/permissions.html" lang="ru" hreflang="ru">Русский</a></div>
   </details>
-  <img src="../appicon.png" alt="mBar">
+  <img src="../guide-icon.png" alt="">
   <h1>Nastavení oprávnění</h1>
-  <p>Pokročilý režim potřebuje dvě oprávnění. Zabere to asi minutu.</p>
-  <nav>
-    <a href="#start">Začínáme</a>
-    <a href="#ax">Zpřístupnění</a>
-    <a href="#sr">Nahrávání obrazovky</a>
-    <a href="#faq">Časté dotazy</a>
-    <a href="../index.html">Podpora</a>
-  </nav>
+  <p>Pokročilý režim potřebuje dvě oprávnění. Stačí zapnout dva přepínače.</p>
 </header>
+<nav class="toc">
+  <a href="#start"><i>1</i>Pokročilý režim</a>
+  <a href="#ax"><i>2</i>Zpřístupnění</a>
+  <a href="#sr"><i>3</i>Nahrávání obrazovky</a>
+  <a href="#done"><i>4</i>Zkontrolovat</a>
+  <a href="#faq">Časté dotazy</a>
+</nav>
 
 <main>
 <section id="before">
   <h2>Než začnete</h2>
   <ul>
     <li>Oprávnění potřebuje jen <b class="ui">Pokročilý režim</b>, který je k dispozici v macOS 15 až 26. <b class="ui">Standardní režim</b> žádná oprávnění nepotřebuje, takže pokud ho používáte, můžete tento návod přeskočit.</li>
-    <li>Jde o dvě oprávnění: „<b class="ui">Zpřístupnění</b>“ a „<b class="ui">Záznam obrazovky a systémového zvuku</b>“ (v mBar se jmenuje „<b class="ui">Nahrávání obrazovky</b>“).</li>
-    <li>Když vyberete pokročilý režim, mBar <strong>o ně požádá jedno po druhém</strong>. Pokaždé macOS zobrazí dotaz a otevře správnou stránku v Nastavení systému. Stačí jen <strong>zapnout přepínač mBar</strong>.</li>
+    <li>Když vyberete pokročilý režim, mBar <strong>postupně požádá o dvě oprávnění</strong>. Postup je pokaždé stejný: odpovíte na dotaz macOS, otevře se Nastavení systému a <strong>zapnete přepínač mBar</strong>.</li>
   </ul>
   <div class="uses">
-    <div><strong>Zpřístupnění</strong><span>Když kliknete na ikonu v panelu, mBar ji na chvíli přesune do řádku nabídek a otevře její nabídku (stejně jako přetažení se stisknutou klávesou Command a kliknutí). Potřebuje ho i přesouvání ikon a ovládání panelu klávesnicí, funkcí VoiceOver nebo Hlasovým ovládáním.</span></div>
-    <div><strong>Záznam obrazovky a systémového zvuku</strong><span>Snímá ikony z řádku nabídek, aby je bylo možné zobrazit v panelu a na stránce „Řádek nabídek“. V macOS 26 ho mBar potřebuje i k tomu, aby poznal, které ikony jsou v řádku nabídek. Zvuk se nenahrává.</span></div>
+    <div><strong>Zpřístupnění</strong><span>Otevírá nebo přesouvá ikonu, kterou vyberete (stejně jako přetažení se stisknutou klávesou Command a kliknutí), ať už myší, klávesnicí, funkcí VoiceOver nebo Hlasovým ovládáním.</span></div>
+    <div><strong>Záznam obrazovky a systémového zvuku <small>mBar: Nahrávání obrazovky</small></strong><span>Snímá ikony z řádku nabídek, aby je bylo možné zobrazit v panelu a na stránce „Řádek nabídek“. V macOS 26 ho mBar potřebuje i k tomu, aby poznal, jaké ikony tam jsou. Zvuk se nenahrává.</span></div>
   </div>
-  <p class="muted">mBar se nepřipojuje k internetu. Snímky jsou jen v paměti a slouží k zobrazení a rozpoznání ikon v řádku nabídek. Nikdy se neukládají na disk ani se nikam neodesílají.</p>
+  <p class="muted">mBar se nepřipojuje k internetu. Snímky jsou jen v paměti, nikdy se neukládají ani neodesílají. Jen když nastavíte na „Vždy skryté“ ikonu, u které mBar nepozná aplikaci, uloží se na tomto Macu hodnota vypočtená z jejího vzhledu (ne obrázek), aby ji mBar příště poznal.</p>
 </section>
 
 <section id="start">
   <h2><span class="num">1</span>Vyberte pokročilý režim</h2>
-  <p>Klikněte pravým tlačítkem na ikonu mBar v řádku nabídek a vyberte <b class="ui">Pokročilý režim</b> (nebo v hlavním okně na stránce „<b class="ui">Obecné</b>“ nastavte „<b class="ui">Režim</b>“ na „<b class="ui">Pokročilý režim</b>“). Pokud oprávnění chybí, mBar otevře stránku „<b class="ui">Oprávnění</b>“ v hlavním okně a hned začne oprávněním „<b class="ui">Zpřístupnění</b>“. Pokračujte krokem 2.</p>
+  <p>Klikněte pravým tlačítkem na ikonu mBar v řádku nabídek a vyberte <b class="ui">Pokročilý režim</b>. mBar otevře stránku „<b class="ui">Oprávnění</b>“ v hlavním okně a hned začne oprávněním „<b class="ui">Zpřístupnění</b>“.</p>
   <figure>
     <div class="stage" aria-hidden="true">
       <div class="popmenu">
         <div class="mi">Zobrazit skryté ikony<span class="sc">⌃⌥B</span></div>
         <div class="sep"></div>
-        <div class="mi">Standardní režim</div>
-        <div class="mi on hl">Pokročilý režim</div>
+        <div class="mi on">Standardní režim</div>
+        <div class="mi hl">Pokročilý režim</div>
         <div class="sep"></div>
         <div class="mi">Otevřít hlavní okno…</div>
+        <div class="mi">Spravovat ikony v řádku nabídek…</div>
         <div class="mi">Ukončit mBar</div>
       </div>
       <div class="arrow">
@@ -78,13 +78,13 @@
       </div>
       <div class="pane">
         <div class="h"><span>Oprávnění</span><span class="link">Návod krok za krokem ↗</span></div>
-        <div class="pcard"><span class="name">Zpřístupnění<span class="pill">● Neuděleno</span></span><span class="mini primary ring">Udělit…</span><span class="mini">Resetovat</span></div>
-        <div class="pcard"><span class="name">Nahrávání obrazovky<span class="pill">● Neuděleno</span></span><span class="mini primary">Udělit…</span><span class="mini">Resetovat</span></div>
+        <div class="pcard"><span class="name">Zpřístupnění <span class="pill">● Neuděleno</span></span><span class="acts"><span class="mini primary">Udělit…</span><span class="mini">Resetovat</span></span></div>
+        <div class="pcard"><span class="name">Nahrávání obrazovky <span class="pill">● Neuděleno</span></span><span class="acts"><span class="mini primary">Udělit…</span><span class="mini">Resetovat</span></span></div>
       </div>
     </div>
     <figcaption>Ilustrace: v nabídce vyberte „Pokročilý režim“ a mBar otevře stránku „Oprávnění“</figcaption>
   </figure>
-  <p class="muted">Pokud je budete chtít udělit později sami: klikněte pravým tlačítkem na ikonu mBar → „Otevřít hlavní okno…“ → „Oprávnění“ v postranním panelu a pak klikněte na „Udělit…“ vedle příslušného oprávnění. Tlačítko „Návod krok za krokem“ na stránce „Oprávnění“ otevře tento návod.</p>
+  <p class="muted">Pokročilý režim můžete vybrat i v hlavním okně: „Otevřít hlavní okno…“ v nabídce pravého tlačítka a pak stránka „Obecné“. Když budete chtít oprávnění udělit později, klikněte na „Udělit…“ na stránce „Oprávnění“.</p>
 </section>
 
 <section id="ax">
@@ -97,10 +97,10 @@
   <figure>
     <div class="stage" aria-hidden="true">
       <div class="dialog">
-        <img src="../appicon.png" alt="">
+        <img src="../guide-icon.png" alt="">
         <strong>„mBar“ chce ovládat tento počítač pomocí funkcí zpřístupnění.</strong>
         <p>Této aplikaci můžete udělit přístup v nastavení Soukromí a zabezpečení v Nastavení systému.</p>
-        <div class="btns"><span class="btn">Zakázat</span><span class="btn primary">Otevřít Nastavení systému</span></div>
+        <div class="btns"><span class="btn">Zakázat</span><span class="btn primary"><span class="tag pin">1</span>Otevřít Nastavení systému</span></div>
       </div>
       <div class="arrow">
         <svg width="64" height="24" viewBox="0 0 64 24"><path d="M2 12h56M50 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="6 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -113,7 +113,7 @@
           <div class="list">
             <div class="row"><span class="ico"></span><span class="skel"></span><span class="switch on"></span></div>
             <div class="row"><span class="ico"></span><span class="skel" style="max-width:90px"></span><span class="switch"></span></div>
-            <div class="row hl"><img class="ico" src="../appicon.png" alt=""><span class="name">mBar</span><span class="switch on"></span></div>
+            <div class="row hl"><img class="ico" src="../guide-icon.png" alt=""><span class="name">mBar</span><span class="tag">2</span><span class="switch on"></span></div>
           </div>
           <div class="tools"><span>+</span><span>−</span></div>
         </div>
@@ -122,33 +122,9 @@
     <figcaption>Ilustrace: klikněte na „Otevřít Nastavení systému“ a pak v seznamu zapněte přepínač mBar</figcaption>
   </figure>
   <p class="ok">Po zapnutí se v okně s pokyny od mBar zobrazí: ✅ Oprávnění „Zpřístupnění“ bylo uděleno. Asi po 1,5 sekundy mBar přejde k oprávnění „<b class="ui">Nahrávání obrazovky</b>“ (krok 3).</p>
+  <p class="note"><strong>Nastavení systému se neotevřelo?</strong> Najděte dotaz macOS, může být schovaný za jiným oknem. mBar otevře Nastavení systému, až na něj odpovíte.</p>
   <p class="note"><strong>mBar v seznamu není?</strong> Přetáhněte ikonu mBar z okna s pokyny do seznamu, nebo klikněte na <kbd>+</kbd> pod seznamem, vyberte mBar ve složce Aplikace a klikněte na Otevřít. Pak zapněte jeho přepínač.</p>
-
-  <h3 id="helper">Okno s pokyny vedle Nastavení systému</h3>
-  <p>U každého oprávnění mBar zobrazí vedle Nastavení systému malé okno s popisem, co máte udělat. Po udělení oprávnění se samo aktualizuje a provede vás dalším oprávněním. Pokud ho zavřete, znovu ho zobrazíte kliknutím na „Udělit…“ na stránce „Oprávnění“.</p>
-  <figure>
-    <div class="stage" aria-hidden="true">
-      <div class="gpanel">
-        <div class="gp-title">Udělte oprávnění „Zpřístupnění“</div>
-        <div class="gp-steps">
-          <p>1. V seznamu v Nastavení systému najděte mBar a zapněte přepínač vedle něj.</p>
-          <p>2. Pokud mBar v seznamu není, přetáhněte do něj ikonu níže.</p>
-          <p>3. Pokud je přepínač zapnutý, ale oprávnění se stále zobrazuje jako neudělené: vyberte mBar, kliknutím na „−“ ho odstraňte a pak do seznamu znovu přetáhněte ikonu. Nebo klikněte na „Resetovat oprávnění“ a udělte oprávnění znovu.</p>
-          <p class="link">Návod krok za krokem ↗</p>
-        </div>
-        <div class="gp-drag"><img src="../appicon.png" alt=""><span class="tag">A</span>Přetáhněte</div>
-        <div class="gp-status"><span class="tag">B</span>⏳ Čeká se… (po udělení se automaticky aktualizuje)</div>
-        <div class="gp-btns"><span class="mini"><span class="tag">C</span>Znovu otevřít Nastavení systému</span><span class="mini"><span class="tag">D</span>Resetovat oprávnění</span><span class="grow"></span><span class="mini">Hotovo</span></div>
-      </div>
-    </div>
-    <figcaption>Ilustrace: okno s pokyny od mBar</figcaption>
-  </figure>
-  <ul class="parts">
-    <li><span class="tag">A</span>Pokud mBar v seznamu není, přetáhněte tuto ikonu do seznamu v Nastavení systému.</li>
-    <li><span class="tag">B</span>Stav oprávnění. Po zapnutí přepínače se sám změní na ✅, nic není třeba obnovovat.</li>
-    <li><span class="tag">C</span>Vrátí Nastavení systému na správnou stránku, pokud jste ho zavřeli nebo přešli jinam.</li>
-    <li><span class="tag">D</span>Pokud je přepínač zapnutý, ale nefunguje, vymaže záznam oprávnění mBar, abyste mohli přepínač zapnout znovu.</li>
-  </ul>
+  <p class="muted"><a href="#helper">Okno s pokyny vedle Nastavení systému ↓</a></p>
 </section>
 
 <section id="sr">
@@ -166,7 +142,7 @@
           <p class="group">Záznam obrazovky a systémového zvuku</p>
           <div class="list">
             <div class="row"><span class="ico"></span><span class="skel"></span><span class="switch"></span></div>
-            <div class="row hl"><img class="ico" src="../appicon.png" alt=""><span class="name">mBar</span><span class="switch on"></span></div>
+            <div class="row hl"><img class="ico" src="../guide-icon.png" alt=""><span class="name">mBar</span><span class="tag">2</span><span class="switch on"></span></div>
           </div>
           <p class="group dim">Jen záznam systémového zvuku</p>
           <div class="list"><div class="row"><span class="ico"></span><span class="skel"></span><span class="switch"></span></div></div>
@@ -176,10 +152,10 @@
         <svg width="64" height="24" viewBox="0 0 64 24"><path d="M2 12h56M50 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="6 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </div>
       <div class="dialog">
-        <img src="../appicon.png" alt="">
+        <img src="../guide-icon.png" alt="">
         <strong>Aplikace mBar možná nebude mít do ukončení možnost nahrávat obsah obrazovky.</strong>
         <p>Aplikaci mBar můžete nechat ukončit nyní nebo ji můžete později ukončit sami.</p>
-        <div class="btns"><span class="btn">Později</span><span class="btn primary">Ukončit a znovu spustit</span></div>
+        <div class="btns"><span class="btn">Později</span><span class="btn primary"><span class="tag pin">3</span>Ukončit a znovu spustit</span></div>
       </div>
     </div>
     <figcaption>Ilustrace: zapněte mBar v horní části a pak klikněte na „Ukončit a znovu spustit“</figcaption>
@@ -194,10 +170,11 @@
     <li>Pro jistotu můžete na stránce „Oprávnění“ kliknout na „<b class="ui">Zkontrolovat</b>“. mBar skutečně načte ikony v řádku nabídek, pořídí snímek a pak vám řekne, jestli každé oprávnění opravdu funguje.</li>
     <li>Klikněte na ikonu mBar v řádku nabídek (nebo stiskněte Control-Option-B). Pod řádkem nabídek se zobrazí řada schovaných ikon. Kliknutím na ikonu otevřete její nabídku. Hotovo.</li>
   </ul>
+  <p class="muted">Když je zapnutý VoiceOver, patří Control + Option VoiceOveru. Stiskněte místo toho ⌃⌘M.</p>
   <figure>
     <div class="stage" aria-hidden="true">
       <div class="mbshot">
-        <div class="menubar"><i></i><i></i><img src="../appicon.png" alt=""><i></i><i></i><i></i></div>
+        <div class="menubar"><i></i><i></i><img src="../guide-icon.png" alt=""><i></i><i></i><i></i></div>
         <div class="panel"><i class="sel"></i><i></i><i></i><i></i><i></i></div>
       </div>
     </div>
@@ -205,8 +182,36 @@
   </figure>
 </section>
 
-<section id="manual">
-  <h2>Ruční otevření Nastavení systému</h2>
+<section id="helper">
+  <h2>Okno s pokyny vedle Nastavení systému</h2>
+  <p>U každého oprávnění mBar zobrazí vedle Nastavení systému malé okno s popisem, co máte udělat. Po udělení oprávnění se samo aktualizuje a provede vás dalším oprávněním. Pokud ho zavřete, znovu ho zobrazíte kliknutím na „Udělit…“ na stránce „Oprávnění“.</p>
+  <div class="split">
+    <figure>
+      <div class="stage" aria-hidden="true">
+        <div class="gpanel">
+          <div class="gp-title">Udělte oprávnění „Zpřístupnění“</div>
+          <div class="gp-steps">
+            <p>1. V seznamu v Nastavení systému najděte mBar a zapněte přepínač vedle něj.</p>
+            <p>2. Pokud mBar v seznamu není, přetáhněte do něj ikonu níže.</p>
+            <p>3. Pokud je přepínač zapnutý, ale oprávnění se stále zobrazuje jako neudělené: vyberte mBar, kliknutím na „−“ ho odstraňte a pak do seznamu znovu přetáhněte ikonu. Nebo klikněte na „Resetovat oprávnění“ a udělte oprávnění znovu.</p>
+            <p class="link">Návod krok za krokem ↗</p>
+          </div>
+          <div class="gp-drag"><img src="../guide-icon.png" alt=""><span class="tag">A</span>Přetáhněte</div>
+          <div class="gp-status"><span class="tag">B</span>⏳ Čeká se… (po udělení se automaticky aktualizuje)</div>
+          <div class="gp-btns"><span class="mini"><span class="tag pin">C</span>Znovu otevřít Nastavení systému</span><span class="mini"><span class="tag pin">D</span>Resetovat oprávnění</span><span class="grow"></span><span class="mini">Hotovo</span></div>
+        </div>
+      </div>
+      <figcaption>Ilustrace: okno s pokyny od mBar</figcaption>
+    </figure>
+    <ul class="parts">
+      <li><span class="tag">A</span>Pokud mBar v seznamu není, přetáhněte tuto ikonu do seznamu v Nastavení systému.</li>
+      <li><span class="tag">B</span>Stav oprávnění. Po zapnutí přepínače se sám změní na ✅, nic není třeba obnovovat.</li>
+      <li><span class="tag">C</span>Vrátí Nastavení systému na správnou stránku, pokud jste ho zavřeli nebo přešli jinam.</li>
+      <li><span class="tag">D</span>Pokud je přepínač zapnutý, ale nefunguje, vymaže záznam oprávnění mBar, abyste mohli přepínač zapnout znovu.</li>
+    </ul>
+  </div>
+
+  <h3 id="manual">Ruční otevření Nastavení systému</h3>
   <p>Zavřeli jste dotaz i okno s pokyny? Klikněte znovu na „Udělit…“ na stránce „Oprávnění“, nebo tam přejděte sami:</p>
   <p class="path">Nabídka Apple › Nastavení systému… › Soukromí a zabezpečení › Zpřístupnění</p>
   <p class="path">Nabídka Apple › Nastavení systému… › Soukromí a zabezpečení › Záznam obrazovky a systémového zvuku</p>
@@ -216,11 +221,12 @@
 <section id="faq" class="faq">
   <h2>Časté dotazy</h2>
   <details><summary>Přepínač je zapnutý, ale mBar stále ukazuje „Neuděleno“ nebo „Uděleno, ale nefunguje“.</summary><p>Obvykle po přeinstalaci nebo aktualizaci mBar zůstane v systému starý záznam oprávnění. V seznamu v Nastavení systému vyberte mBar, klikněte na <kbd>−</kbd> a odstraňte ho, pak mBar přetáhněte zpět a zapněte jeho přepínač. Nebo na stránce „Oprávnění“ v mBar klikněte na „Resetovat“ vedle daného oprávnění a udělte ho znovu podle kroků výše.</p></details>
-  <details><summary>Panel zobrazuje ikony aplikací (macOS 15) nebo se po kliknutí na ikonu mBar otevře stránka „Oprávnění“ (macOS 26).</summary><p>Oprávnění „Nahrávání obrazovky“ ještě neplatí. V macOS 26 ho mBar potřebuje k tomu, aby poznal, které ikony jsou v řádku nabídek, takže se bez něj panel neotevře. Ujistěte se, že je přepínač mBar v části „Záznam obrazovky a systémového zvuku“ zapnutý, pak mBar ukončete a znovu otevřete. (Po kliknutí na „Zkontrolovat“ na stránce „Oprávnění“ se zobrazí i tlačítko „Restartovat mBar“.)</p></details>
-  <details><summary>Po kliknutí na ikonu mBar se místo panelu otevře stránka „Oprávnění“.</summary><p>Oprávnění „<b class="ui">Zpřístupnění</b>“ ještě nebylo uděleno (v macOS 26 může jít i o „Nahrávání obrazovky“, viz předchozí dotaz). Klikněte na „Udělit…“ vedle položky „<b class="ui">Zpřístupnění</b>“ a zapněte přepínač podle kroku 2.</p></details>
-  <details><summary>V dotazu jste klikli na „Zakázat“?</summary><p>Nevadí. mBar už v seznamu je, jen má vypnutý přepínač. Kliknutím na „Udělit…“ na stránce „Oprávnění“ otevřete Nastavení systému a přepínač mBar zapněte ručně. macOS obvykle dotaz znovu nezobrazí.</p></details>
+  <details><summary>Po kliknutí na ikonu mBar se místo panelu otevře stránka „Oprávnění“.</summary><p>Některé oprávnění ještě neplatí. Pokud je u některého uvedeno „Neuděleno“, klikněte vedle něj na „Udělit…“ a zapněte přepínač. Pokud jsou oba přepínače už zapnuté, mBar ukončete a znovu otevřete. Pořád totéž? Viz předchozí dotaz.</p></details>
+  <details><summary>Panel zobrazuje ikony aplikací místo ikon z řádku nabídek (macOS 15).</summary><p>Oprávnění „<b class="ui">Nahrávání obrazovky</b>“ ještě neplatí. Ujistěte se, že je přepínač mBar v části „Záznam obrazovky a systémového zvuku“ zapnutý, pak mBar ukončete a znovu otevřete.</p></details>
+  <details><summary>Některé ikony se jmenují „Neznámá ikona“. Chybí nějaké oprávnění?</summary><p>Ne. macOS 26 nesdělí mBar, ke které aplikaci tyto ikony patří. Kliknutím se jejich nabídka přesto otevře.</p></details>
+  <details><summary>V dotazu jste klikli na „Zakázat“?</summary><p>Nevadí. mBar přesto otevře Nastavení systému a v seznamu už je. Stačí zapnout jeho přepínač.</p></details>
   <details><summary>Po nějaké době se macOS znovu ptá, jestli může mBar dál nahrávat obrazovku.</summary><p>Od macOS 15 se systém u aplikací, které mohou nahrávat obrazovku, pravidelně znovu ptá. Pokud chcete dál používat pokročilý režim, zvolte, že to chcete nadále povolit.</p></details>
-  <details><summary>Co mBar s těmito oprávněními dělá?</summary><p>Jen zjišťuje, kde jsou ikony v řádku nabídek, snímá jejich vzhled a přesouvá a otevírá ikony, které vyberete. mBar se nepřipojuje k internetu, nečte obsah oken, nezaznamenává stisky kláves a snímky nikdy neukládá ani neodesílá.</p></details>
+  <details><summary>Co mBar s těmito oprávněními dělá?</summary><p>Jen zjišťuje, kde jsou ikony v řádku nabídek, snímá jejich vzhled a přesouvá a otevírá ikony, které vyberete. mBar se nepřipojuje k internetu, nečte obsah oken, nezaznamenává stisky kláves a snímky nikdy neukládá ani neodesílá. <a href="../privacy.html">Zásady ochrany soukromí</a></p></details>
   <details><summary>Jak oprávnění odebrat?</summary><p>Klikněte pravým tlačítkem na ikonu mBar a přepněte zpět na „<b class="ui">Standardní režim</b>“ (ten žádná oprávnění nepotřebuje). Potom v Nastavení systému vypněte přepínače mBar, nebo mBar vyberte a klikněte na <kbd>−</kbd>.</p></details>
   <details><summary>Nemohu v macOS 27 najít pokročilý režim.</summary><p>Od macOS 27 spravuje macOS ikony v řádku nabídek sám. mBar tam pokročilý režim nenabízí a o tato oprávnění nežádá.</p></details>
   <details open><summary>Pořád to nefunguje?</summary><p>Napište na <a href="mailto:345499860@qq.com">345499860@qq.com</a>, uveďte verzi macOS a verzi mBar a přiložte snímek obrazovky stránky „Oprávnění“. Odpovíme co nejdříve.</p></details>

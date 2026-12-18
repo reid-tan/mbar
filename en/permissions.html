@@ -32,45 +32,45 @@
     <summary aria-label="Language">🌐 English</summary>
     <div class="menu-list"><a href="../zh-Hans/permissions.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="../zh-Hant/permissions.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="../en/permissions.html" lang="en" hreflang="en" aria-current="page">English</a><a href="../ja/permissions.html" lang="ja" hreflang="ja">日本語</a><a href="../ko/permissions.html" lang="ko" hreflang="ko">한국어</a><a href="../de/permissions.html" lang="de" hreflang="de">Deutsch</a><a href="../fr/permissions.html" lang="fr" hreflang="fr">Français</a><a href="../es/permissions.html" lang="es" hreflang="es">Español</a><a href="../it/permissions.html" lang="it" hreflang="it">Italiano</a><a href="../pt-BR/permissions.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="../nl/permissions.html" lang="nl" hreflang="nl">Nederlands</a><a href="../sv/permissions.html" lang="sv" hreflang="sv">Svenska</a><a href="../pl/permissions.html" lang="pl" hreflang="pl">Polski</a><a href="../cs/permissions.html" lang="cs" hreflang="cs">Čeština</a><a href="../ru/permissions.html" lang="ru" hreflang="ru">Русский</a></div>
   </details>
-  <img src="../appicon.png" alt="mBar">
+  <img src="../guide-icon.png" alt="">
   <h1>Permission Setup Guide</h1>
-  <p>Advanced Mode needs two permissions. It takes about a minute.</p>
-  <nav>
-    <a href="#start">Start</a>
-    <a href="#ax">Accessibility</a>
-    <a href="#sr">Screen Recording</a>
-    <a href="#faq">FAQ</a>
-    <a href="../index.html">Support</a>
-  </nav>
+  <p>Advanced Mode needs two permissions. Just turn on two switches.</p>
 </header>
+<nav class="toc">
+  <a href="#start"><i>1</i>Advanced Mode</a>
+  <a href="#ax"><i>2</i>Accessibility</a>
+  <a href="#sr"><i>3</i>Screen Recording</a>
+  <a href="#done"><i>4</i>Check</a>
+  <a href="#faq">FAQ</a>
+</nav>
 
 <main>
 <section id="before">
   <h2>Before you start</h2>
   <ul>
     <li>Only <b class="ui">Advanced Mode</b> needs permissions, and it is available on macOS 15 to 26. <b class="ui">Normal Mode</b> needs no permissions at all, so you can skip this guide if you use it.</li>
-    <li>There are two: <b class="ui">Accessibility</b> and <b class="ui">Screen &amp; System Audio Recording</b> (called <b class="ui">Screen Recording</b> in mBar).</li>
-    <li>When you choose Advanced Mode, mBar <strong>asks for them one after the other</strong>. Each time, macOS shows a prompt and opens the right page in System Settings. All you do is <strong>turn on mBar’s switch</strong>.</li>
+    <li>When you choose Advanced Mode, mBar <strong>asks for two permissions, one after the other</strong>. Each works the same way: answer the macOS prompt, System Settings opens, and you <strong>turn on mBar’s switch</strong>.</li>
   </ul>
   <div class="uses">
-    <div><strong>Accessibility</strong><span>When you click an icon in the panel, mBar briefly moves it into the menu bar and opens its menu (the same as a Command-drag and a click). Moving icons for you and using the panel with the keyboard, VoiceOver or Voice Control rely on it too.</span></div>
-    <div><strong>Screen &amp; System Audio Recording</strong><span>Captures menu bar icons so they can be shown in the panel and on the Menu Bar Icons page. On macOS 26, mBar also needs it to tell which icons are in the menu bar. No audio is recorded.</span></div>
+    <div><strong>Accessibility</strong><span>Opens or moves the icon you pick (the same as a Command-drag and a click), whether you use the mouse, the keyboard, VoiceOver or Voice Control.</span></div>
+    <div><strong>Screen &amp; System Audio Recording <small>mBar: Screen Recording</small></strong><span>Captures menu bar icons to show them in the panel and on the “Menu Bar Icons” page. On macOS 26, mBar also needs it to tell which icons there are. No audio is recorded.</span></div>
   </div>
-  <p class="muted">mBar does not connect to the internet. Captures are kept in memory only, to show and recognize menu bar icons; they are never saved to disk or sent anywhere.</p>
+  <p class="muted">mBar does not connect to the internet. Captures are kept in memory only and are never saved or sent anywhere. Only if you set an icon whose app mBar can’t identify to “Always Hidden” does it save a value computed from the icon’s look (not an image) on this Mac, so it can recognize the icon next time.</p>
 </section>
 
 <section id="start">
   <h2><span class="num">1</span>Choose Advanced Mode</h2>
-  <p>Right-click the mBar icon in the menu bar and choose <b class="ui">Advanced Mode</b> (or set <b class="ui">Mode</b> to <b class="ui">Advanced Mode</b> on the <b class="ui">General</b> page of the main window). If permissions are missing, mBar opens the <b class="ui">Permissions</b> page of the main window and starts with <b class="ui">Accessibility</b> right away. Continue with step 2.</p>
+  <p>Right-click the mBar icon in the menu bar and choose <b class="ui">Advanced Mode</b>. mBar opens the <b class="ui">Permissions</b> page of its main window and starts with <b class="ui">Accessibility</b> right away.</p>
   <figure>
     <div class="stage" aria-hidden="true">
       <div class="popmenu">
         <div class="mi">Show Tucked-Away Icons<span class="sc">⌃⌥B</span></div>
         <div class="sep"></div>
-        <div class="mi">Normal Mode</div>
-        <div class="mi on hl">Advanced Mode</div>
+        <div class="mi on">Normal Mode</div>
+        <div class="mi hl">Advanced Mode</div>
         <div class="sep"></div>
         <div class="mi">Open Main Window…</div>
+        <div class="mi">Manage Menu Bar Icons…</div>
         <div class="mi">Quit mBar</div>
       </div>
       <div class="arrow">
@@ -78,13 +78,13 @@
       </div>
       <div class="pane">
         <div class="h"><span>Permissions</span><span class="link">Setup Guide ↗</span></div>
-        <div class="pcard"><span class="name">Accessibility<span class="pill">● Not granted</span></span><span class="mini primary ring">Grant…</span><span class="mini">Reset</span></div>
-        <div class="pcard"><span class="name">Screen Recording<span class="pill">● Not granted</span></span><span class="mini primary">Grant…</span><span class="mini">Reset</span></div>
+        <div class="pcard"><span class="name">Accessibility <span class="pill">● Not granted</span></span><span class="acts"><span class="mini primary">Grant…</span><span class="mini">Reset</span></span></div>
+        <div class="pcard"><span class="name">Screen Recording <span class="pill">● Not granted</span></span><span class="acts"><span class="mini primary">Grant…</span><span class="mini">Reset</span></span></div>
       </div>
     </div>
     <figcaption>Illustration: choose Advanced Mode in the menu, and mBar opens the Permissions page</figcaption>
   </figure>
-  <p class="muted">To grant them yourself later: right-click the mBar icon → “Open Main Window…” → “Permissions” in the sidebar, then click “Grant…” next to a permission. “Setup Guide” on the Permissions page opens this guide.</p>
+  <p class="muted">You can also choose Advanced Mode in the main window: “Open Main Window…” in the right-click menu, then the “General” page. To grant a permission later, click “Grant…” on the “Permissions” page.</p>
 </section>
 
 <section id="ax">
@@ -97,10 +97,10 @@
   <figure>
     <div class="stage" aria-hidden="true">
       <div class="dialog">
-        <img src="../appicon.png" alt="">
+        <img src="../guide-icon.png" alt="">
         <strong>“mBar” would like to control this computer using accessibility features.</strong>
         <p>Grant access to this application in Privacy &amp; Security settings, located in System Settings.</p>
-        <div class="btns"><span class="btn">Deny</span><span class="btn primary">Open System Settings</span></div>
+        <div class="btns"><span class="btn">Deny</span><span class="btn primary"><span class="tag pin">1</span>Open System Settings</span></div>
       </div>
       <div class="arrow">
         <svg width="64" height="24" viewBox="0 0 64 24"><path d="M2 12h56M50 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="6 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -113,7 +113,7 @@
           <div class="list">
             <div class="row"><span class="ico"></span><span class="skel"></span><span class="switch on"></span></div>
             <div class="row"><span class="ico"></span><span class="skel" style="max-width:90px"></span><span class="switch"></span></div>
-            <div class="row hl"><img class="ico" src="../appicon.png" alt=""><span class="name">mBar</span><span class="switch on"></span></div>
+            <div class="row hl"><img class="ico" src="../guide-icon.png" alt=""><span class="name">mBar</span><span class="tag">2</span><span class="switch on"></span></div>
           </div>
           <div class="tools"><span>+</span><span>−</span></div>
         </div>
@@ -122,33 +122,9 @@
     <figcaption>Illustration: click “Open System Settings”, then turn on mBar’s switch in the list</figcaption>
   </figure>
   <p class="ok">Once it’s on, mBar’s helper window shows “✅ “Accessibility” granted” and moves on to <b class="ui">Screen Recording</b> about 1.5 seconds later (step 3).</p>
+  <p class="note"><strong>System Settings didn’t open?</strong> Look for the macOS prompt; it may be behind another window. mBar waits until you answer it before opening System Settings.</p>
   <p class="note"><strong>mBar isn’t in the list?</strong> Drag the mBar icon from the helper window into the list, or click <kbd>+</kbd> below the list, select mBar in Applications and click Open. Then turn on its switch.</p>
-
-  <h3 id="helper">The helper window beside System Settings</h3>
-  <p>For each permission, mBar shows a small window next to System Settings that tells you what to do. It updates by itself once the permission is granted and then takes you to the next one. If you close it, click “Grant…” on the Permissions page to bring it back.</p>
-  <figure>
-    <div class="stage" aria-hidden="true">
-      <div class="gpanel">
-        <div class="gp-title">Grant “Accessibility”</div>
-        <div class="gp-steps">
-          <p>1. Find mBar in the System Settings list and turn on its switch.</p>
-          <p>2. If mBar isn&#x27;t in the list, drag the icon below into it.</p>
-          <p>3. If the switch is on but it still shows not granted: select mBar, click “−” to remove it, then drag the icon in again; or click “Reset Record” and grant again.</p>
-          <p class="link">Setup Guide ↗</p>
-        </div>
-        <div class="gp-drag"><img src="../appicon.png" alt=""><span class="tag">A</span>Drag</div>
-        <div class="gp-status"><span class="tag">B</span>⏳ Waiting… (updates automatically once granted)</div>
-        <div class="gp-btns"><span class="mini"><span class="tag">C</span>Reopen System Settings</span><span class="mini"><span class="tag">D</span>Reset Record</span><span class="grow"></span><span class="mini">Done</span></div>
-      </div>
-    </div>
-    <figcaption>Illustration: mBar’s helper window</figcaption>
-  </figure>
-  <ul class="parts">
-    <li><span class="tag">A</span>If mBar isn’t in the list, drag this icon into the list in System Settings.</li>
-    <li><span class="tag">B</span>Permission status. It turns into ✅ by itself once you turn on the switch; no need to refresh.</li>
-    <li><span class="tag">C</span>Brings System Settings back to the right page if you closed it or went somewhere else.</li>
-    <li><span class="tag">D</span>If the switch is on but has no effect, clears mBar’s permission record so you can turn the switch on again.</li>
-  </ul>
+  <p class="muted"><a href="#helper">The helper window beside System Settings ↓</a></p>
 </section>
 
 <section id="sr">
@@ -166,7 +142,7 @@
           <p class="group">Screen &amp; System Audio Recording</p>
           <div class="list">
             <div class="row"><span class="ico"></span><span class="skel"></span><span class="switch"></span></div>
-            <div class="row hl"><img class="ico" src="../appicon.png" alt=""><span class="name">mBar</span><span class="switch on"></span></div>
+            <div class="row hl"><img class="ico" src="../guide-icon.png" alt=""><span class="name">mBar</span><span class="tag">2</span><span class="switch on"></span></div>
           </div>
           <p class="group dim">System Audio Recording Only</p>
           <div class="list"><div class="row"><span class="ico"></span><span class="skel"></span><span class="switch"></span></div></div>
@@ -176,10 +152,10 @@
         <svg width="64" height="24" viewBox="0 0 64 24"><path d="M2 12h56M50 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="6 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </div>
       <div class="dialog">
-        <img src="../appicon.png" alt="">
+        <img src="../guide-icon.png" alt="">
         <strong>“mBar” may not be able to record the contents of your screen until it is quit.</strong>
         <p>You can choose to quit “mBar” now, or do it on your own later.</p>
-        <div class="btns"><span class="btn">Later</span><span class="btn primary">Quit &amp; Reopen</span></div>
+        <div class="btns"><span class="btn">Later</span><span class="btn primary"><span class="tag pin">3</span>Quit &amp; Reopen</span></div>
       </div>
     </div>
     <figcaption>Illustration: turn on mBar in the upper section, then click “Quit & Reopen”</figcaption>
@@ -194,10 +170,11 @@
     <li>To double-check, click <b class="ui">Check</b> on the Permissions page. mBar actually reads the menu bar icons and takes a capture, then tells you whether each permission really works.</li>
     <li>Click the mBar icon in the menu bar (or press Control-Option-B). A row of tucked-away icons appears below the menu bar; click one to open its menu. You’re all set.</li>
   </ul>
+  <p class="muted">While VoiceOver is on, Control + Option belongs to VoiceOver. Press ⌃⌘M instead.</p>
   <figure>
     <div class="stage" aria-hidden="true">
       <div class="mbshot">
-        <div class="menubar"><i></i><i></i><img src="../appicon.png" alt=""><i></i><i></i><i></i></div>
+        <div class="menubar"><i></i><i></i><img src="../guide-icon.png" alt=""><i></i><i></i><i></i></div>
         <div class="panel"><i class="sel"></i><i></i><i></i><i></i><i></i></div>
       </div>
     </div>
@@ -205,8 +182,36 @@
   </figure>
 </section>
 
-<section id="manual">
-  <h2>Open System Settings yourself</h2>
+<section id="helper">
+  <h2>The helper window beside System Settings</h2>
+  <p>For each permission, mBar shows a small window next to System Settings that tells you what to do. It updates by itself once the permission is granted and then takes you to the next one. If you close it, click “Grant…” on the Permissions page to bring it back.</p>
+  <div class="split">
+    <figure>
+      <div class="stage" aria-hidden="true">
+        <div class="gpanel">
+          <div class="gp-title">Grant “Accessibility”</div>
+          <div class="gp-steps">
+            <p>1. Find mBar in the System Settings list and turn on its switch.</p>
+            <p>2. If mBar isn&#x27;t in the list, drag the icon below into it.</p>
+            <p>3. If the switch is on but it still shows not granted: select mBar, click “−” to remove it, then drag the icon in again; or click “Reset Record” and grant again.</p>
+            <p class="link">Setup Guide ↗</p>
+          </div>
+          <div class="gp-drag"><img src="../guide-icon.png" alt=""><span class="tag">A</span>Drag</div>
+          <div class="gp-status"><span class="tag">B</span>⏳ Waiting… (updates automatically once granted)</div>
+          <div class="gp-btns"><span class="mini"><span class="tag pin">C</span>Reopen System Settings</span><span class="mini"><span class="tag pin">D</span>Reset Record</span><span class="grow"></span><span class="mini">Done</span></div>
+        </div>
+      </div>
+      <figcaption>Illustration: mBar’s helper window</figcaption>
+    </figure>
+    <ul class="parts">
+      <li><span class="tag">A</span>If mBar isn’t in the list, drag this icon into the list in System Settings.</li>
+      <li><span class="tag">B</span>Permission status. It turns into ✅ by itself once you turn on the switch; no need to refresh.</li>
+      <li><span class="tag">C</span>Brings System Settings back to the right page if you closed it or went somewhere else.</li>
+      <li><span class="tag">D</span>If the switch is on but has no effect, clears mBar’s permission record so you can turn the switch on again.</li>
+    </ul>
+  </div>
+
+  <h3 id="manual">Open System Settings yourself</h3>
   <p>Closed the prompt and the helper window? Click “Grant…” on the Permissions page again, or go there yourself:</p>
   <p class="path">Apple menu › System Settings… › Privacy &amp; Security › Accessibility</p>
   <p class="path">Apple menu › System Settings… › Privacy &amp; Security › Screen &amp; System Audio Recording</p>
@@ -216,11 +221,12 @@
 <section id="faq" class="faq">
   <h2>FAQ</h2>
   <details><summary>The switch is on, but mBar still says “Not granted” or “Granted but not working”.</summary><p>Usually an old permission record is left over after reinstalling or updating mBar. Select mBar in the list in System Settings, click <kbd>−</kbd> to remove it, then drag mBar back in and turn on its switch. Or click “Reset” next to that permission on mBar’s Permissions page and grant it again as above.</p></details>
-  <details><summary>The panel shows app icons (macOS 15), or clicking the mBar icon opens the Permissions page (macOS 26).</summary><p>Screen Recording isn’t in effect yet. On macOS 26, mBar needs it to tell which icons are in the menu bar, so the panel won’t open without it. Make sure mBar’s switch under “Screen &amp; System Audio Recording” is on, then quit mBar and open it again. (After you click “Check” on the Permissions page, a “Restart mBar” button also appears.)</p></details>
-  <details><summary>Clicking the mBar icon opens the Permissions page instead of the panel.</summary><p><b class="ui">Accessibility</b> hasn’t been granted yet (on macOS 26 it can also be Screen Recording; see the previous question). Click “Grant…” next to <b class="ui">Accessibility</b> and turn on the switch as in step 2.</p></details>
-  <details><summary>I clicked “Deny” in the prompt.</summary><p>That’s fine. mBar is already in the list, just switched off. Click “Grant…” on the Permissions page to open System Settings and turn on mBar’s switch yourself. macOS usually won’t show the prompt again.</p></details>
+  <details><summary>Clicking the mBar icon opens the Permissions page instead of the panel.</summary><p>A permission isn’t in effect yet. If one says “Not granted”, click “Grant…” next to it and turn on the switch. If both switches are already on, quit mBar and open it again. Still the same? See the previous question.</p></details>
+  <details><summary>The panel shows app icons instead of the icons from the menu bar (macOS 15).</summary><p><b class="ui">Screen Recording</b> isn’t in effect yet. Make sure mBar’s switch under “Screen &amp; System Audio Recording” is on, then quit mBar and open it again.</p></details>
+  <details><summary>Some icons are called “Unknown Icon”. Is a permission missing?</summary><p>No. macOS 26 doesn’t tell mBar which app these icons belong to. Clicking one still opens its menu.</p></details>
+  <details><summary>I clicked “Deny” in the prompt.</summary><p>That’s fine. mBar still opens System Settings, and it’s already in the list. Just turn on its switch.</p></details>
   <details><summary>After a while, macOS asks again whether mBar may keep recording the screen.</summary><p>Starting with macOS 15, macOS periodically asks again about apps that can record the screen. Choose to keep allowing it if you want to keep using Advanced Mode.</p></details>
-  <details><summary>What does mBar do with these permissions?</summary><p>It only reads where menu bar icons are, captures how they look, and moves and opens the icons you choose. mBar doesn’t connect to the internet, doesn’t read window contents, doesn’t record keystrokes, and never saves or uploads captures.</p></details>
+  <details><summary>What does mBar do with these permissions?</summary><p>It only reads where menu bar icons are, captures how they look, and moves and opens the icons you choose. mBar doesn’t connect to the internet, doesn’t read window contents, doesn’t record keystrokes, and never saves or uploads captures. <a href="../privacy.html">Privacy Policy</a></p></details>
   <details><summary>How do I take the permissions back?</summary><p>Right-click the mBar icon and switch back to <b class="ui">Normal Mode</b> (which needs no permissions). Then turn off mBar’s switches in System Settings, or select mBar and click <kbd>−</kbd>.</p></details>
   <details><summary>I can’t find Advanced Mode on macOS 27.</summary><p>Starting with macOS 27, macOS manages menu bar icons itself. mBar doesn’t offer Advanced Mode there and doesn’t ask for these permissions.</p></details>
   <details open><summary>Still stuck?</summary><p>Email <a href="mailto:345499860@qq.com">345499860@qq.com</a> with your macOS version, your mBar version and a screenshot of the Permissions page. We’ll get back to you as soon as we can.</p></details>
