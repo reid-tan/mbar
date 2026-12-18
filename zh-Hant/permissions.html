@@ -53,10 +53,10 @@
     <li>選擇聚合模式後，mBar 會<strong>依序請求這兩項權限</strong>：每一項都會彈出系統詢問框，並打開系統設定中對應的頁面，你只需要<strong>打開 mBar 的開關</strong>。</li>
   </ul>
   <div class="uses">
-    <div><strong>輔助使用</strong><span>按一下面板中的圖像時，mBar 會暫時將它移入選單列並打開它的選單（模擬一次按住 ⌘ 拖移再按一下）。使用鍵盤、旁白（VoiceOver）或語音控制操作面板時也需要它。</span></div>
-    <div><strong>螢幕與系統錄音</strong><span>擷取被收合的選單列圖像並顯示在面板中；在 macOS 26 上，還需要它來辨識選單列上有哪些圖像。不會錄製聲音。</span></div>
+    <div><strong>輔助使用</strong><span>按一下面板中的圖像時，mBar 會暫時將它移入選單列並打開它的選單（模擬一次按住 ⌘ 拖移再按一下）。替你移動圖像，以及使用鍵盤、旁白（VoiceOver）或語音控制操作面板時，也需要它。</span></div>
+    <div><strong>螢幕與系統錄音</strong><span>擷取選單列圖像，並顯示在面板和「選單列圖像」頁面中；在 macOS 26 上，還需要它來辨識選單列上有哪些圖像。不會錄製聲音。</span></div>
   </div>
-  <p class="muted">mBar 不連接網路。擷取的畫面只暫存在記憶體中用來顯示面板，不會儲存到磁碟，也不會傳送到任何地方。</p>
+  <p class="muted">mBar 不連接網路。擷取的畫面只暫存在記憶體中，用來顯示和辨識選單列圖像，不會儲存到磁碟，也不會傳送到任何地方。</p>
 </section>
 
 <section id="start">
@@ -220,7 +220,7 @@
   <details><summary>按一下 mBar 圖像後打開的是「權限」頁面，沒有彈出面板？</summary><p>表示<b class="ui">輔助使用</b>尚未授權（在 macOS 26 上也可能是螢幕錄製權限未生效，請參閱上一題）。按一下<b class="ui">輔助使用</b>右側的「前往授權」，依照第 2 步打開開關即可。</p></details>
   <details><summary>在詢問框中按了「拒絕」？</summary><p>沒關係，mBar 已經在列表中，只是開關是關閉的。在「權限」頁面按一下「前往授權」打開系統設定，手動打開 mBar 的開關即可。系統通常不會再彈出詢問框。</p></details>
   <details><summary>過一段時間後，系統又詢問是否繼續允許 mBar 錄製螢幕？</summary><p>從 macOS 15 開始，系統會定期再次詢問是否允許擁有螢幕錄製權限的 App 繼續錄製。若要繼續使用聚合模式，請選擇繼續允許。</p></details>
-  <details><summary>授予這兩項權限後，mBar 會做什麼？</summary><p>僅用於讀取選單列圖像的位置、擷取圖像畫面，以及移動和打開你在面板中選取的圖像。mBar 不連接網路，不讀取視窗內容，不記錄鍵盤輸入，擷取的畫面不會儲存也不會上傳。</p></details>
+  <details><summary>授予這兩項權限後，mBar 會做什麼？</summary><p>僅用於讀取選單列圖像的位置、擷取圖像畫面，以及移動和打開你選取的圖像。mBar 不連接網路，不讀取視窗內容，不記錄鍵盤輸入，擷取的畫面不會儲存也不會上傳。</p></details>
   <details><summary>不想再授予權限，要如何撤銷？</summary><p>在 mBar 圖像上按右鍵，切換回<b class="ui">標準模式</b>（不需要任何權限），再到系統設定中關閉 mBar 的開關，或選取它並按一下 <kbd>−</kbd> 將它移除。</p></details>
   <details><summary>在 macOS 27 上找不到聚合模式？</summary><p>從 macOS 27 開始，系統已內建選單列圖像管理，mBar 在這些系統上不提供聚合模式，也不會請求這兩項權限。</p></details>
   <details open><summary>還是無法解決？</summary><p>請寄電子郵件至 <a href="mailto:345499860@qq.com">345499860@qq.com</a>，註明 macOS 版本和 mBar 版本，並附上「權限」頁面的螢幕截圖，我們會盡快回覆。</p></details>

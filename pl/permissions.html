@@ -53,10 +53,10 @@
     <li>Gdy wybierzesz tryb zaawansowany, mBar <strong>poprosi o nie po kolei</strong>. Za każdym razem macOS wyświetli pytanie i otworzy właściwą stronę w Ustawieniach systemowych. Wystarczy, że <strong>włączysz przełącznik mBar</strong>.</li>
   </ul>
   <div class="uses">
-    <div><strong>Dostępność</strong><span>Gdy klikniesz w ikonę w panelu, mBar na chwilę przenosi ją na pasek menu i otwiera jej menu (tak jak przeciągnięcie z klawiszem Command i kliknięcie). Korzysta z niego również obsługa panelu za pomocą klawiatury, VoiceOver lub Sterowania głosem.</span></div>
-    <div><strong>Nagrywanie ekranu i dźwięku systemowego</strong><span>Przechwytuje schowane ikony paska menu, aby można je było pokazać w panelu. W macOS 26 mBar potrzebuje go także do rozpoznania, które ikony są na pasku menu. Dźwięk nie jest nagrywany.</span></div>
+    <div><strong>Dostępność</strong><span>Gdy klikniesz w ikonę w panelu, mBar na chwilę przenosi ją na pasek menu i otwiera jej menu (tak jak przeciągnięcie z klawiszem Command i kliknięcie). Korzystają z niego również przenoszenie ikon i obsługa panelu za pomocą klawiatury, VoiceOver lub Sterowania głosem.</span></div>
+    <div><strong>Nagrywanie ekranu i dźwięku systemowego</strong><span>Przechwytuje ikony paska menu, aby można je było pokazać w panelu i na stronie „Ikony paska menu”. W macOS 26 mBar potrzebuje go także do rozpoznania, które ikony są na pasku menu. Dźwięk nie jest nagrywany.</span></div>
   </div>
-  <p class="muted">mBar nie łączy się z Internetem. Zrzuty są przechowywane tylko w pamięci, aby narysować panel. Nigdy nie są zapisywane na dysku ani nigdzie wysyłane.</p>
+  <p class="muted">mBar nie łączy się z Internetem. Zrzuty są przechowywane tylko w pamięci, aby wyświetlać i rozpoznawać ikony paska menu. Nigdy nie są zapisywane na dysku ani nigdzie wysyłane.</p>
 </section>
 
 <section id="start">
@@ -220,7 +220,7 @@
   <details><summary>Kliknięcie w ikonę mBar otwiera stronę „Uprawnienia” zamiast panelu.</summary><p>Uprawnienie „<b class="ui">Dostępność</b>” nie zostało jeszcze przyznane (w macOS 26 przyczyną może być też „Nagrywanie ekranu”, patrz poprzednie pytanie). Kliknij „Przyznaj…” obok pozycji „<b class="ui">Dostępność</b>” i włącz przełącznik, jak w kroku 2.</p></details>
   <details><summary>W pytaniu kliknięto „Zabroń”.</summary><p>Nic nie szkodzi. mBar jest już na liście, tylko jego przełącznik jest wyłączony. Kliknij „Przyznaj…” na stronie „Uprawnienia”, aby otworzyć Ustawienia systemowe, i samodzielnie włącz przełącznik mBar. Zwykle macOS nie pokazuje już ponownie tego pytania.</p></details>
   <details><summary>Po pewnym czasie macOS ponownie pyta, czy mBar może dalej nagrywać ekran.</summary><p>Od macOS 15 system co jakiś czas ponownie pyta o aplikacje, które mogą nagrywać ekran. Jeśli chcesz dalej korzystać z trybu zaawansowanego, pozwól na dalsze nagrywanie.</p></details>
-  <details><summary>Co mBar robi z tymi uprawnieniami?</summary><p>Tylko odczytuje położenie ikon na pasku menu, przechwytuje ich wygląd oraz przenosi i otwiera ikonę wybraną w panelu. mBar nie łączy się z Internetem, nie odczytuje zawartości okien, nie rejestruje naciśnięć klawiszy i nigdy nie zapisuje ani nie wysyła zrzutów.</p></details>
+  <details><summary>Co mBar robi z tymi uprawnieniami?</summary><p>Tylko odczytuje położenie ikon na pasku menu, przechwytuje ich wygląd oraz przenosi i otwiera wybrane przez Ciebie ikony. mBar nie łączy się z Internetem, nie odczytuje zawartości okien, nie rejestruje naciśnięć klawiszy i nigdy nie zapisuje ani nie wysyła zrzutów.</p></details>
   <details><summary>Jak cofnąć uprawnienia?</summary><p>Kliknij prawym przyciskiem w ikonę mBar i przełącz z powrotem na „<b class="ui">Tryb standardowy</b>” (nie wymaga on żadnych uprawnień). Następnie wyłącz przełączniki mBar w Ustawieniach systemowych albo zaznacz mBar i kliknij <kbd>−</kbd>.</p></details>
   <details><summary>Nie mogę znaleźć trybu zaawansowanego w macOS 27.</summary><p>Od macOS 27 system sam zarządza ikonami na pasku menu. mBar nie oferuje tam trybu zaawansowanego i nie prosi o te uprawnienia.</p></details>
   <details open><summary>Nadal nie działa?</summary><p>Napisz na adres <a href="mailto:345499860@qq.com">345499860@qq.com</a>, podaj wersję macOS i wersję mBar oraz dołącz zrzut ekranu strony „Uprawnienia”. Odpowiemy najszybciej, jak to możliwe.</p></details>

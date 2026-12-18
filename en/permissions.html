@@ -53,10 +53,10 @@
     <li>When you choose Advanced Mode, mBar <strong>asks for them one after the other</strong>. Each time, macOS shows a prompt and opens the right page in System Settings. All you do is <strong>turn on mBar’s switch</strong>.</li>
   </ul>
   <div class="uses">
-    <div><strong>Accessibility</strong><span>When you click an icon in the panel, mBar briefly moves it into the menu bar and opens its menu (the same as a Command-drag and a click). Using the panel with the keyboard, VoiceOver or Voice Control relies on it too.</span></div>
-    <div><strong>Screen &amp; System Audio Recording</strong><span>Captures the tucked-away menu bar icons so they can be shown in the panel. On macOS 26, mBar also needs it to tell which icons are in the menu bar. No audio is recorded.</span></div>
+    <div><strong>Accessibility</strong><span>When you click an icon in the panel, mBar briefly moves it into the menu bar and opens its menu (the same as a Command-drag and a click). Moving icons for you and using the panel with the keyboard, VoiceOver or Voice Control rely on it too.</span></div>
+    <div><strong>Screen &amp; System Audio Recording</strong><span>Captures menu bar icons so they can be shown in the panel and on the Menu Bar Icons page. On macOS 26, mBar also needs it to tell which icons are in the menu bar. No audio is recorded.</span></div>
   </div>
-  <p class="muted">mBar does not connect to the internet. Captures are kept in memory only to draw the panel; they are never saved to disk or sent anywhere.</p>
+  <p class="muted">mBar does not connect to the internet. Captures are kept in memory only, to show and recognize menu bar icons; they are never saved to disk or sent anywhere.</p>
 </section>
 
 <section id="start">
@@ -220,7 +220,7 @@
   <details><summary>Clicking the mBar icon opens the Permissions page instead of the panel.</summary><p><b class="ui">Accessibility</b> hasn’t been granted yet (on macOS 26 it can also be Screen Recording; see the previous question). Click “Grant…” next to <b class="ui">Accessibility</b> and turn on the switch as in step 2.</p></details>
   <details><summary>I clicked “Deny” in the prompt.</summary><p>That’s fine. mBar is already in the list, just switched off. Click “Grant…” on the Permissions page to open System Settings and turn on mBar’s switch yourself. macOS usually won’t show the prompt again.</p></details>
   <details><summary>After a while, macOS asks again whether mBar may keep recording the screen.</summary><p>Starting with macOS 15, macOS periodically asks again about apps that can record the screen. Choose to keep allowing it if you want to keep using Advanced Mode.</p></details>
-  <details><summary>What does mBar do with these permissions?</summary><p>It only reads where menu bar icons are, captures how they look, and moves and opens the icon you pick in the panel. mBar doesn’t connect to the internet, doesn’t read window contents, doesn’t record keystrokes, and never saves or uploads captures.</p></details>
+  <details><summary>What does mBar do with these permissions?</summary><p>It only reads where menu bar icons are, captures how they look, and moves and opens the icons you choose. mBar doesn’t connect to the internet, doesn’t read window contents, doesn’t record keystrokes, and never saves or uploads captures.</p></details>
   <details><summary>How do I take the permissions back?</summary><p>Right-click the mBar icon and switch back to <b class="ui">Normal Mode</b> (which needs no permissions). Then turn off mBar’s switches in System Settings, or select mBar and click <kbd>−</kbd>.</p></details>
   <details><summary>I can’t find Advanced Mode on macOS 27.</summary><p>Starting with macOS 27, macOS manages menu bar icons itself. mBar doesn’t offer Advanced Mode there and doesn’t ask for these permissions.</p></details>
   <details open><summary>Still stuck?</summary><p>Email <a href="mailto:345499860@qq.com">345499860@qq.com</a> with your macOS version, your mBar version and a screenshot of the Permissions page. We’ll get back to you as soon as we can.</p></details>

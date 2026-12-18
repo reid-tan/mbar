@@ -53,10 +53,10 @@
     <li>Cuando eliges el modo avanzado, mBar <strong>los solicita uno tras otro</strong>. Cada vez, macOS muestra un aviso y abre la sección correspondiente de Ajustes del Sistema. Solo tienes que <strong>activar el interruptor de mBar</strong>.</li>
   </ul>
   <div class="uses">
-    <div><strong>Accesibilidad</strong><span>Cuando haces clic en un icono del panel, mBar lo lleva un momento a la barra de menús y abre su menú (igual que arrastrarlo con la tecla Comando pulsada y hacer clic). También hace falta para usar el panel con el teclado, VoiceOver o Control por voz.</span></div>
-    <div><strong>Grabación de pantalla y del audio del sistema</strong><span>Captura los iconos ocultos de la barra de menús para mostrarlos en el panel. En macOS 26, mBar también lo necesita para saber qué iconos hay en la barra de menús. No se graba ningún audio.</span></div>
+    <div><strong>Accesibilidad</strong><span>Cuando haces clic en un icono del panel, mBar lo lleva un momento a la barra de menús y abre su menú (igual que arrastrarlo con la tecla Comando pulsada y hacer clic). También hace falta para mover iconos y para usar el panel con el teclado, VoiceOver o Control por voz.</span></div>
+    <div><strong>Grabación de pantalla y del audio del sistema</strong><span>Captura los iconos de la barra de menús para mostrarlos en el panel y en la página “Barra de menús”. En macOS 26, mBar también lo necesita para saber qué iconos hay en la barra de menús. No se graba ningún audio.</span></div>
   </div>
-  <p class="muted">mBar no se conecta a internet. Las capturas solo se mantienen en la memoria para mostrar el panel; nunca se guardan en el disco ni se envían a ningún sitio.</p>
+  <p class="muted">mBar no se conecta a internet. Las capturas solo se mantienen en la memoria para mostrar y reconocer los iconos de la barra de menús; nunca se guardan en el disco ni se envían a ningún sitio.</p>
 </section>
 
 <section id="start">
@@ -220,7 +220,7 @@
   <details><summary>Al hacer clic en el icono de mBar se abre la página “Permisos” en lugar del panel.</summary><p>Aún no se ha concedido <b class="ui">Accesibilidad</b> (en macOS 26 también puede deberse a la grabación de pantalla; consulta la pregunta anterior). Haz clic en “Conceder…” junto a <b class="ui">Accesibilidad</b> y activa el interruptor como en el paso 2.</p></details>
   <details><summary>He hecho clic en “Denegar” en el aviso.</summary><p>No pasa nada. mBar ya está en la lista, pero con el interruptor desactivado. Haz clic en “Conceder…” en la página “Permisos” para abrir Ajustes del Sistema y activa tú el interruptor de mBar. Normalmente, macOS no vuelve a mostrar el aviso.</p></details>
   <details><summary>Al cabo de un tiempo, macOS vuelve a preguntar si mBar puede seguir grabando la pantalla.</summary><p>A partir de macOS 15, macOS vuelve a preguntar de vez en cuando por las apps que pueden grabar la pantalla. Si quieres seguir usando el modo avanzado, elige seguir permitiéndolo.</p></details>
-  <details><summary>¿Qué hace mBar con estos permisos?</summary><p>Solo los usa para saber dónde están los iconos de la barra de menús, capturar su aspecto y mover y abrir el icono que eliges en el panel. mBar no se conecta a internet, no lee el contenido de las ventanas, no registra lo que escribes con el teclado y nunca guarda ni envía las capturas.</p></details>
+  <details><summary>¿Qué hace mBar con estos permisos?</summary><p>Solo los usa para saber dónde están los iconos de la barra de menús, capturar su aspecto y mover y abrir los iconos que eliges. mBar no se conecta a internet, no lee el contenido de las ventanas, no registra lo que escribes con el teclado y nunca guarda ni envía las capturas.</p></details>
   <details><summary>¿Cómo retiro los permisos?</summary><p>Haz clic con el botón derecho en el icono de mBar y vuelve al <b class="ui">Modo normal</b> (que no necesita permisos). Después, desactiva los interruptores de mBar en Ajustes del Sistema, o selecciona mBar y haz clic en <kbd>−</kbd>.</p></details>
   <details><summary>No encuentro el modo avanzado en macOS 27.</summary><p>A partir de macOS 27, macOS gestiona por sí mismo los iconos de la barra de menús. En esas versiones, mBar no ofrece el modo avanzado ni solicita estos permisos.</p></details>
   <details open><summary>¿Sigue sin funcionar?</summary><p>Escribe a <a href="mailto:345499860@qq.com">345499860@qq.com</a> e indica tu versión de macOS y tu versión de mBar, con una captura de pantalla de la página “Permisos”. Te responderemos lo antes posible.</p></details>

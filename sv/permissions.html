@@ -53,10 +53,10 @@
     <li>När du väljer Avancerat läge <strong>ber mBar om dem en i taget</strong>. Varje gång visar macOS en fråga och öppnar rätt sida i Systeminställningar. Du behöver bara <strong>slå på reglaget för mBar</strong>.</li>
   </ul>
   <div class="uses">
-    <div><strong>Hjälpmedel</strong><span>När du klickar på en symbol i panelen flyttar mBar tillfälligt in den i menyraden och öppnar dess meny (på samma sätt som när du drar med kommandotangenten nedtryckt och sedan klickar). Den behövs också när du använder panelen med tangentbordet, VoiceOver eller Röststyrning.</span></div>
-    <div><strong>Skärm- och systemljudsinspelning</strong><span>Tar bilder av de dolda menyradssymbolerna så att de kan visas i panelen. På macOS 26 behöver mBar den också för att se vilka symboler som finns i menyraden. Inget ljud spelas in.</span></div>
+    <div><strong>Hjälpmedel</strong><span>När du klickar på en symbol i panelen flyttar mBar tillfälligt in den i menyraden och öppnar dess meny (på samma sätt som när du drar med kommandotangenten nedtryckt och sedan klickar). Den behövs också när symboler flyttas och när du använder panelen med tangentbordet, VoiceOver eller Röststyrning.</span></div>
+    <div><strong>Skärm- och systemljudsinspelning</strong><span>Tar bilder av menyradssymbolerna så att de kan visas i panelen och på sidan ”Menyrad”. På macOS 26 behöver mBar den också för att se vilka symboler som finns i menyraden. Inget ljud spelas in.</span></div>
   </div>
-  <p class="muted">mBar ansluter inte till internet. Bilderna finns bara i minnet för att rita upp panelen. De sparas aldrig på disken och skickas inte någonstans.</p>
+  <p class="muted">mBar ansluter inte till internet. Bilderna finns bara i minnet för att visa och känna igen menyradssymboler. De sparas aldrig på disken och skickas inte någonstans.</p>
 </section>
 
 <section id="start">
@@ -220,7 +220,7 @@
   <details><summary>När jag klickar på mBar-symbolen öppnas sidan Behörigheter i stället för panelen.</summary><p><b class="ui">Hjälpmedel</b> har inte beviljats än (på macOS 26 kan det också bero på Skärminspelning, se föregående fråga). Klicka på ”Bevilja…” bredvid <b class="ui">Hjälpmedel</b> och slå på reglaget som i steg 2.</p></details>
   <details><summary>Jag klickade på ”Avbryt” i frågan.</summary><p>Det gör inget. mBar finns redan i listan, men reglaget är av. Klicka på ”Bevilja…” på sidan Behörigheter för att öppna Systeminställningar och slå på reglaget för mBar själv. macOS brukar inte visa frågan igen.</p></details>
   <details><summary>Efter ett tag frågar macOS igen om mBar får fortsätta spela in skärmen.</summary><p>Från och med macOS 15 frågar macOS då och då igen om appar som kan spela in skärmen. Välj att fortsätta tillåta det om du vill fortsätta använda Avancerat läge.</p></details>
-  <details><summary>Vad gör mBar med de här behörigheterna?</summary><p>mBar läser bara av var menyradssymbolerna finns, tar bilder av hur de ser ut och flyttar och öppnar den symbol du väljer i panelen. mBar ansluter inte till internet, läser inte innehållet i fönster, registrerar inte tangenttryckningar och sparar eller laddar aldrig upp bilderna.</p></details>
+  <details><summary>Vad gör mBar med de här behörigheterna?</summary><p>mBar läser bara av var menyradssymbolerna finns, tar bilder av hur de ser ut och flyttar och öppnar de symboler du väljer. mBar ansluter inte till internet, läser inte innehållet i fönster, registrerar inte tangenttryckningar och sparar eller laddar aldrig upp bilderna.</p></details>
   <details><summary>Hur tar jag tillbaka behörigheterna?</summary><p>Högerklicka på mBar-symbolen och byt tillbaka till <b class="ui">Normalt läge</b> (som inte kräver några behörigheter). Stäng sedan av reglagen för mBar i Systeminställningar, eller markera mBar och klicka på <kbd>−</kbd>.</p></details>
   <details><summary>Jag hittar inte Avancerat läge på macOS 27.</summary><p>Från och med macOS 27 hanterar macOS menyradssymbolerna själv. Där erbjuder mBar inte Avancerat läge och ber inte om de här behörigheterna.</p></details>
   <details open><summary>Fungerar det fortfarande inte?</summary><p>Skicka e-post till <a href="mailto:345499860@qq.com">345499860@qq.com</a> med din macOS-version, din mBar-version och en skärmbild av sidan Behörigheter. Vi svarar så snart vi kan.</p></details>

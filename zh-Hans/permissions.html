@@ -53,10 +53,10 @@
     <li>选聚合模式后，mBar 会<strong>依次申请这两项</strong>：每一项都会弹出系统询问框、打开系统设置对应的页面，你只要<strong>打开 mBar 的开关</strong>。</li>
   </ul>
   <div class="uses">
-    <div><strong>辅助功能</strong><span>点面板里的图标时，把它临时移进菜单栏并点开它的菜单（模拟一次 ⌘ 拖动和点击）。键盘、旁白（VoiceOver）和语音控制操作面板时也靠它。</span></div>
-    <div><strong>录屏与系统录音</strong><span>截取被收起的菜单栏图标，显示在面板里；macOS 26 上还要靠它认出菜单栏上有哪些图标。不录制声音。</span></div>
+    <div><strong>辅助功能</strong><span>点面板里的图标时，把它临时移进菜单栏并点开它的菜单（模拟一次 ⌘ 拖动和点击）。帮你移动图标，以及用键盘、旁白（VoiceOver）和语音控制操作面板时也靠它。</span></div>
+    <div><strong>录屏与系统录音</strong><span>截取菜单栏图标，显示在面板和「菜单栏图标」页里；macOS 26 上还要靠它认出菜单栏上有哪些图标。不录制声音。</span></div>
   </div>
-  <p class="muted">mBar 不联网。截图只在内存里用来显示面板，不保存到磁盘，也不会发送到任何地方。</p>
+  <p class="muted">mBar 不联网。截图只放在内存里，用来显示和识别菜单栏图标，不保存到磁盘，也不会发送到任何地方。</p>
 </section>
 
 <section id="start">
@@ -220,7 +220,7 @@
   <details><summary>点 mBar 图标后打开的是「权限」页，没有弹出面板？</summary><p>说明<b class="ui">辅助功能</b>还没授权（macOS 26 上也可能是屏幕录制没生效，见上一条）。点<b class="ui">辅助功能</b>右边的「去授权」，按第 2 步打开开关即可。</p></details>
   <details><summary>询问框里点了「拒绝」？</summary><p>没关系，mBar 已经在列表里了，只是开关是关的。在「权限」页点「去授权」打开系统设置，手动打开 mBar 的开关就行。系统一般不会再弹询问框。</p></details>
   <details><summary>过一段时间系统又问是否继续允许 mBar 录屏？</summary><p>macOS 15 起，系统会定期向有录屏权限的 App 再确认一次。想继续用聚合模式就选择继续允许。</p></details>
-  <details><summary>给了这两项权限，mBar 会做什么？</summary><p>只用来读取菜单栏图标的位置、截取图标画面、移动和点开你在面板里选中的图标。mBar 不联网，不读取窗口内容，不记录键盘输入，截图不保存也不上传。</p></details>
+  <details><summary>给了这两项权限，mBar 会做什么？</summary><p>只用来读取菜单栏图标的位置、截取图标画面、移动和点开你选中的图标。mBar 不联网，不读取窗口内容，不记录键盘输入，截图不保存也不上传。</p></details>
   <details><summary>不想给权限了，怎么撤销？</summary><p>右键 mBar 图标切回<b class="ui">普通模式</b>（不需要任何权限），再到系统设置里关掉 mBar 的开关，或选中它点 <kbd>−</kbd> 删除。</p></details>
   <details><summary>macOS 27 上找不到聚合模式？</summary><p>macOS 27 起系统自带菜单栏图标管理，mBar 在这些系统上不提供聚合模式，也不会申请这两项权限。</p></details>
   <details open><summary>还是不行？</summary><p>发邮件到 <a href="mailto:345499860@qq.com">345499860@qq.com</a>，写上 macOS 版本、mBar 版本，附上「权限」页的截图，我们会尽快回复。</p></details>

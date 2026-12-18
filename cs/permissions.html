@@ -53,10 +53,10 @@
     <li>Když vyberete pokročilý režim, mBar <strong>o ně požádá jedno po druhém</strong>. Pokaždé macOS zobrazí dotaz a otevře správnou stránku v Nastavení systému. Stačí jen <strong>zapnout přepínač mBar</strong>.</li>
   </ul>
   <div class="uses">
-    <div><strong>Zpřístupnění</strong><span>Když kliknete na ikonu v panelu, mBar ji na chvíli přesune do řádku nabídek a otevře její nabídku (stejně jako přetažení se stisknutou klávesou Command a kliknutí). Potřebuje ho i ovládání panelu klávesnicí, funkcí VoiceOver nebo Hlasovým ovládáním.</span></div>
-    <div><strong>Záznam obrazovky a systémového zvuku</strong><span>Snímá schované ikony z řádku nabídek, aby je bylo možné zobrazit v panelu. V macOS 26 ho mBar potřebuje i k tomu, aby poznal, které ikony jsou v řádku nabídek. Zvuk se nenahrává.</span></div>
+    <div><strong>Zpřístupnění</strong><span>Když kliknete na ikonu v panelu, mBar ji na chvíli přesune do řádku nabídek a otevře její nabídku (stejně jako přetažení se stisknutou klávesou Command a kliknutí). Potřebuje ho i přesouvání ikon a ovládání panelu klávesnicí, funkcí VoiceOver nebo Hlasovým ovládáním.</span></div>
+    <div><strong>Záznam obrazovky a systémového zvuku</strong><span>Snímá ikony z řádku nabídek, aby je bylo možné zobrazit v panelu a na stránce „Řádek nabídek“. V macOS 26 ho mBar potřebuje i k tomu, aby poznal, které ikony jsou v řádku nabídek. Zvuk se nenahrává.</span></div>
   </div>
-  <p class="muted">mBar se nepřipojuje k internetu. Snímky jsou jen v paměti a slouží k vykreslení panelu. Nikdy se neukládají na disk ani se nikam neodesílají.</p>
+  <p class="muted">mBar se nepřipojuje k internetu. Snímky jsou jen v paměti a slouží k zobrazení a rozpoznání ikon v řádku nabídek. Nikdy se neukládají na disk ani se nikam neodesílají.</p>
 </section>
 
 <section id="start">
@@ -220,7 +220,7 @@
   <details><summary>Po kliknutí na ikonu mBar se místo panelu otevře stránka „Oprávnění“.</summary><p>Oprávnění „<b class="ui">Zpřístupnění</b>“ ještě nebylo uděleno (v macOS 26 může jít i o „Nahrávání obrazovky“, viz předchozí dotaz). Klikněte na „Udělit…“ vedle položky „<b class="ui">Zpřístupnění</b>“ a zapněte přepínač podle kroku 2.</p></details>
   <details><summary>V dotazu jste klikli na „Zakázat“?</summary><p>Nevadí. mBar už v seznamu je, jen má vypnutý přepínač. Kliknutím na „Udělit…“ na stránce „Oprávnění“ otevřete Nastavení systému a přepínač mBar zapněte ručně. macOS obvykle dotaz znovu nezobrazí.</p></details>
   <details><summary>Po nějaké době se macOS znovu ptá, jestli může mBar dál nahrávat obrazovku.</summary><p>Od macOS 15 se systém u aplikací, které mohou nahrávat obrazovku, pravidelně znovu ptá. Pokud chcete dál používat pokročilý režim, zvolte, že to chcete nadále povolit.</p></details>
-  <details><summary>Co mBar s těmito oprávněními dělá?</summary><p>Jen zjišťuje, kde jsou ikony v řádku nabídek, snímá jejich vzhled a přesouvá a otevírá ikonu, kterou vyberete v panelu. mBar se nepřipojuje k internetu, nečte obsah oken, nezaznamenává stisky kláves a snímky nikdy neukládá ani neodesílá.</p></details>
+  <details><summary>Co mBar s těmito oprávněními dělá?</summary><p>Jen zjišťuje, kde jsou ikony v řádku nabídek, snímá jejich vzhled a přesouvá a otevírá ikony, které vyberete. mBar se nepřipojuje k internetu, nečte obsah oken, nezaznamenává stisky kláves a snímky nikdy neukládá ani neodesílá.</p></details>
   <details><summary>Jak oprávnění odebrat?</summary><p>Klikněte pravým tlačítkem na ikonu mBar a přepněte zpět na „<b class="ui">Standardní režim</b>“ (ten žádná oprávnění nepotřebuje). Potom v Nastavení systému vypněte přepínače mBar, nebo mBar vyberte a klikněte na <kbd>−</kbd>.</p></details>
   <details><summary>Nemohu v macOS 27 najít pokročilý režim.</summary><p>Od macOS 27 spravuje macOS ikony v řádku nabídek sám. mBar tam pokročilý režim nenabízí a o tato oprávnění nežádá.</p></details>
   <details open><summary>Pořád to nefunguje?</summary><p>Napište na <a href="mailto:345499860@qq.com">345499860@qq.com</a>, uveďte verzi macOS a verzi mBar a přiložte snímek obrazovky stránky „Oprávnění“. Odpovíme co nejdříve.</p></details>
