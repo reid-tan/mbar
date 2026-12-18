@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>mBar 权限设置教程</title>
-<meta name="description" content="一步步给 mBar 打开“辅助功能”和“录屏与系统录音”两项权限，解锁聚合模式。">
+<meta name="description" content="一步步给 mBar 打开“辅助功能”和“录屏与系统录音”两项权限，用上辅助操作。">
 <link rel="icon" href="../appicon.png">
 <link rel="stylesheet" href="../style.css">
 <link rel="stylesheet" href="../guide.css">
@@ -34,10 +34,10 @@
   </details>
   <img src="../guide-icon.png" alt="">
   <h1>权限设置教程</h1>
-  <p>聚合模式要用两项权限，打开两个开关就好</p>
+  <p>辅助操作要用两项权限，打开两个开关就好</p>
 </header>
 <nav class="toc">
-  <a href="#start"><i>1</i>聚合模式</a>
+  <a href="#start"><i>1</i>辅助操作</a>
   <a href="#ax"><i>2</i>辅助功能</a>
   <a href="#sr"><i>3</i>屏幕录制</a>
   <a href="#done"><i>4</i>检查权限</a>
@@ -48,43 +48,40 @@
 <section id="before">
   <h2>先看这里</h2>
   <ul>
-    <li>只有<b class="ui">聚合模式</b>需要权限，它只在 macOS 15～26 上提供。用<b class="ui">普通模式</b>不需要任何权限，可以不看这篇。</li>
-    <li>选聚合模式后，mBar 会<strong>依次申请两项权限</strong>。每一项都一样：点掉系统询问框，系统设置会自动打开，再<strong>打开 mBar 的开关</strong>。</li>
+    <li>mBar 默认不需要任何权限。<b class="ui">辅助操作</b>和平时使用图标面板需要下面两项，只在 macOS 15～26 上提供。不用它们的话，可以不看这篇。</li>
+    <li>打开<b class="ui">辅助操作</b>的开关后，mBar 会<strong>依次申请两项权限</strong>。每一项都一样：点掉系统询问框，系统设置会自动打开，再<strong>打开 mBar 的开关</strong>。</li>
   </ul>
   <div class="uses">
-    <div><strong>辅助功能</strong><span>打开或移动你选中的图标（模拟一次 ⌘ 拖动和点击）。不管是用鼠标、键盘、旁白（VoiceOver）还是语音控制选中，都靠它。</span></div>
+    <div><strong>辅助功能</strong><span>打开或移动你选中的图标（模拟一次 ⌘ 拖动和点击）。不管是用旁白（VoiceOver）、语音控制、键盘、停留还是鼠标选中，都靠它。</span></div>
     <div><strong>录屏与系统录音 <small>mBar: 屏幕录制</small></strong><span>截取菜单栏图标，显示在面板和「菜单栏图标」页里。macOS 26 上还要靠它认出有哪些图标。不录制声音。</span></div>
   </div>
   <p class="muted">mBar 不联网。截图只放在内存里，不保存也不上传。只有把认不出所属 App 的图标设为「始终隐藏」时，才会在这台 Mac 上保存一个由外观算出的特征值（不是图片），用来下次认出它。</p>
 </section>
 
 <section id="start">
-  <h2><span class="num">1</span>选择聚合模式</h2>
-  <p>右键点菜单栏上的 mBar 图标，选<b class="ui">聚合模式</b>。mBar 会打开主窗口的<b class="ui">权限</b>页，并马上开始申请第一项<b class="ui">辅助功能</b>。</p>
+  <h2><span class="num">1</span>打开辅助操作</h2>
+  <p>右键点菜单栏上的 mBar 图标，选「打开主窗口…」，进入<b class="ui">辅助操作</b>页，打开右上角的开关。mBar 会马上开始申请第一项<b class="ui">辅助功能</b>。</p>
   <figure>
     <div class="stage" aria-hidden="true">
       <div class="popmenu">
-        <div class="mi">显示隐藏的图标<span class="sc">⌃⌥B</span></div>
-        <div class="sep"></div>
-        <div class="mi on">普通模式</div>
-        <div class="mi hl">聚合模式</div>
-        <div class="sep"></div>
-        <div class="mi">打开主窗口…</div>
-        <div class="mi">管理菜单栏图标…</div>
-        <div class="mi">退出 mBar</div>
+        <div class="mi">通用</div>
+        <div class="mi hl">辅助操作</div>
+        <div class="mi">菜单栏图标</div>
+        <div class="mi">权限</div>
+        <div class="mi">关于</div>
       </div>
       <div class="arrow">
         <svg width="64" height="24" viewBox="0 0 64 24"><path d="M2 12h56M50 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="6 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </div>
       <div class="pane">
-        <div class="h"><span>权限</span><span class="link">图文教程 ↗</span></div>
-        <div class="pcard"><span class="name">辅助功能 <span class="pill">● 未授权</span></span><span class="acts"><span class="mini primary">去授权</span><span class="mini">重置</span></span></div>
-        <div class="pcard"><span class="name">屏幕录制 <span class="pill">● 未授权</span></span><span class="acts"><span class="mini primary">去授权</span><span class="mini">重置</span></span></div>
+        <div class="h"><span>辅助操作</span><span class="switch on hit"></span></div>
+        <div class="pcard"><span class="name">辅助功能权限 <span class="pill">● 未授权</span></span><span class="acts"><span class="mini primary">去授权</span></span></div>
+        <div class="pcard"><span class="name">屏幕录制权限 <span class="pill">● 未授权</span></span><span class="acts"><span class="mini primary">去授权</span></span></div>
       </div>
     </div>
-    <figcaption>示意图：右键菜单里选「聚合模式」，mBar 打开「权限」页</figcaption>
+    <figcaption>示意图：在「辅助操作」页打开右上角的开关</figcaption>
   </figure>
-  <p class="muted">也可以从右键菜单点「打开主窗口…」，在「通用」页选聚合模式。以后要补授权，到「权限」页点「去授权」。</p>
+  <p class="muted">以后要补授权，到「辅助操作」页点「去授权」。平时也想用面板打开图标的话，在「通用」页的「模式」里选第二项，用的是同样两项权限。</p>
 </section>
 
 <section id="ax">
@@ -168,7 +165,7 @@
   <ul>
     <li>「权限」页顶部显示<b class="ui">所有权限已就绪</b>。</li>
     <li>想再确认一下，点「权限」页右上的<b class="ui">检查权限</b>：mBar 会实际读一次菜单栏图标并截图，告诉你每项权限是不是真的生效。</li>
-    <li>点菜单栏上的 mBar 图标（或按 ⌃⌥B），下方弹出一排被收起的图标，点哪个就打开哪个的菜单。到这里就设置好了。</li>
+    <li>按 ⌃⌥B，或把指针停在菜单栏的 mBar 图标上，下方会弹出被收起的图标，选哪个就打开哪个的菜单。到这里就设置好了。</li>
   </ul>
   <p class="muted">旁白（VoiceOver）开着时，Control + Option 归旁白使用，请改按 ⌃⌘M。</p>
   <figure>
@@ -178,7 +175,7 @@
         <div class="panel"><i class="sel"></i><i></i><i></i><i></i><i></i></div>
       </div>
     </div>
-    <figcaption>示意图：点 mBar 图标，菜单栏下方弹出隐藏的图标</figcaption>
+    <figcaption>示意图：菜单栏下方弹出隐藏的图标</figcaption>
   </figure>
 </section>
 
@@ -221,14 +218,14 @@
 <section id="faq" class="faq">
   <h2>常见问题</h2>
   <details><summary>开关已经打开了，mBar 还显示「未授权」或「已授权但不生效」？</summary><p>多半是重新安装或更新 mBar 后，系统里还留着旧的授权记录。在系统设置的列表里选中 mBar，点下方的 <kbd>−</kbd> 删掉，再把 mBar 拖进去、打开开关。也可以在 mBar「权限」页点这一项的「重置」，然后按上面的步骤重新授权。</p></details>
-  <details><summary>点 mBar 图标打开的是「权限」页，没有弹出面板？</summary><p>说明有权限还没生效。哪一项显示「未授权」，就点它右边的「去授权」，打开开关。两个开关都已经打开的话，退出 mBar 再重新打开；还是不行就看上一条。</p></details>
+  <details><summary>没有弹出面板，打开的是「辅助操作」页？</summary><p>说明有权限还没生效。哪一项显示「未授权」，就点它右边的「去授权」，打开开关。两个开关都已经打开的话，退出 mBar 再重新打开；还是不行就看上一条。</p></details>
   <details><summary>面板里显示的是 App 图标，不是菜单栏上的样子（macOS 15）？</summary><p><b class="ui">屏幕录制</b>还没生效。确认「录屏与系统录音」里 mBar 的开关已打开，然后退出 mBar 再重新打开。</p></details>
   <details><summary>有的图标叫「未知图标」，是权限没生效吗？</summary><p>不是。macOS 26 不告诉 mBar 这些图标属于哪个 App，所以只能这样显示。点它一样能打开菜单。</p></details>
   <details><summary>询问框里点了「拒绝」？</summary><p>没关系，mBar 一样会打开系统设置，而且已经在列表里了。打开它的开关就行。</p></details>
-  <details><summary>过一段时间系统又问是否继续允许 mBar 录屏？</summary><p>macOS 15 起，系统会定期向有录屏权限的 App 再确认一次。想继续用聚合模式就选择继续允许。</p></details>
+  <details><summary>过一段时间系统又问是否继续允许 mBar 录屏？</summary><p>macOS 15 起，系统会定期向有录屏权限的 App 再确认一次。想继续用面板就选择继续允许。</p></details>
   <details><summary>给了这两项权限，mBar 会做什么？</summary><p>只用来读取菜单栏图标的位置、截取图标画面、移动和点开你选中的图标。mBar 不联网，不读取窗口内容，不记录键盘输入，截图不保存也不上传。 <a href="../privacy.html">隐私政策</a></p></details>
-  <details><summary>不想给权限了，怎么撤销？</summary><p>右键 mBar 图标切回<b class="ui">普通模式</b>（不需要任何权限），再到系统设置里关掉 mBar 的开关，或选中它点 <kbd>−</kbd> 删除。</p></details>
-  <details><summary>macOS 27 上找不到聚合模式？</summary><p>macOS 27 起系统自带菜单栏图标管理，mBar 在这些系统上不提供聚合模式，也不会申请这两项权限。</p></details>
+  <details><summary>不想给权限了，怎么撤销？</summary><p>在「辅助操作」页关掉右上角的开关，「通用」页的「模式」选<b class="ui">普通模式</b>，再到系统设置里关掉 mBar 的开关，或选中它点 <kbd>−</kbd> 删除。</p></details>
+  <details><summary>macOS 27 上找不到辅助操作？</summary><p>macOS 27 起系统自带菜单栏图标管理，mBar 在这些系统上不提供辅助操作和图标面板，也不会申请这两项权限。</p></details>
   <details open><summary>还是不行？</summary><p>发邮件到 <a href="mailto:345499860@qq.com">345499860@qq.com</a>，写上 macOS 版本、mBar 版本，附上「权限」页的截图，我们会尽快回复。</p></details>
 </section>
 </main>

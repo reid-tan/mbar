@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Toestemmingen instellen voor mBar</title>
-<meta name="description" content="Stap voor stap: zet Toegankelijkheid en Scherm- en systeemaudio-opname aan voor mBar om de geavanceerde modus te ontgrendelen.">
+<meta name="description" content="Stap voor stap: zet Toegankelijkheid en Scherm- en systeemaudio-opname aan voor mBar om Bedieningshulp te gebruiken.">
 <link rel="icon" href="../appicon.png">
 <link rel="stylesheet" href="../style.css">
 <link rel="stylesheet" href="../guide.css">
@@ -34,10 +34,10 @@
   </details>
   <img src="../guide-icon.png" alt="">
   <h1>Toestemmingen instellen</h1>
-  <p>De geavanceerde modus heeft twee toestemmingen nodig. Je hoeft alleen twee schakelaars aan te zetten.</p>
+  <p>Bedieningshulp heeft twee toestemmingen nodig. Je hoeft alleen twee schakelaars aan te zetten.</p>
 </header>
 <nav class="toc">
-  <a href="#start"><i>1</i>Geavanceerde modus</a>
+  <a href="#start"><i>1</i>Bedieningshulp</a>
   <a href="#ax"><i>2</i>Toegankelijkheid</a>
   <a href="#sr"><i>3</i>Schermopname</a>
   <a href="#done"><i>4</i>Controleer</a>
@@ -48,43 +48,40 @@
 <section id="before">
   <h2>Voordat je begint</h2>
   <ul>
-    <li>Alleen voor <b class="ui">Geavanceerde modus</b> zijn toestemmingen nodig, en die modus is beschikbaar op macOS 15 tot en met macOS 26. Voor <b class="ui">Normale modus</b> zijn helemaal geen toestemmingen nodig; gebruik je die, dan kun je deze handleiding overslaan.</li>
-    <li>Als je de geavanceerde modus kiest, <strong>vraagt mBar twee toestemmingen aan, één voor één</strong>. Het gaat steeds hetzelfde: je beantwoordt de melding van macOS, Systeeminstellingen wordt geopend en je <strong>zet de schakelaar van mBar aan</strong>.</li>
+    <li>Standaard heeft mBar geen toestemmingen nodig. <b class="ui">Bedieningshulp</b> en dagelijks gebruik van het symbolenpaneel hebben de twee hieronder nodig en zijn beschikbaar in macOS 15 t/m 26. Gebruik je geen van beide, dan kun je deze handleiding overslaan.</li>
+    <li>Als je <b class="ui">Bedieningshulp</b> aanzet, vraagt mBar <strong>na elkaar om twee toestemmingen</strong>. Het gaat steeds hetzelfde: beantwoord de vraag van macOS, Systeeminstellingen gaat open en je <strong>zet de schakelaar van mBar aan</strong>.</li>
   </ul>
   <div class="uses">
-    <div><strong>Toegankelijkheid</strong><span>Opent of verplaatst het symbool dat je kiest (net als slepen met de Command-toets ingedrukt en klikken), of je nu de muis, het toetsenbord, VoiceOver of Stembediening gebruikt.</span></div>
+    <div><strong>Toegankelijkheid</strong><span>Opent of verplaatst het symbool dat je kiest (net als slepen met Command en klikken), of je nu VoiceOver, Stembediening, het toetsenbord, stilhouden of de muis gebruikt.</span></div>
     <div><strong>Scherm- en systeemaudio-opname <small>mBar: Schermopname</small></strong><span>Legt de menubalksymbolen vast om ze in het paneel en op de pagina ‘Menubalk’ te tonen. Op macOS 26 heeft mBar deze toestemming ook nodig om te zien welke symbolen er zijn. Er wordt geen audio opgenomen.</span></div>
   </div>
   <p class="muted">mBar maakt geen verbinding met het internet. Opnamen blijven alleen in het geheugen en worden nooit bewaard of verstuurd. Alleen als je een symbool waarvan mBar de app niet herkent op ‘Altijd verborgen’ zet, wordt op deze Mac een waarde bewaard die uit het uiterlijk is berekend (geen afbeelding), zodat mBar het de volgende keer herkent.</p>
 </section>
 
 <section id="start">
-  <h2><span class="num">1</span>Kies de geavanceerde modus</h2>
-  <p>Rechtsklik op het mBar-symbool in de menubalk en kies <b class="ui">Geavanceerde modus</b>. mBar opent de pagina <b class="ui">Toestemmingen</b> van het hoofdvenster en begint meteen met <b class="ui">Toegankelijkheid</b>.</p>
+  <h2><span class="num">1</span>Zet Bedieningshulp aan</h2>
+  <p>Klik met de rechtermuisknop op het mBar-symbool in de menubalk, kies ‘Open hoofdvenster…’, ga naar de pagina <b class="ui">Bedieningshulp</b> en zet de schakelaar rechtsboven aan. mBar begint meteen met <b class="ui">Toegankelijkheid</b>.</p>
   <figure>
     <div class="stage" aria-hidden="true">
       <div class="popmenu">
-        <div class="mi">Toon verborgen symbolen<span class="sc">⌃⌥B</span></div>
-        <div class="sep"></div>
-        <div class="mi on">Normale modus</div>
-        <div class="mi hl">Geavanceerde modus</div>
-        <div class="sep"></div>
-        <div class="mi">Open hoofdvenster…</div>
-        <div class="mi">Beheer menubalksymbolen…</div>
-        <div class="mi">Stop mBar</div>
+        <div class="mi">Algemeen</div>
+        <div class="mi hl">Bedieningshulp</div>
+        <div class="mi">Menubalk</div>
+        <div class="mi">Toestemmingen</div>
+        <div class="mi">Over</div>
       </div>
       <div class="arrow">
         <svg width="64" height="24" viewBox="0 0 64 24"><path d="M2 12h56M50 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="6 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </div>
       <div class="pane">
-        <div class="h"><span>Toestemmingen</span><span class="link">Stappenplan ↗</span></div>
-        <div class="pcard"><span class="name">Toegankelijkheid <span class="pill">● Geen toestemming</span></span><span class="acts"><span class="mini primary">Geef toestemming…</span><span class="mini">Stel opnieuw in</span></span></div>
-        <div class="pcard"><span class="name">Schermopname <span class="pill">● Geen toestemming</span></span><span class="acts"><span class="mini primary">Geef toestemming…</span><span class="mini">Stel opnieuw in</span></span></div>
+        <div class="h"><span>Bedieningshulp</span><span class="switch on hit"></span></div>
+        <div class="pcard"><span class="name">Toestemming Toegankelijkheid <span class="pill">● Geen toestemming</span></span><span class="acts"><span class="mini primary">Geef toestemming…</span></span></div>
+        <div class="pcard"><span class="name">Toestemming Schermopname <span class="pill">● Geen toestemming</span></span><span class="acts"><span class="mini primary">Geef toestemming…</span></span></div>
       </div>
     </div>
-    <figcaption>Illustratie: kies ‘Geavanceerde modus’ in het menu en mBar opent de pagina Toestemmingen</figcaption>
+    <figcaption>Afbeelding: zet de schakelaar rechtsboven op de pagina ‘Bedieningshulp’ aan</figcaption>
   </figure>
-  <p class="muted">Je kunt de geavanceerde modus ook in het hoofdvenster kiezen: ‘Open hoofdvenster…’ in het rechtsklikmenu en dan de pagina ‘Algemeen’. Later toestemming geven doe je op de pagina ‘Toestemmingen’ met ‘Geef toestemming…’.</p>
+  <p class="muted">Wil je later toestemming geven, klik dan op ‘Geef toestemming…’ op de pagina ‘Bedieningshulp’. Wil je het paneel dagelijks gebruiken, kies dan de tweede optie bij ‘Modus’ op de pagina ‘Algemeen’. Die gebruikt dezelfde twee toestemmingen.</p>
 </section>
 
 <section id="ax">
@@ -168,7 +165,7 @@
   <ul>
     <li>Boven aan de pagina Toestemmingen staat <b class="ui">Alle toestemmingen zijn gegeven</b>.</li>
     <li>Wil je het zeker weten, klik dan op de pagina Toestemmingen op <b class="ui">Controleer</b>. mBar leest dan de menubalksymbolen uit en maakt een opname, en laat zien of elke toestemming echt werkt.</li>
-    <li>Klik op het mBar-symbool in de menubalk (of druk op Control-Option-B). Onder de menubalk verschijnt een rij verborgen symbolen; klik op een symbool om het menu ervan te openen. Klaar!</li>
+    <li>Druk op ⌃⌥B of houd de aanwijzer stil op het mBar-symbool in de menubalk. Je verborgen symbolen verschijnen eronder en het menu van het gekozen symbool gaat open. Je bent klaar.</li>
   </ul>
   <p class="muted">Als VoiceOver aan staat, is Control + Option van VoiceOver. Druk in plaats daarvan op ⌃⌘M.</p>
   <figure>
@@ -178,7 +175,7 @@
         <div class="panel"><i class="sel"></i><i></i><i></i><i></i><i></i></div>
       </div>
     </div>
-    <figcaption>Illustratie: klik op het mBar-symbool en de verborgen symbolen verschijnen onder de menubalk</figcaption>
+    <figcaption>Afbeelding: verborgen symbolen verschijnen onder de menubalk</figcaption>
   </figure>
 </section>
 
@@ -221,14 +218,14 @@
 <section id="faq" class="faq">
   <h2>Veelgestelde vragen</h2>
   <details><summary>De schakelaar staat aan, maar mBar meldt nog steeds ‘Geen toestemming’ of ‘Toestemming gegeven, maar werkt niet’.</summary><p>Meestal is er na het opnieuw installeren of bijwerken van mBar een oude toestemming achtergebleven. Selecteer mBar in de lijst in Systeeminstellingen, klik op <kbd>−</kbd> om het te verwijderen, sleep mBar er opnieuw in en zet de schakelaar aan. Of klik op de pagina Toestemmingen van mBar naast die toestemming op ‘Stel opnieuw in’ en geef opnieuw toestemming zoals hierboven beschreven.</p></details>
-  <details><summary>Als ik op het mBar-symbool klik, wordt de pagina Toestemmingen geopend in plaats van het paneel.</summary><p>Er is een toestemming die nog niet werkt. Staat er ergens ‘Geen toestemming’, klik dan ernaast op ‘Geef toestemming…’ en zet de schakelaar aan. Staan beide schakelaars al aan, stop mBar dan en open het opnieuw. Nog steeds hetzelfde? Zie de vorige vraag.</p></details>
+  <details><summary>De pagina ‘Bedieningshulp’ gaat open in plaats van het paneel.</summary><p>Er is een toestemming die nog niet werkt. Staat er ergens ‘Geen toestemming’, klik dan ernaast op ‘Geef toestemming…’ en zet de schakelaar aan. Staan beide schakelaars al aan, stop mBar dan en open het opnieuw. Nog steeds hetzelfde? Zie de vorige vraag.</p></details>
   <details><summary>Het paneel toont app-symbolen in plaats van de symbolen uit de menubalk (macOS 15).</summary><p><b class="ui">Schermopname</b> werkt nog niet. Controleer of de schakelaar van mBar bij ‘Scherm- en systeemaudio-opname’ aan staat, stop mBar en open het opnieuw.</p></details>
   <details><summary>Sommige symbolen heten ‘Onbekend symbool’. Ontbreekt er een toestemming?</summary><p>Nee. macOS 26 laat mBar niet weten bij welke app deze symbolen horen. Als je erop klikt, wordt het menu gewoon geopend.</p></details>
   <details><summary>Ik heb in de melding op ‘Weiger’ geklikt.</summary><p>Geen probleem. mBar opent Systeeminstellingen toch en staat al in de lijst. Zet alleen de schakelaar aan.</p></details>
-  <details><summary>Na een tijdje vraagt macOS opnieuw of mBar het scherm mag blijven opnemen.</summary><p>Vanaf macOS 15 vraagt macOS regelmatig opnieuw om bevestiging voor apps die het scherm kunnen opnemen. Wil je de geavanceerde modus blijven gebruiken, sta het dan opnieuw toe.</p></details>
+  <details><summary>Na een tijdje vraagt macOS opnieuw of mBar het scherm mag blijven opnemen.</summary><p>Vanaf macOS 15 vraagt het systeem regelmatig opnieuw naar apps die het scherm kunnen opnemen. Blijf het toestaan als je het paneel wilt blijven gebruiken.</p></details>
   <details><summary>Wat doet mBar met deze toestemmingen?</summary><p>mBar gebruikt ze alleen om te zien waar de menubalksymbolen staan, vast te leggen hoe ze eruitzien en de symbolen die je kiest te verplaatsen en te openen. mBar maakt geen verbinding met het internet, leest geen vensterinhoud, registreert geen toetsaanslagen en bewaart of uploadt nooit opnamen. <a href="../privacy.html">Privacybeleid</a></p></details>
-  <details><summary>Hoe trek ik de toestemmingen weer in?</summary><p>Rechtsklik op het mBar-symbool en schakel terug naar <b class="ui">Normale modus</b> (daarvoor zijn geen toestemmingen nodig). Zet daarna de schakelaars van mBar in Systeeminstellingen uit, of selecteer mBar en klik op <kbd>−</kbd>.</p></details>
-  <details><summary>Ik kan de geavanceerde modus niet vinden op macOS 27.</summary><p>Vanaf macOS 27 beheert macOS de menubalksymbolen zelf. mBar biedt de geavanceerde modus daar niet aan en vraagt deze toestemmingen ook niet.</p></details>
+  <details><summary>Hoe trek ik de toestemmingen weer in?</summary><p>Zet de schakelaar rechtsboven op de pagina ‘Bedieningshulp’ uit en kies <b class="ui">Normale modus</b> bij ‘Modus’ op de pagina ‘Algemeen’. Zet daarna de schakelaars van mBar uit in Systeeminstellingen, of selecteer mBar en klik op <kbd>−</kbd>.</p></details>
+  <details><summary>Ik kan Bedieningshulp niet vinden in macOS 27.</summary><p>Vanaf macOS 27 beheert macOS de menubalksymbolen zelf. mBar biedt daar geen Bedieningshulp en geen symbolenpaneel en vraagt niet om deze toestemmingen.</p></details>
   <details open><summary>Lukt het nog steeds niet?</summary><p>Stuur een e-mail naar <a href="mailto:345499860@qq.com">345499860@qq.com</a> met je macOS-versie, je mBar-versie en een schermafbeelding van de pagina Toestemmingen. We reageren zo snel mogelijk.</p></details>
 </section>
 </main>

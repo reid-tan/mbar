@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>mBar 権限設定ガイド</title>
-<meta name="description" content="mBarの「アクセシビリティ」と「画面収録とシステムオーディオ録音」をオンにして、拡張モードを使えるようにする手順を説明します。">
+<meta name="description" content="mBarに“アクセシビリティ”と“画面収録とシステムオーディオ録音”を許可して、アシスト操作を使えるようにする手順です。">
 <link rel="icon" href="../appicon.png">
 <link rel="stylesheet" href="../style.css">
 <link rel="stylesheet" href="../guide.css">
@@ -34,10 +34,10 @@
   </details>
   <img src="../guide-icon.png" alt="">
   <h1>権限設定ガイド</h1>
-  <p>拡張モードに必要な権限は2つ。スイッチを2つオンにするだけです</p>
+  <p>アシスト操作には2つの権限が必要です。スイッチを2つオンにするだけです</p>
 </header>
 <nav class="toc">
-  <a href="#start"><i>1</i>拡張モード</a>
+  <a href="#start"><i>1</i>アシスト操作</a>
   <a href="#ax"><i>2</i>アクセシビリティ</a>
   <a href="#sr"><i>3</i>画面収録</a>
   <a href="#done"><i>4</i>権限を確認</a>
@@ -48,43 +48,40 @@
 <section id="before">
   <h2>最初にお読みください</h2>
   <ul>
-    <li>権限が必要なのは<b class="ui">拡張モード</b>だけで、macOS 15〜26でのみ利用できます。<b class="ui">標準モード</b>では権限は一切必要ないため、このガイドを読む必要はありません。</li>
-    <li>拡張モードを選択すると、mBarは<strong>2つの権限を順番に求めます</strong>。手順はどちらも同じです。システムのダイアログに応答するとシステム設定が開くので、<strong>mBarのスイッチをオンにします</strong>。</li>
+    <li>mBarは初期状態では権限を必要としません。<b class="ui">アシスト操作</b>と、アイコンパネルを普段から使う機能には以下の2つが必要で、macOS 15〜26で利用できます。どちらも使わない場合、このガイドは必要ありません。</li>
+    <li><b class="ui">アシスト操作</b>のスイッチをオンにすると、mBarが<strong>2つの権限を順番に求めます</strong>。手順はどちらも同じです。システムの確認に答えると“システム設定”が開くので、<strong>mBarのスイッチをオン</strong>にします。</li>
   </ul>
   <div class="uses">
-    <div><strong>アクセシビリティ</strong><span>選んだアイコンを開いたり移動したりします（⌘キーを押しながらのドラッグとクリックを再現します）。マウス、キーボード、VoiceOver、音声コントロールのどれで選んだ場合にも使用します。</span></div>
+    <div><strong>アクセシビリティ</strong><span>選んだアイコンを開いたり移動したりします（⌘キーを押しながらのドラッグとクリックを再現）。VoiceOver、音声コントロール、キーボード、ポインタの静止、マウスのどれで選んでも、この権限を使います。</span></div>
     <div><strong>画面収録とシステムオーディオ録音 <small>mBar: 画面収録</small></strong><span>メニューバーアイコンを取り込んで、パネルと「メニューバー項目」ページに表示します。macOS 26では、どのアイコンがあるかを判別するためにも使用します。音声は録音しません。</span></div>
   </div>
   <p class="muted">mBarはインターネットに接続しません。取り込んだ画像はメモリ上でのみ使用され、保存も送信もされません。どのアプリのものか判別できないアイコンを「常に非表示」にした場合に限り、次回見分けるために、外観から計算した値（画像ではありません）をこのMacに保存します。</p>
 </section>
 
 <section id="start">
-  <h2><span class="num">1</span>拡張モードを選択する</h2>
-  <p>メニューバーのmBarアイコンを右クリックして、<b class="ui">拡張モード</b>を選択します。mBarがメインウインドウの<b class="ui">権限</b>ページを開き、すぐに1つ目の<b class="ui">アクセシビリティ</b>の許可を求めます。</p>
+  <h2><span class="num">1</span>アシスト操作をオンにする</h2>
+  <p>メニューバーのmBarアイコンを右クリックして“メインウインドウを開く…”を選び、<b class="ui">アシスト操作</b>ページを開いて右上のスイッチをオンにします。mBarがすぐに最初の<b class="ui">アクセシビリティ</b>を求めます。</p>
   <figure>
     <div class="stage" aria-hidden="true">
       <div class="popmenu">
-        <div class="mi">隠したアイコンを表示<span class="sc">⌃⌥B</span></div>
-        <div class="sep"></div>
-        <div class="mi on">標準モード</div>
-        <div class="mi hl">拡張モード</div>
-        <div class="sep"></div>
-        <div class="mi">メインウインドウを開く…</div>
-        <div class="mi">メニューバー項目を管理…</div>
-        <div class="mi">mBarを終了</div>
+        <div class="mi">一般</div>
+        <div class="mi hl">アシスト操作</div>
+        <div class="mi">メニューバー項目</div>
+        <div class="mi">権限</div>
+        <div class="mi">情報</div>
       </div>
       <div class="arrow">
         <svg width="64" height="24" viewBox="0 0 64 24"><path d="M2 12h56M50 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="6 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </div>
       <div class="pane">
-        <div class="h"><span>権限</span><span class="link">設定ガイド ↗</span></div>
-        <div class="pcard"><span class="name">アクセシビリティ <span class="pill">● 未許可</span></span><span class="acts"><span class="mini primary">許可する</span><span class="mini">リセット</span></span></div>
-        <div class="pcard"><span class="name">画面収録 <span class="pill">● 未許可</span></span><span class="acts"><span class="mini primary">許可する</span><span class="mini">リセット</span></span></div>
+        <div class="h"><span>アシスト操作</span><span class="switch on hit"></span></div>
+        <div class="pcard"><span class="name">アクセシビリティの権限 <span class="pill">● 未許可</span></span><span class="acts"><span class="mini primary">許可する</span></span></div>
+        <div class="pcard"><span class="name">画面収録の権限 <span class="pill">● 未許可</span></span><span class="acts"><span class="mini primary">許可する</span></span></div>
       </div>
     </div>
-    <figcaption>図：メニューで「拡張モード」を選択すると、mBarが「権限」ページを開く</figcaption>
+    <figcaption>イメージ：“アシスト操作”ページの右上のスイッチをオンにする</figcaption>
   </figure>
-  <p class="muted">右クリックメニューの「メインウインドウを開く…」から、「一般」ページで拡張モードを選択することもできます。あとで許可する場合は、「権限」ページで「許可する」をクリックします。</p>
+  <p class="muted">あとから許可するには、“アシスト操作”ページで“許可する”をクリックします。普段からパネルを使うには、“一般”ページの“モード”で2番目の項目を選びます。使う権限は同じ2つです。</p>
 </section>
 
 <section id="ax">
@@ -168,7 +165,7 @@
   <ul>
     <li>「権限」ページの上部に<b class="ui">すべての権限が許可されています</b>と表示されます。</li>
     <li>さらに確かめたい場合は、「権限」ページの右上にある<b class="ui">権限を確認</b>をクリックします。mBarが実際にメニューバーアイコンを読み取って画面を取り込み、それぞれの権限が本当に有効かどうかを表示します。</li>
-    <li>メニューバーのmBarアイコンをクリックする（または⌃⌥Bを押す）と、隠れていたアイコンがメニューバーの下に一列に表示されます。アイコンをクリックすると、そのメニューが開きます。これで設定は完了です。</li>
+    <li>⌃⌥Bを押すか、メニューバーのmBarアイコンの上にポインタを置くと、隠したアイコンが下に表示され、選んだアイコンのメニューが開きます。これで設定は完了です。</li>
   </ul>
   <p class="muted">VoiceOver がオンの間は Control + Option を VoiceOver が使うため、代わりに ⌃⌘M を押してください。</p>
   <figure>
@@ -178,7 +175,7 @@
         <div class="panel"><i class="sel"></i><i></i><i></i><i></i><i></i></div>
       </div>
     </div>
-    <figcaption>図：mBarアイコンをクリックすると、メニューバーの下に隠れていたアイコンが表示される</figcaption>
+    <figcaption>イメージ：メニューバーの下に隠したアイコンが表示される</figcaption>
   </figure>
 </section>
 
@@ -221,14 +218,14 @@
 <section id="faq" class="faq">
   <h2>よくある質問</h2>
   <details><summary>スイッチはオンなのに、mBarに「未許可」または「許可済み（未反映）」と表示される</summary><p>多くの場合、mBarを再インストールまたはアップデートしたあとに、古い許可の記録がシステムに残っていることが原因です。システム設定のリストでmBarを選択し、下の<kbd>−</kbd>をクリックして削除してから、mBarをもう一度ドラッグしてスイッチをオンにします。または、mBarの「権限」ページでその項目の「リセット」をクリックし、上の手順でもう一度許可します。</p></details>
-  <details><summary>mBarアイコンをクリックすると、パネルではなく「権限」ページが開く</summary><p>まだ反映されていない権限があります。「未許可」と表示されている権限の右側にある「許可する」をクリックし、スイッチをオンにします。両方のスイッチがすでにオンの場合は、mBarを終了してもう一度開きます。それでも変わらない場合は、前の質問を参照してください。</p></details>
+  <details><summary>パネルではなく“アシスト操作”ページが開きます。</summary><p>まだ反映されていない権限があります。「未許可」と表示されている権限の右側にある「許可する」をクリックし、スイッチをオンにします。両方のスイッチがすでにオンの場合は、mBarを終了してもう一度開きます。それでも変わらない場合は、前の質問を参照してください。</p></details>
   <details><summary>パネルに、メニューバーのアイコンではなくアプリのアイコンが表示される（macOS 15）</summary><p><b class="ui">画面収録</b>の権限がまだ反映されていません。「画面収録とシステムオーディオ録音」でmBarのスイッチがオンになっていることを確認してから、mBarを終了してもう一度開きます。</p></details>
   <details><summary>「不明なアイコン」と表示されるアイコンがある。権限が足りない？</summary><p>いいえ。macOS 26では、そのアイコンがどのアプリのものかがmBarに伝えられないため、このように表示されます。クリックすれば、通常どおりメニューが開きます。</p></details>
   <details><summary>ダイアログで「拒否」をクリックしてしまった</summary><p>問題ありません。その場合もmBarがシステム設定を開きます。mBarはすでにリストにあるので、スイッチをオンにするだけです。</p></details>
-  <details><summary>しばらくすると、mBarに画面収録を引き続き許可するかどうか再び確認される</summary><p>macOS 15以降では、画面を収録できるアプリについて、システムが定期的に再確認します。拡張モードを引き続き使う場合は、許可を続ける方を選択してください。</p></details>
+  <details><summary>しばらくすると、mBarに画面収録を引き続き許可するかどうか再び確認される</summary><p>macOS 15以降、画面を収録できるアプリについてシステムが定期的に確認します。パネルを使い続ける場合は、引き続き許可してください。</p></details>
   <details><summary>これらの権限でmBarは何をしますか？</summary><p>メニューバーアイコンの位置を読み取る、アイコンの画像を取り込む、選んだアイコンを移動したり開いたりする、という目的にのみ使用します。mBarはインターネットに接続せず、ウインドウの内容を読み取らず、キー入力も記録しません。取り込んだ画像は保存もアップロードもしません。 <a href="../privacy.html">プライバシーポリシー</a></p></details>
-  <details><summary>権限を取り消すには</summary><p>mBarアイコンを右クリックして<b class="ui">標準モード</b>に戻します（権限は必要ありません）。そのあと、システム設定でmBarのスイッチをオフにするか、mBarを選択して<kbd>−</kbd>をクリックして削除します。</p></details>
-  <details><summary>macOS 27で拡張モードが見つからない</summary><p>macOS 27以降では、メニューバーアイコンの管理機能がmacOSに組み込まれているため、mBarは拡張モードを提供せず、これらの権限も求めません。</p></details>
+  <details><summary>権限を取り消すには</summary><p>“アシスト操作”ページの右上のスイッチをオフにし、“一般”ページの“モード”で<b class="ui">標準モード</b>を選びます。次に“システム設定”でmBarのスイッチをオフにするか、mBarを選択して<kbd>−</kbd>をクリックします。</p></details>
+  <details><summary>macOS 27でアシスト操作が見つかりません。</summary><p>macOS 27以降はmacOS自体がメニューバーのアイコンを管理します。そのためmBarはアシスト操作とアイコンパネルを提供せず、これらの権限も求めません。</p></details>
   <details open><summary>それでも解決しない場合</summary><p><a href="mailto:345499860@qq.com">345499860@qq.com</a>宛てにメールでお問い合わせください。macOSのバージョンとmBarのバージョンを記載し、「権限」ページのスクリーンショットを添付してください。できるだけ早くお返事します。</p></details>
 </section>
 </main>

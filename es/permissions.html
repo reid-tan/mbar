@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>mBar: guía para configurar los permisos</title>
-<meta name="description" content="Paso a paso: activa Accesibilidad y Grabación de pantalla y del audio del sistema para mBar y desbloquea el modo avanzado.">
+<meta name="description" content="Paso a paso: activa Accesibilidad y Grabación de pantalla y del audio del sistema para mBar y usa Uso asistido.">
 <link rel="icon" href="../appicon.png">
 <link rel="stylesheet" href="../style.css">
 <link rel="stylesheet" href="../guide.css">
@@ -34,10 +34,10 @@
   </details>
   <img src="../guide-icon.png" alt="">
   <h1>Configurar los permisos</h1>
-  <p>El modo avanzado necesita dos permisos. Solo tienes que activar dos interruptores.</p>
+  <p>Uso asistido necesita dos permisos. Solo tienes que activar dos interruptores.</p>
 </header>
 <nav class="toc">
-  <a href="#start"><i>1</i>Modo avanzado</a>
+  <a href="#start"><i>1</i>Uso asistido</a>
   <a href="#ax"><i>2</i>Accesibilidad</a>
   <a href="#sr"><i>3</i>Grabación de pantalla</a>
   <a href="#done"><i>4</i>Comprobar permisos</a>
@@ -48,43 +48,40 @@
 <section id="before">
   <h2>Antes de empezar</h2>
   <ul>
-    <li>Solo el <b class="ui">Modo avanzado</b> necesita permisos, y está disponible de macOS 15 a macOS 26. El <b class="ui">Modo normal</b> no necesita ningún permiso, así que, si lo usas, puedes saltarte esta guía.</li>
-    <li>Cuando eliges el modo avanzado, mBar <strong>solicita dos permisos, uno tras otro</strong>. Los dos funcionan igual: respondes al aviso de macOS, se abre Ajustes del Sistema y <strong>activas el interruptor de mBar</strong>.</li>
+    <li>De forma predeterminada, mBar no necesita permisos. <b class="ui">Uso asistido</b> y el uso diario del panel de iconos necesitan los dos de abajo y están disponibles en macOS 15 a 26. Si no usas ninguno, puedes saltarte esta guía.</li>
+    <li>Al activar <b class="ui">Uso asistido</b>, mBar <strong>pide dos permisos, uno tras otro</strong>. Los dos funcionan igual: responde al aviso de macOS, se abre Ajustes del Sistema y <strong>activas el interruptor de mBar</strong>.</li>
   </ul>
   <div class="uses">
-    <div><strong>Accesibilidad</strong><span>Abre o mueve el icono que eliges (igual que arrastrarlo con la tecla Comando pulsada y hacer clic), ya sea con el ratón, el teclado, VoiceOver o Control por voz.</span></div>
+    <div><strong>Accesibilidad</strong><span>Abre o mueve el icono que elijas (como arrastrar con Comando y hacer clic), tanto si usas VoiceOver, Control por voz, el teclado, la espera del puntero o el ratón.</span></div>
     <div><strong>Grabación de pantalla y del audio del sistema <small>mBar: Grabación de pantalla</small></strong><span>Captura los iconos de la barra de menús para mostrarlos en el panel y en la página “Barra de menús”. En macOS 26, mBar también lo necesita para saber qué iconos hay. No se graba ningún audio.</span></div>
   </div>
   <p class="muted">mBar no se conecta a internet. Las capturas solo se mantienen en la memoria; nunca se guardan ni se envían. Solo si pones en “Siempre ocultos” un icono cuya app mBar no reconoce, se guarda en este Mac un valor calculado a partir de su aspecto (no una imagen) para reconocerlo la próxima vez.</p>
 </section>
 
 <section id="start">
-  <h2><span class="num">1</span>Elegir el modo avanzado</h2>
-  <p>Haz clic con el botón derecho en el icono de mBar de la barra de menús y elige <b class="ui">Modo avanzado</b>. mBar abre la página <b class="ui">Permisos</b> de la ventana principal y empieza enseguida por <b class="ui">Accesibilidad</b>.</p>
+  <h2><span class="num">1</span>Activar Uso asistido</h2>
+  <p>Haz clic derecho en el icono de mBar de la barra de menús, elige “Abrir ventana principal…”, ve a la página <b class="ui">Uso asistido</b> y activa el interruptor de arriba a la derecha. mBar empieza enseguida con <b class="ui">Accesibilidad</b>.</p>
   <figure>
     <div class="stage" aria-hidden="true">
       <div class="popmenu">
-        <div class="mi">Mostrar iconos ocultos<span class="sc">⌃⌥B</span></div>
-        <div class="sep"></div>
-        <div class="mi on">Modo normal</div>
-        <div class="mi hl">Modo avanzado</div>
-        <div class="sep"></div>
-        <div class="mi">Abrir ventana principal…</div>
-        <div class="mi">Gestionar iconos de la barra de menús…</div>
-        <div class="mi">Salir de mBar</div>
+        <div class="mi">General</div>
+        <div class="mi hl">Uso asistido</div>
+        <div class="mi">Barra de menús</div>
+        <div class="mi">Permisos</div>
+        <div class="mi">Acerca de</div>
       </div>
       <div class="arrow">
         <svg width="64" height="24" viewBox="0 0 64 24"><path d="M2 12h56M50 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="6 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </div>
       <div class="pane">
-        <div class="h"><span>Permisos</span><span class="link">Guía paso a paso ↗</span></div>
-        <div class="pcard"><span class="name">Accesibilidad <span class="pill">● No concedido</span></span><span class="acts"><span class="mini primary">Conceder…</span><span class="mini">Restablecer</span></span></div>
-        <div class="pcard"><span class="name">Grabación de pantalla <span class="pill">● No concedido</span></span><span class="acts"><span class="mini primary">Conceder…</span><span class="mini">Restablecer</span></span></div>
+        <div class="h"><span>Uso asistido</span><span class="switch on hit"></span></div>
+        <div class="pcard"><span class="name">Permiso de Accesibilidad <span class="pill">● No concedido</span></span><span class="acts"><span class="mini primary">Conceder…</span></span></div>
+        <div class="pcard"><span class="name">Permiso de Grabación de pantalla <span class="pill">● No concedido</span></span><span class="acts"><span class="mini primary">Conceder…</span></span></div>
       </div>
     </div>
-    <figcaption>Ilustración: elige “Modo avanzado” en el menú y mBar abrirá la página “Permisos”</figcaption>
+    <figcaption>Ilustración: activa el interruptor de arriba a la derecha en la página “Uso asistido”</figcaption>
   </figure>
-  <p class="muted">También puedes elegir el modo avanzado en la ventana principal: “Abrir ventana principal…” en el menú del botón derecho y, después, la página “General”. Para conceder un permiso más adelante, haz clic en “Conceder…” en la página “Permisos”.</p>
+  <p class="muted">Para conceder un permiso más tarde, haz clic en “Conceder…” en la página “Uso asistido”. Para usar el panel a diario, elige la segunda opción de “Modo” en la página “General”; usa los mismos dos permisos.</p>
 </section>
 
 <section id="ax">
@@ -168,7 +165,7 @@
   <ul>
     <li>En la parte superior de la página “Permisos” aparece <b class="ui">Todos los permisos concedidos</b>.</li>
     <li>Para asegurarte, haz clic en <b class="ui">Comprobar permisos</b> en la página “Permisos”. mBar lee de verdad los iconos de la barra de menús, hace una captura y te indica si cada permiso funciona realmente.</li>
-    <li>Haz clic en el icono de mBar de la barra de menús (o pulsa Control + Opción + B). Debajo de la barra de menús aparece una fila de iconos ocultos; haz clic en uno para abrir su menú. ¡Listo!</li>
+    <li>Pulsa ⌃⌥B o deja el puntero sobre el icono de mBar en la barra de menús. Debajo aparecen los iconos ocultos y se abre el menú del que elijas. Ya está todo listo.</li>
   </ul>
   <p class="muted">Con VoiceOver activado, Control + Opción pertenece a VoiceOver. Pulsa ⌃⌘M en su lugar.</p>
   <figure>
@@ -178,7 +175,7 @@
         <div class="panel"><i class="sel"></i><i></i><i></i><i></i><i></i></div>
       </div>
     </div>
-    <figcaption>Ilustración: haz clic en el icono de mBar y los iconos ocultos aparecen debajo de la barra de menús</figcaption>
+    <figcaption>Ilustración: los iconos ocultos aparecen debajo de la barra de menús</figcaption>
   </figure>
 </section>
 
@@ -221,14 +218,14 @@
 <section id="faq" class="faq">
   <h2>Preguntas frecuentes</h2>
   <details><summary>El interruptor está activado, pero mBar sigue mostrando “No concedido” o “Concedido pero no funciona”.</summary><p>Normalmente, después de reinstalar o actualizar mBar queda un registro antiguo del permiso. En Ajustes del Sistema, selecciona mBar en la lista y haz clic en <kbd>−</kbd> para eliminarlo; después, vuelve a arrastrar mBar a la lista y activa su interruptor. También puedes hacer clic en “Restablecer” junto a ese permiso en la página “Permisos” de mBar y volver a concederlo como se explica arriba.</p></details>
-  <details><summary>Al hacer clic en el icono de mBar se abre la página “Permisos” en lugar del panel.</summary><p>Hay un permiso que aún no está activo. Si alguno muestra “No concedido”, haz clic en “Conceder…” a su lado y activa el interruptor. Si los dos interruptores ya están activados, sal de mBar y vuelve a abrirlo. ¿Sigue igual? Consulta la pregunta anterior.</p></details>
+  <details><summary>Se abre la página “Uso asistido” en lugar del panel.</summary><p>Hay un permiso que aún no está activo. Si alguno muestra “No concedido”, haz clic en “Conceder…” a su lado y activa el interruptor. Si los dos interruptores ya están activados, sal de mBar y vuelve a abrirlo. ¿Sigue igual? Consulta la pregunta anterior.</p></details>
   <details><summary>El panel muestra iconos de apps en lugar de los iconos de la barra de menús (macOS 15).</summary><p>El permiso <b class="ui">Grabación de pantalla</b> aún no está activo. Comprueba que el interruptor de mBar en “Grabación de pantalla y del audio del sistema” está activado y, después, sal de mBar y vuelve a abrirlo.</p></details>
   <details><summary>Algunos iconos se llaman “Icono desconocido”. ¿Falta algún permiso?</summary><p>No. macOS 26 no le dice a mBar a qué app pertenecen esos iconos. Aun así, al hacer clic en ellos se abre su menú.</p></details>
   <details><summary>He hecho clic en “Denegar” en el aviso.</summary><p>No pasa nada. mBar abre Ajustes del Sistema igualmente y ya está en la lista. Solo tienes que activar su interruptor.</p></details>
-  <details><summary>Al cabo de un tiempo, macOS vuelve a preguntar si mBar puede seguir grabando la pantalla.</summary><p>A partir de macOS 15, macOS vuelve a preguntar de vez en cuando por las apps que pueden grabar la pantalla. Si quieres seguir usando el modo avanzado, elige seguir permitiéndolo.</p></details>
+  <details><summary>Al cabo de un tiempo, macOS vuelve a preguntar si mBar puede seguir grabando la pantalla.</summary><p>Desde macOS 15, el sistema vuelve a preguntar periódicamente por las apps que pueden grabar la pantalla. Sigue permitiéndolo si quieres continuar usando el panel.</p></details>
   <details><summary>¿Qué hace mBar con estos permisos?</summary><p>Solo los usa para saber dónde están los iconos de la barra de menús, capturar su aspecto y mover y abrir los iconos que eliges. mBar no se conecta a internet, no lee el contenido de las ventanas, no registra lo que escribes con el teclado y nunca guarda ni envía las capturas. <a href="../privacy.html">Política de privacidad</a></p></details>
-  <details><summary>¿Cómo retiro los permisos?</summary><p>Haz clic con el botón derecho en el icono de mBar y vuelve al <b class="ui">Modo normal</b> (que no necesita permisos). Después, desactiva los interruptores de mBar en Ajustes del Sistema, o selecciona mBar y haz clic en <kbd>−</kbd>.</p></details>
-  <details><summary>No encuentro el modo avanzado en macOS 27.</summary><p>A partir de macOS 27, macOS gestiona por sí mismo los iconos de la barra de menús. En esas versiones, mBar no ofrece el modo avanzado ni solicita estos permisos.</p></details>
+  <details><summary>¿Cómo retiro los permisos?</summary><p>Desactiva el interruptor de arriba a la derecha en la página “Uso asistido” y elige <b class="ui">Modo normal</b> en “Modo”, en la página “General”. Después desactiva los interruptores de mBar en Ajustes del Sistema, o selecciona mBar y haz clic en <kbd>−</kbd>.</p></details>
+  <details><summary>No encuentro Uso asistido en macOS 27.</summary><p>A partir de macOS 27, macOS gestiona por sí mismo los iconos de la barra de menús. mBar no ofrece allí Uso asistido ni el panel de iconos y no pide estos permisos.</p></details>
   <details open><summary>¿Sigue sin funcionar?</summary><p>Escribe a <a href="mailto:345499860@qq.com">345499860@qq.com</a> e indica tu versión de macOS y tu versión de mBar, con una captura de pantalla de la página “Permisos”. Te responderemos lo antes posible.</p></details>
 </section>
 </main>

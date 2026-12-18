@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Guia de Permissões do mBar</title>
-<meta name="description" content="Passo a passo: ative a Acessibilidade e a Gravação do Áudio do Sistema e da Tela para o mBar e desbloqueie o Modo Avançado.">
+<meta name="description" content="Passo a passo: ative Acessibilidade e Gravação do Áudio do Sistema e da Tela para o mBar e use o Uso Assistido.">
 <link rel="icon" href="../appicon.png">
 <link rel="stylesheet" href="../style.css">
 <link rel="stylesheet" href="../guide.css">
@@ -34,10 +34,10 @@
   </details>
   <img src="../guide-icon.png" alt="">
   <h1>Guia de Permissões</h1>
-  <p>O Modo Avançado precisa de duas permissões. Basta ativar duas opções.</p>
+  <p>O Uso Assistido precisa de duas permissões. Basta ativar dois botões.</p>
 </header>
 <nav class="toc">
-  <a href="#start"><i>1</i>Modo Avançado</a>
+  <a href="#start"><i>1</i>Uso Assistido</a>
   <a href="#ax"><i>2</i>Acessibilidade</a>
   <a href="#sr"><i>3</i>Gravação de Tela</a>
   <a href="#done"><i>4</i>Verificar Permissões</a>
@@ -48,43 +48,40 @@
 <section id="before">
   <h2>Antes de começar</h2>
   <ul>
-    <li>Só o <b class="ui">Modo Avançado</b> precisa de permissões, e ele está disponível do macOS 15 ao macOS 26. O <b class="ui">Modo Normal</b> não precisa de nenhuma permissão; se você usa esse modo, pode pular este guia.</li>
-    <li>Quando você escolhe o Modo Avançado, o mBar <strong>pede duas permissões, uma após a outra</strong>. O processo é o mesmo: você responde ao aviso do macOS, os Ajustes do Sistema se abrem e você <strong>ativa a opção do mBar</strong>.</li>
+    <li>Por padrão, o mBar não precisa de permissões. O <b class="ui">Uso Assistido</b> e o uso diário do painel de ícones precisam das duas abaixo e estão disponíveis no macOS 15 a 26. Se você não usa nenhum deles, pode pular este guia.</li>
+    <li>Quando você ativa o <b class="ui">Uso Assistido</b>, o mBar <strong>pede duas permissões, uma após a outra</strong>. As duas funcionam igual: responda ao aviso do macOS, os Ajustes do Sistema se abrem e você <strong>ativa o botão do mBar</strong>.</li>
   </ul>
   <div class="uses">
-    <div><strong>Acessibilidade</strong><span>Abre ou move o ícone que você escolhe (como arrastar com a tecla Command pressionada e clicar), seja com o mouse, o teclado, o VoiceOver ou o Controle por Voz.</span></div>
+    <div><strong>Acessibilidade</strong><span>Abre ou move o ícone que você escolhe (como arrastar com Command e clicar), seja com o VoiceOver, o Controle por Voz, o teclado, parando o ponteiro ou com o mouse.</span></div>
     <div><strong>Gravação do Áudio do Sistema e da Tela <small>mBar: Gravação de Tela</small></strong><span>Captura os ícones da barra de menus para mostrá-los no painel e na página “Barra de menus”. No macOS 26, o mBar também precisa dela para saber quais ícones existem. Nenhum áudio é gravado.</span></div>
   </div>
   <p class="muted">O mBar não se conecta à internet. As capturas ficam apenas na memória; nunca são salvas nem enviadas. Somente se você definir como “Sempre Ocultos” um ícone cujo app o mBar não reconhece, um valor calculado a partir da aparência dele (não uma imagem) é salvo neste Mac para reconhecê-lo da próxima vez.</p>
 </section>
 
 <section id="start">
-  <h2><span class="num">1</span>Escolha o Modo Avançado</h2>
-  <p>Clique com o botão direito no ícone do mBar na barra de menus e escolha <b class="ui">Modo Avançado</b>. O mBar abre a página <b class="ui">Permissões</b> da janela principal e já começa pela <b class="ui">Acessibilidade</b>.</p>
+  <h2><span class="num">1</span>Ative o Uso Assistido</h2>
+  <p>Clique com o botão direito no ícone do mBar na barra de menus, escolha “Abrir Janela Principal…”, vá para a página <b class="ui">Uso Assistido</b> e ative o botão no canto superior direito. O mBar começa logo por <b class="ui">Acessibilidade</b>.</p>
   <figure>
     <div class="stage" aria-hidden="true">
       <div class="popmenu">
-        <div class="mi">Mostrar Ícones Ocultos<span class="sc">⌃⌥B</span></div>
-        <div class="sep"></div>
-        <div class="mi on">Modo Normal</div>
-        <div class="mi hl">Modo Avançado</div>
-        <div class="sep"></div>
-        <div class="mi">Abrir Janela Principal…</div>
-        <div class="mi">Gerenciar Ícones da Barra de Menus…</div>
-        <div class="mi">Encerrar mBar</div>
+        <div class="mi">Geral</div>
+        <div class="mi hl">Uso Assistido</div>
+        <div class="mi">Barra de menus</div>
+        <div class="mi">Permissões</div>
+        <div class="mi">Sobre</div>
       </div>
       <div class="arrow">
         <svg width="64" height="24" viewBox="0 0 64 24"><path d="M2 12h56M50 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="6 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </div>
       <div class="pane">
-        <div class="h"><span>Permissões</span><span class="link">Guia passo a passo ↗</span></div>
-        <div class="pcard"><span class="name">Acessibilidade <span class="pill">● Não concedida</span></span><span class="acts"><span class="mini primary">Conceder…</span><span class="mini">Redefinir</span></span></div>
-        <div class="pcard"><span class="name">Gravação de Tela <span class="pill">● Não concedida</span></span><span class="acts"><span class="mini primary">Conceder…</span><span class="mini">Redefinir</span></span></div>
+        <div class="h"><span>Uso Assistido</span><span class="switch on hit"></span></div>
+        <div class="pcard"><span class="name">Permissão de Acessibilidade <span class="pill">● Não concedida</span></span><span class="acts"><span class="mini primary">Conceder…</span></span></div>
+        <div class="pcard"><span class="name">Permissão de Gravação de Tela <span class="pill">● Não concedida</span></span><span class="acts"><span class="mini primary">Conceder…</span></span></div>
       </div>
     </div>
-    <figcaption>Ilustração: escolha Modo Avançado no menu e o mBar abre a página Permissões</figcaption>
+    <figcaption>Ilustração: ative o botão no canto superior direito da página “Uso Assistido”</figcaption>
   </figure>
-  <p class="muted">Você também pode escolher o Modo Avançado na janela principal: “Abrir Janela Principal…” no menu do botão direito e depois a página “Geral”. Para conceder uma permissão mais tarde, clique em “Conceder…” na página “Permissões”.</p>
+  <p class="muted">Para conceder uma permissão depois, clique em “Conceder…” na página “Uso Assistido”. Para usar o painel no dia a dia, escolha a segunda opção em “Modo” na página “Geral”; ela usa as mesmas duas permissões.</p>
 </section>
 
 <section id="ax">
@@ -168,7 +165,7 @@
   <ul>
     <li>No topo da página Permissões aparece <b class="ui">Todas as permissões concedidas</b>.</li>
     <li>Para conferir, clique em <b class="ui">Verificar Permissões</b> na página Permissões. O mBar lê de fato os ícones da barra de menus e faz uma captura; depois, informa se cada permissão realmente funciona.</li>
-    <li>Clique no ícone do mBar na barra de menus (ou pressione Control + Option + B). Uma fileira de ícones ocultos aparece abaixo da barra de menus; clique em um deles para abrir o menu dele. Pronto!</li>
+    <li>Pressione ⌃⌥B ou deixe o ponteiro sobre o ícone do mBar na barra de menus. Os ícones ocultos aparecem abaixo, e o menu do ícone escolhido se abre. Tudo pronto.</li>
   </ul>
   <p class="muted">Com o VoiceOver ativado, Control + Option pertence ao VoiceOver. Pressione ⌃⌘M.</p>
   <figure>
@@ -178,7 +175,7 @@
         <div class="panel"><i class="sel"></i><i></i><i></i><i></i><i></i></div>
       </div>
     </div>
-    <figcaption>Ilustração: clique no ícone do mBar e os ícones ocultos aparecem abaixo da barra de menus</figcaption>
+    <figcaption>Ilustração: os ícones ocultos aparecem abaixo da barra de menus</figcaption>
   </figure>
 </section>
 
@@ -221,14 +218,14 @@
 <section id="faq" class="faq">
   <h2>Perguntas frequentes</h2>
   <details><summary>A opção está ativada, mas o mBar ainda mostra “Não concedida” ou “Concedida, mas não funciona”.</summary><p>Geralmente, depois de reinstalar ou atualizar o mBar, sobra um registro de permissão antigo. Selecione o mBar na lista dos Ajustes do Sistema, clique em <kbd>−</kbd> para removê-lo, arraste o mBar de volta para a lista e ative a opção dele. Ou clique em “Redefinir” ao lado dessa permissão na página Permissões do mBar e conceda-a novamente como descrito acima.</p></details>
-  <details><summary>Clicar no ícone do mBar abre a página Permissões em vez do painel.</summary><p>Uma permissão ainda não está funcionando. Se alguma mostrar “Não concedida”, clique em “Conceder…” ao lado dela e ative a opção. Se as duas opções já estiverem ativadas, encerre o mBar e abra-o novamente. Continua igual? Veja a pergunta anterior.</p></details>
+  <details><summary>A página “Uso Assistido” abre em vez do painel.</summary><p>Uma permissão ainda não está funcionando. Se alguma mostrar “Não concedida”, clique em “Conceder…” ao lado dela e ative a opção. Se as duas opções já estiverem ativadas, encerre o mBar e abra-o novamente. Continua igual? Veja a pergunta anterior.</p></details>
   <details><summary>O painel mostra ícones de apps em vez dos ícones da barra de menus (macOS 15).</summary><p>A permissão <b class="ui">Gravação de Tela</b> ainda não está funcionando. Verifique se a opção do mBar em “Gravação do Áudio do Sistema e da Tela” está ativada e depois encerre o mBar e abra-o novamente.</p></details>
   <details><summary>Alguns ícones se chamam “Ícone desconhecido”. Falta alguma permissão?</summary><p>Não. O macOS 26 não informa ao mBar a qual app esses ícones pertencem. Mesmo assim, clicar neles abre o menu.</p></details>
   <details><summary>Cliquei em “Negar” no aviso.</summary><p>Tudo bem. O mBar abre os Ajustes do Sistema mesmo assim e já está na lista. Basta ativar a opção dele.</p></details>
-  <details><summary>Depois de um tempo, o macOS pergunta de novo se o mBar pode continuar gravando a tela.</summary><p>A partir do macOS 15, o macOS pede periodicamente uma nova confirmação para os apps que podem gravar a tela. Se quiser continuar usando o Modo Avançado, escolha continuar permitindo.</p></details>
+  <details><summary>Depois de um tempo, o macOS pergunta de novo se o mBar pode continuar gravando a tela.</summary><p>A partir do macOS 15, o sistema pergunta de novo periodicamente sobre apps que podem gravar a tela. Continue permitindo se quiser continuar usando o painel.</p></details>
   <details><summary>O que o mBar faz com essas permissões?</summary><p>Ele só lê onde estão os ícones da barra de menus, captura a aparência deles e move e abre os ícones que você escolhe. O mBar não se conecta à internet, não lê o conteúdo das janelas, não registra o que você digita e nunca salva nem envia as capturas. <a href="../privacy.html">Política de Privacidade</a></p></details>
-  <details><summary>Como revogo as permissões?</summary><p>Clique com o botão direito no ícone do mBar e volte para o <b class="ui">Modo Normal</b> (que não precisa de nenhuma permissão). Depois, desative as opções do mBar nos Ajustes do Sistema, ou selecione o mBar e clique em <kbd>−</kbd>.</p></details>
-  <details><summary>Não encontro o Modo Avançado no macOS 27.</summary><p>A partir do macOS 27, o próprio macOS gerencia os ícones da barra de menus. Nessas versões, o mBar não oferece o Modo Avançado e não pede essas permissões.</p></details>
+  <details><summary>Como revogo as permissões?</summary><p>Desative o botão no canto superior direito da página “Uso Assistido” e escolha <b class="ui">Modo Normal</b> em “Modo”, na página “Geral”. Depois desative os botões do mBar nos Ajustes do Sistema, ou selecione o mBar e clique em <kbd>−</kbd>.</p></details>
+  <details><summary>Não encontro o Uso Assistido no macOS 27.</summary><p>A partir do macOS 27, o próprio macOS gerencia os ícones da barra de menus. O mBar não oferece o Uso Assistido nem o painel de ícones nessas versões e não pede essas permissões.</p></details>
   <details open><summary>Ainda não funcionou?</summary><p>Envie um e-mail para <a href="mailto:345499860@qq.com">345499860@qq.com</a> com a versão do macOS, a versão do mBar e uma captura de tela da página Permissões. Responderemos o mais rápido possível.</p></details>
 </section>
 </main>

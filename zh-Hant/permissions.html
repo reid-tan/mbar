@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>mBar 權限設定教學</title>
-<meta name="description" content="一步步為 mBar 打開「輔助使用」和「螢幕與系統錄音」兩項權限，解鎖聚合模式。">
+<meta name="description" content="一步步為 mBar 打開「輔助使用」和「螢幕與系統錄音」兩項權限，開始使用輔助操作。">
 <link rel="icon" href="../appicon.png">
 <link rel="stylesheet" href="../style.css">
 <link rel="stylesheet" href="../guide.css">
@@ -34,10 +34,10 @@
   </details>
   <img src="../guide-icon.png" alt="">
   <h1>權限設定教學</h1>
-  <p>聚合模式需要兩項權限，打開兩個開關就完成</p>
+  <p>輔助操作要用兩項權限，打開兩個開關就好</p>
 </header>
 <nav class="toc">
-  <a href="#start"><i>1</i>聚合模式</a>
+  <a href="#start"><i>1</i>輔助操作</a>
   <a href="#ax"><i>2</i>輔助使用</a>
   <a href="#sr"><i>3</i>螢幕錄製</a>
   <a href="#done"><i>4</i>檢查權限</a>
@@ -48,43 +48,40 @@
 <section id="before">
   <h2>開始之前</h2>
   <ul>
-    <li>只有<b class="ui">聚合模式</b>需要權限，且僅在 macOS 15 至 26 上提供。使用<b class="ui">標準模式</b>不需要任何權限，可以略過這篇教學。</li>
-    <li>選擇聚合模式後，mBar 會<strong>依序請求兩項權限</strong>。每一項的做法都一樣：回應系統詢問框，系統設定會自動打開，再<strong>打開 mBar 的開關</strong>。</li>
+    <li>mBar 預設不需要任何權限。<b class="ui">輔助操作</b>和平時使用圖像面板需要下面兩項，只在 macOS 15～26 上提供。不使用它們的話，可以不看這篇。</li>
+    <li>打開<b class="ui">輔助操作</b>的開關後，mBar 會<strong>依序要求兩項權限</strong>。每一項都一樣：回應系統詢問框，系統設定會自動打開，再<strong>打開 mBar 的開關</strong>。</li>
   </ul>
   <div class="uses">
-    <div><strong>輔助使用</strong><span>打開或移動你選取的圖像（模擬一次按住 ⌘ 拖移再按一下）。不論是用滑鼠、鍵盤、旁白（VoiceOver）還是語音控制選取，都需要它。</span></div>
+    <div><strong>輔助使用</strong><span>打開或移動你選取的圖像（模擬一次 ⌘ 拖移和按一下）。不論是用旁白（VoiceOver）、語音控制、鍵盤、停留還是滑鼠選取，都靠它。</span></div>
     <div><strong>螢幕與系統錄音 <small>mBar: 螢幕錄製</small></strong><span>擷取選單列圖像，顯示在面板和「選單列圖像」頁面中。在 macOS 26 上，還需要它來辨識有哪些圖像。不會錄製聲音。</span></div>
   </div>
   <p class="muted">mBar 不連接網路。擷取的畫面只暫存在記憶體中，不會儲存也不會上傳。只有將認不出所屬 App 的圖像設為「永遠隱藏」時，才會在這台 Mac 上儲存一個由外觀算出的特徵值（不是圖片），用來下次認出它。</p>
 </section>
 
 <section id="start">
-  <h2><span class="num">1</span>選擇聚合模式</h2>
-  <p>在選單列的 mBar 圖像上按右鍵，選擇<b class="ui">聚合模式</b>。mBar 會打開主視窗的<b class="ui">權限</b>頁面，並立即開始請求第一項<b class="ui">輔助使用</b>權限。</p>
+  <h2><span class="num">1</span>打開輔助操作</h2>
+  <p>在選單列的 mBar 圖像上按右鍵，選擇「打開主視窗⋯」，進入<b class="ui">輔助操作</b>頁面，打開右上角的開關。mBar 會馬上開始要求第一項<b class="ui">輔助使用</b>。</p>
   <figure>
     <div class="stage" aria-hidden="true">
       <div class="popmenu">
-        <div class="mi">顯示隱藏的圖像<span class="sc">⌃⌥B</span></div>
-        <div class="sep"></div>
-        <div class="mi on">標準模式</div>
-        <div class="mi hl">聚合模式</div>
-        <div class="sep"></div>
-        <div class="mi">打開主視窗⋯</div>
-        <div class="mi">管理選單列圖像⋯</div>
-        <div class="mi">結束mBar</div>
+        <div class="mi">一般</div>
+        <div class="mi hl">輔助操作</div>
+        <div class="mi">選單列圖像</div>
+        <div class="mi">權限</div>
+        <div class="mi">關於</div>
       </div>
       <div class="arrow">
         <svg width="64" height="24" viewBox="0 0 64 24"><path d="M2 12h56M50 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="6 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </div>
       <div class="pane">
-        <div class="h"><span>權限</span><span class="link">圖文教學 ↗</span></div>
-        <div class="pcard"><span class="name">輔助使用 <span class="pill">● 未授權</span></span><span class="acts"><span class="mini primary">前往授權</span><span class="mini">重置</span></span></div>
-        <div class="pcard"><span class="name">螢幕錄製 <span class="pill">● 未授權</span></span><span class="acts"><span class="mini primary">前往授權</span><span class="mini">重置</span></span></div>
+        <div class="h"><span>輔助操作</span><span class="switch on hit"></span></div>
+        <div class="pcard"><span class="name">輔助使用權限 <span class="pill">● 未授權</span></span><span class="acts"><span class="mini primary">前往授權</span></span></div>
+        <div class="pcard"><span class="name">螢幕錄製權限 <span class="pill">● 未授權</span></span><span class="acts"><span class="mini primary">前往授權</span></span></div>
       </div>
     </div>
-    <figcaption>示意圖：在右鍵選單中選擇「聚合模式」，mBar 會打開「權限」頁面</figcaption>
+    <figcaption>示意圖：在「輔助操作」頁面打開右上角的開關</figcaption>
   </figure>
-  <p class="muted">也可以從右鍵選單按一下「打開主視窗⋯」，在「一般」頁面選擇聚合模式。之後要補授權時，到「權限」頁面按一下「前往授權」。</p>
+  <p class="muted">之後要補授權，請到「輔助操作」頁面按「前往授權」。平時也想用面板打開圖像的話，在「一般」頁面的「模式」中選擇第二項，用的是同樣兩項權限。</p>
 </section>
 
 <section id="ax">
@@ -168,7 +165,7 @@
   <ul>
     <li>「權限」頁面頂部顯示<b class="ui">所有權限皆已就緒</b>。</li>
     <li>想再確認一次，可以按一下「權限」頁面右上角的<b class="ui">檢查權限</b>：mBar 會實際讀取一次選單列圖像並擷取畫面，告訴你每項權限是否真的生效。</li>
-    <li>按一下選單列上的 mBar 圖像（或按下 ⌃⌥B），下方會彈出一排被收合的圖像，按一下哪個就會打開哪個的選單。到這裡就設定完成了。</li>
+    <li>按 ⌃⌥B，或把指標停在選單列的 mBar 圖像上，下方會彈出被收合的圖像，選哪個就打開哪個的選單。到這裡就設定好了。</li>
   </ul>
   <p class="muted">旁白（VoiceOver）開啟時，Control + Option 歸旁白使用，請改按 ⌃⌘M。</p>
   <figure>
@@ -178,7 +175,7 @@
         <div class="panel"><i class="sel"></i><i></i><i></i><i></i><i></i></div>
       </div>
     </div>
-    <figcaption>示意圖：按一下 mBar 圖像，選單列下方會彈出隱藏的圖像</figcaption>
+    <figcaption>示意圖：選單列下方彈出隱藏的圖像</figcaption>
   </figure>
 </section>
 
@@ -221,14 +218,14 @@
 <section id="faq" class="faq">
   <h2>常見問題</h2>
   <details><summary>開關已經打開了，mBar 仍顯示「未授權」或「已授權但未生效」？</summary><p>通常是重新安裝或更新 mBar 後，系統中仍留有舊的授權記錄。在系統設定的列表中選取 mBar，按一下下方的 <kbd>−</kbd> 將它移除，再將 mBar 拖移進去並打開開關。也可以在 mBar 的「權限」頁面按一下該項目的「重置」，然後依照上面的步驟重新授權。</p></details>
-  <details><summary>按一下 mBar 圖像後打開的是「權限」頁面，沒有彈出面板？</summary><p>表示有權限尚未生效。哪一項顯示「未授權」，就按一下它右側的「前往授權」，並打開開關。如果兩個開關都已打開，請結束 mBar 再重新打開；還是不行的話，請參閱上一題。</p></details>
+  <details><summary>沒有彈出面板，打開的是「輔助操作」頁面？</summary><p>表示有權限尚未生效。哪一項顯示「未授權」，就按一下它右側的「前往授權」，並打開開關。如果兩個開關都已打開，請結束 mBar 再重新打開；還是不行的話，請參閱上一題。</p></details>
   <details><summary>面板中顯示的是 App 圖像，而不是選單列上的樣子（macOS 15）？</summary><p><b class="ui">螢幕錄製</b>權限尚未生效。請確認「螢幕與系統錄音」中 mBar 的開關已打開，然後結束 mBar 再重新打開。</p></details>
   <details><summary>有些圖像的名稱是「未知圖像」，是權限沒有生效嗎？</summary><p>不是。macOS 26 不會告訴 mBar 這些圖像屬於哪個 App，所以只能這樣顯示。按一下它，一樣能打開選單。</p></details>
   <details><summary>在詢問框中按了「拒絕」？</summary><p>沒關係，mBar 一樣會打開系統設定，而且已經在列表中。打開它的開關即可。</p></details>
-  <details><summary>過一段時間後，系統又詢問是否繼續允許 mBar 錄製螢幕？</summary><p>從 macOS 15 開始，系統會定期再次詢問是否允許擁有螢幕錄製權限的 App 繼續錄製。若要繼續使用聚合模式，請選擇繼續允許。</p></details>
+  <details><summary>過一段時間後，系統又詢問是否繼續允許 mBar 錄製螢幕？</summary><p>從 macOS 15 起，系統會定期向有螢幕錄製權限的 App 再確認一次。想繼續使用面板，就選擇繼續允許。</p></details>
   <details><summary>授予這兩項權限後，mBar 會做什麼？</summary><p>僅用於讀取選單列圖像的位置、擷取圖像畫面，以及移動和打開你選取的圖像。mBar 不連接網路，不讀取視窗內容，不記錄鍵盤輸入，擷取的畫面不會儲存也不會上傳。 <a href="../privacy.html">隱私權政策</a></p></details>
-  <details><summary>不想再授予權限，要如何撤銷？</summary><p>在 mBar 圖像上按右鍵，切換回<b class="ui">標準模式</b>（不需要任何權限），再到系統設定中關閉 mBar 的開關，或選取它並按一下 <kbd>−</kbd> 將它移除。</p></details>
-  <details><summary>在 macOS 27 上找不到聚合模式？</summary><p>從 macOS 27 開始，系統已內建選單列圖像管理，mBar 在這些系統上不提供聚合模式，也不會請求這兩項權限。</p></details>
+  <details><summary>不想再授予權限，要如何撤銷？</summary><p>在「輔助操作」頁面關閉右上角的開關，在「一般」頁面的「模式」選擇<b class="ui">標準模式</b>，再到系統設定關閉 mBar 的開關，或選取它後按 <kbd>−</kbd> 刪除。</p></details>
+  <details><summary>macOS 27 上找不到輔助操作？</summary><p>從 macOS 27 起，系統內建選單列圖像管理，mBar 在這些系統上不提供輔助操作和圖像面板，也不會要求這兩項權限。</p></details>
   <details open><summary>還是無法解決？</summary><p>請寄電子郵件至 <a href="mailto:345499860@qq.com">345499860@qq.com</a>，註明 macOS 版本和 mBar 版本，並附上「權限」頁面的螢幕截圖，我們會盡快回覆。</p></details>
 </section>
 </main>

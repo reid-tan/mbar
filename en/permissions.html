@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>mBar Permission Setup Guide</title>
-<meta name="description" content="Step by step: turn on Accessibility and Screen & System Audio Recording for mBar to unlock Advanced Mode.">
+<meta name="description" content="Step by step: turn on Accessibility and Screen & System Audio Recording for mBar to use Assisted Control.">
 <link rel="icon" href="../appicon.png">
 <link rel="stylesheet" href="../style.css">
 <link rel="stylesheet" href="../guide.css">
@@ -34,10 +34,10 @@
   </details>
   <img src="../guide-icon.png" alt="">
   <h1>Permission Setup Guide</h1>
-  <p>Advanced Mode needs two permissions. Just turn on two switches.</p>
+  <p>Assisted Control needs two permissions. Just turn on two switches.</p>
 </header>
 <nav class="toc">
-  <a href="#start"><i>1</i>Advanced Mode</a>
+  <a href="#start"><i>1</i>Assisted Control</a>
   <a href="#ax"><i>2</i>Accessibility</a>
   <a href="#sr"><i>3</i>Screen Recording</a>
   <a href="#done"><i>4</i>Check</a>
@@ -48,43 +48,40 @@
 <section id="before">
   <h2>Before you start</h2>
   <ul>
-    <li>Only <b class="ui">Advanced Mode</b> needs permissions, and it is available on macOS 15 to 26. <b class="ui">Normal Mode</b> needs no permissions at all, so you can skip this guide if you use it.</li>
-    <li>When you choose Advanced Mode, mBar <strong>asks for two permissions, one after the other</strong>. Each works the same way: answer the macOS prompt, System Settings opens, and you <strong>turn on mBar’s switch</strong>.</li>
+    <li>By default mBar needs no permissions. <b class="ui">Assisted Control</b> and using the icon panel every day need the two below, and are available on macOS 15 to 26. If you use neither, you can skip this guide.</li>
+    <li>When you turn on <b class="ui">Assisted Control</b>, mBar <strong>asks for two permissions, one after the other</strong>. Each works the same way: answer the macOS prompt, System Settings opens, and you <strong>turn on mBar’s switch</strong>.</li>
   </ul>
   <div class="uses">
-    <div><strong>Accessibility</strong><span>Opens or moves the icon you pick (the same as a Command-drag and a click), whether you use the mouse, the keyboard, VoiceOver or Voice Control.</span></div>
+    <div><strong>Accessibility</strong><span>Opens or moves the icon you pick (the same as a Command-drag and a click), whether you use VoiceOver, Voice Control, the keyboard, dwelling or the mouse.</span></div>
     <div><strong>Screen &amp; System Audio Recording <small>mBar: Screen Recording</small></strong><span>Captures menu bar icons to show them in the panel and on the “Menu Bar Icons” page. On macOS 26, mBar also needs it to tell which icons there are. No audio is recorded.</span></div>
   </div>
   <p class="muted">mBar does not connect to the internet. Captures are kept in memory only and are never saved or sent anywhere. Only if you set an icon whose app mBar can’t identify to “Always Hidden” does it save a value computed from the icon’s look (not an image) on this Mac, so it can recognize the icon next time.</p>
 </section>
 
 <section id="start">
-  <h2><span class="num">1</span>Choose Advanced Mode</h2>
-  <p>Right-click the mBar icon in the menu bar and choose <b class="ui">Advanced Mode</b>. mBar opens the <b class="ui">Permissions</b> page of its main window and starts with <b class="ui">Accessibility</b> right away.</p>
+  <h2><span class="num">1</span>Turn on Assisted Control</h2>
+  <p>Right-click the mBar icon in the menu bar, choose “Open Main Window…”, go to the <b class="ui">Assisted Control</b> page and turn on the switch at the top right. mBar starts with <b class="ui">Accessibility</b> right away.</p>
   <figure>
     <div class="stage" aria-hidden="true">
       <div class="popmenu">
-        <div class="mi">Show Tucked-Away Icons<span class="sc">⌃⌥B</span></div>
-        <div class="sep"></div>
-        <div class="mi on">Normal Mode</div>
-        <div class="mi hl">Advanced Mode</div>
-        <div class="sep"></div>
-        <div class="mi">Open Main Window…</div>
-        <div class="mi">Manage Menu Bar Icons…</div>
-        <div class="mi">Quit mBar</div>
+        <div class="mi">General</div>
+        <div class="mi hl">Assisted Control</div>
+        <div class="mi">Menu Bar Icons</div>
+        <div class="mi">Permissions</div>
+        <div class="mi">About</div>
       </div>
       <div class="arrow">
         <svg width="64" height="24" viewBox="0 0 64 24"><path d="M2 12h56M50 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="6 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </div>
       <div class="pane">
-        <div class="h"><span>Permissions</span><span class="link">Setup Guide ↗</span></div>
-        <div class="pcard"><span class="name">Accessibility <span class="pill">● Not granted</span></span><span class="acts"><span class="mini primary">Grant…</span><span class="mini">Reset</span></span></div>
-        <div class="pcard"><span class="name">Screen Recording <span class="pill">● Not granted</span></span><span class="acts"><span class="mini primary">Grant…</span><span class="mini">Reset</span></span></div>
+        <div class="h"><span>Assisted Control</span><span class="switch on hit"></span></div>
+        <div class="pcard"><span class="name">Accessibility Permission <span class="pill">● Not granted</span></span><span class="acts"><span class="mini primary">Grant…</span></span></div>
+        <div class="pcard"><span class="name">Screen Recording Permission <span class="pill">● Not granted</span></span><span class="acts"><span class="mini primary">Grant…</span></span></div>
       </div>
     </div>
-    <figcaption>Illustration: choose Advanced Mode in the menu, and mBar opens the Permissions page</figcaption>
+    <figcaption>Illustration: turn on the switch at the top right of the Assisted Control page</figcaption>
   </figure>
-  <p class="muted">You can also choose Advanced Mode in the main window: “Open Main Window…” in the right-click menu, then the “General” page. To grant a permission later, click “Grant…” on the “Permissions” page.</p>
+  <p class="muted">To grant a permission later, click “Grant…” on the “Assisted Control” page. To use the panel every day, choose the second option under “Mode” on the “General” page; it uses the same two permissions.</p>
 </section>
 
 <section id="ax">
@@ -168,7 +165,7 @@
   <ul>
     <li>The top of the Permissions page says <b class="ui">All permissions granted</b>.</li>
     <li>To double-check, click <b class="ui">Check</b> on the Permissions page. mBar actually reads the menu bar icons and takes a capture, then tells you whether each permission really works.</li>
-    <li>Click the mBar icon in the menu bar (or press Control-Option-B). A row of tucked-away icons appears below the menu bar; click one to open its menu. You’re all set.</li>
+    <li>Press ⌃⌥B, or rest the pointer on the mBar icon in the menu bar. Your tucked-away icons appear below it, and choosing one opens its menu. You’re all set.</li>
   </ul>
   <p class="muted">While VoiceOver is on, Control + Option belongs to VoiceOver. Press ⌃⌘M instead.</p>
   <figure>
@@ -178,7 +175,7 @@
         <div class="panel"><i class="sel"></i><i></i><i></i><i></i><i></i></div>
       </div>
     </div>
-    <figcaption>Illustration: click the mBar icon and the hidden icons appear below the menu bar</figcaption>
+    <figcaption>Illustration: hidden icons appear below the menu bar</figcaption>
   </figure>
 </section>
 
@@ -221,14 +218,14 @@
 <section id="faq" class="faq">
   <h2>FAQ</h2>
   <details><summary>The switch is on, but mBar still says “Not granted” or “Granted but not working”.</summary><p>Usually an old permission record is left over after reinstalling or updating mBar. Select mBar in the list in System Settings, click <kbd>−</kbd> to remove it, then drag mBar back in and turn on its switch. Or click “Reset” next to that permission on mBar’s Permissions page and grant it again as above.</p></details>
-  <details><summary>Clicking the mBar icon opens the Permissions page instead of the panel.</summary><p>A permission isn’t in effect yet. If one says “Not granted”, click “Grant…” next to it and turn on the switch. If both switches are already on, quit mBar and open it again. Still the same? See the previous question.</p></details>
+  <details><summary>The Assisted Control page opens instead of the panel.</summary><p>A permission isn’t in effect yet. If one says “Not granted”, click “Grant…” next to it and turn on the switch. If both switches are already on, quit mBar and open it again. Still the same? See the previous question.</p></details>
   <details><summary>The panel shows app icons instead of the icons from the menu bar (macOS 15).</summary><p><b class="ui">Screen Recording</b> isn’t in effect yet. Make sure mBar’s switch under “Screen &amp; System Audio Recording” is on, then quit mBar and open it again.</p></details>
   <details><summary>Some icons are called “Unknown Icon”. Is a permission missing?</summary><p>No. macOS 26 doesn’t tell mBar which app these icons belong to. Clicking one still opens its menu.</p></details>
   <details><summary>I clicked “Deny” in the prompt.</summary><p>That’s fine. mBar still opens System Settings, and it’s already in the list. Just turn on its switch.</p></details>
-  <details><summary>After a while, macOS asks again whether mBar may keep recording the screen.</summary><p>Starting with macOS 15, macOS periodically asks again about apps that can record the screen. Choose to keep allowing it if you want to keep using Advanced Mode.</p></details>
+  <details><summary>After a while, macOS asks again whether mBar may keep recording the screen.</summary><p>Starting with macOS 15, macOS periodically asks again about apps that can record the screen. Choose to keep allowing it if you want to keep using the panel.</p></details>
   <details><summary>What does mBar do with these permissions?</summary><p>It only reads where menu bar icons are, captures how they look, and moves and opens the icons you choose. mBar doesn’t connect to the internet, doesn’t read window contents, doesn’t record keystrokes, and never saves or uploads captures. <a href="../privacy.html">Privacy Policy</a></p></details>
-  <details><summary>How do I take the permissions back?</summary><p>Right-click the mBar icon and switch back to <b class="ui">Normal Mode</b> (which needs no permissions). Then turn off mBar’s switches in System Settings, or select mBar and click <kbd>−</kbd>.</p></details>
-  <details><summary>I can’t find Advanced Mode on macOS 27.</summary><p>Starting with macOS 27, macOS manages menu bar icons itself. mBar doesn’t offer Advanced Mode there and doesn’t ask for these permissions.</p></details>
+  <details><summary>How do I take the permissions back?</summary><p>Turn off the switch at the top right of the “Assisted Control” page and choose <b class="ui">Normal Mode</b> under “Mode” on the “General” page. Then turn off mBar’s switches in System Settings, or select mBar and click <kbd>−</kbd>.</p></details>
+  <details><summary>I can’t find Assisted Control on macOS 27.</summary><p>Starting with macOS 27, macOS manages menu bar icons itself. mBar doesn’t offer Assisted Control or the icon panel there and doesn’t ask for these permissions.</p></details>
   <details open><summary>Still stuck?</summary><p>Email <a href="mailto:345499860@qq.com">345499860@qq.com</a> with your macOS version, your mBar version and a screenshot of the Permissions page. We’ll get back to you as soon as we can.</p></details>
 </section>
 </main>

@@ -118,6 +118,8 @@ img.ico { background: none; }
 }
 .switch.on { background: #0a84ff; }
 .switch.on::after { left: 14px; }
+/* 第 1 步示意图里要点的那个开关 */
+.switch.hit { outline: 3px solid rgba(76, 94, 240, .35); outline-offset: 3px; margin: 3px 6px 3px 0; }
 .tools { display: flex; margin-top: 6px; }
 .tools span {
   width: 24px; height: 20px; display: grid; place-items: center; color: var(--muted);

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>mBar : guide de configuration des autorisations</title>
-<meta name="description" content="Pas à pas : activez Accessibilité et Enregistrement de l’écran et des sons du système pour mBar afin de débloquer le mode avancé.">
+<meta name="description" content="Étape par étape : activez Accessibilité et Enregistrement de l’écran et des sons du système pour mBar afin d’utiliser Assistance.">
 <link rel="icon" href="../appicon.png">
 <link rel="stylesheet" href="../style.css">
 <link rel="stylesheet" href="../guide.css">
@@ -34,10 +34,10 @@
   </details>
   <img src="../guide-icon.png" alt="">
   <h1>Configurer les autorisations</h1>
-  <p>Le mode avancé nécessite deux autorisations. Il suffit d’activer deux interrupteurs.</p>
+  <p>Assistance nécessite deux autorisations. Il suffit d’activer deux interrupteurs.</p>
 </header>
 <nav class="toc">
-  <a href="#start"><i>1</i>Mode avancé</a>
+  <a href="#start"><i>1</i>Assistance</a>
   <a href="#ax"><i>2</i>Accessibilité</a>
   <a href="#sr"><i>3</i>Enregistrement de l’écran</a>
   <a href="#done"><i>4</i>Vérifier</a>
@@ -48,43 +48,40 @@
 <section id="before">
   <h2>Avant de commencer</h2>
   <ul>
-    <li>Seul le <b class="ui">Mode avancé</b> nécessite des autorisations, et il n’est disponible que de macOS 15 à macOS 26. Le <b class="ui">Mode normal</b> ne nécessite aucune autorisation : si vous l’utilisez, vous pouvez ignorer ce guide.</li>
-    <li>Lorsque vous choisissez le mode avancé, mBar <strong>demande deux autorisations, l’une après l’autre</strong>. La marche à suivre est la même : répondez à la demande de macOS, Réglages Système s’ouvre, puis <strong>activez l’interrupteur de mBar</strong>.</li>
+    <li>Par défaut, mBar ne nécessite aucune autorisation. <b class="ui">Assistance</b> et l’utilisation quotidienne du panneau d’icônes nécessitent les deux ci-dessous et sont disponibles de macOS 15 à 26. Si vous n’utilisez ni l’un ni l’autre, vous pouvez ignorer ce guide.</li>
+    <li>Lorsque vous activez <b class="ui">Assistance</b>, mBar <strong>demande deux autorisations, l’une après l’autre</strong>. Chacune fonctionne de la même façon : répondez à la demande de macOS, Réglages Système s’ouvre, puis <strong>activez l’interrupteur de mBar</strong>.</li>
   </ul>
   <div class="uses">
-    <div><strong>Accessibilité</strong><span>Ouvre ou déplace l’icône que vous choisissez (comme un glisser avec la touche Commande enfoncée suivi d’un clic), que ce soit à la souris, au clavier, avec VoiceOver ou avec le Contrôle vocal.</span></div>
+    <div><strong>Accessibilité</strong><span>Ouvre ou déplace l’icône que vous choisissez (comme un glissement avec la touche Commande suivi d’un clic), que ce soit avec VoiceOver, le Contrôle vocal, le clavier, le survol prolongé ou la souris.</span></div>
     <div><strong>Enregistrement de l’écran et des sons du système <small>mBar: Enregistrement de l’écran</small></strong><span>Capture les icônes de la barre des menus pour les afficher dans le panneau et sur la page « Barre des menus ». Sous macOS 26, mBar en a aussi besoin pour savoir quelles icônes sont présentes. Aucun son n’est enregistré.</span></div>
   </div>
   <p class="muted">mBar ne se connecte pas à Internet. Les captures restent uniquement en mémoire ; elles ne sont jamais enregistrées ni envoyées. Seule exception : si vous réglez sur « Toujours masquées » une icône dont mBar ne reconnaît pas l’app, une valeur calculée à partir de son apparence (pas une image) est conservée sur ce Mac afin de la reconnaître la fois suivante.</p>
 </section>
 
 <section id="start">
-  <h2><span class="num">1</span>Choisir le mode avancé</h2>
-  <p>Faites un clic droit sur l’icône mBar dans la barre des menus, puis choisissez <b class="ui">Mode avancé</b>. mBar ouvre la page <b class="ui">Autorisations</b> de sa fenêtre principale et commence aussitôt par <b class="ui">Accessibilité</b>.</p>
+  <h2><span class="num">1</span>Activer Assistance</h2>
+  <p>Faites un clic droit sur l’icône mBar dans la barre des menus, choisissez « Ouvrir la fenêtre principale… », ouvrez la page <b class="ui">Assistance</b> et activez l’interrupteur en haut à droite. mBar commence aussitôt par <b class="ui">Accessibilité</b>.</p>
   <figure>
     <div class="stage" aria-hidden="true">
       <div class="popmenu">
-        <div class="mi">Afficher les icônes masquées<span class="sc">⌃⌥B</span></div>
-        <div class="sep"></div>
-        <div class="mi on">Mode normal</div>
-        <div class="mi hl">Mode avancé</div>
-        <div class="sep"></div>
-        <div class="mi">Ouvrir la fenêtre principale…</div>
-        <div class="mi">Gérer les icônes de la barre des menus…</div>
-        <div class="mi">Quitter mBar</div>
+        <div class="mi">Général</div>
+        <div class="mi hl">Assistance</div>
+        <div class="mi">Barre des menus</div>
+        <div class="mi">Autorisations</div>
+        <div class="mi">À propos</div>
       </div>
       <div class="arrow">
         <svg width="64" height="24" viewBox="0 0 64 24"><path d="M2 12h56M50 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="6 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </div>
       <div class="pane">
-        <div class="h"><span>Autorisations</span><span class="link">Guide pas à pas ↗</span></div>
-        <div class="pcard"><span class="name">Accessibilité <span class="pill">● Non autorisée</span></span><span class="acts"><span class="mini primary">Autoriser…</span><span class="mini">Réinitialiser</span></span></div>
-        <div class="pcard"><span class="name">Enregistrement de l’écran <span class="pill">● Non autorisée</span></span><span class="acts"><span class="mini primary">Autoriser…</span><span class="mini">Réinitialiser</span></span></div>
+        <div class="h"><span>Assistance</span><span class="switch on hit"></span></div>
+        <div class="pcard"><span class="name">Autorisation Accessibilité <span class="pill">● Non autorisée</span></span><span class="acts"><span class="mini primary">Autoriser…</span></span></div>
+        <div class="pcard"><span class="name">Autorisation Enregistrement de l’écran <span class="pill">● Non autorisée</span></span><span class="acts"><span class="mini primary">Autoriser…</span></span></div>
       </div>
     </div>
-    <figcaption>Illustration : choisissez « Mode avancé » dans le menu, et mBar ouvre la page « Autorisations »</figcaption>
+    <figcaption>Illustration : activez l’interrupteur en haut à droite de la page « Assistance »</figcaption>
   </figure>
-  <p class="muted">Vous pouvez aussi choisir le mode avancé dans la fenêtre principale : « Ouvrir la fenêtre principale… » dans le menu du clic droit, puis la page « Général ». Pour accorder une autorisation plus tard, cliquez sur « Autoriser… » sur la page « Autorisations ».</p>
+  <p class="muted">Pour accorder une autorisation plus tard, cliquez sur « Autoriser… » sur la page « Assistance ». Pour utiliser le panneau au quotidien, choisissez la deuxième option sous « Mode » sur la page « Général » ; elle utilise les deux mêmes autorisations.</p>
 </section>
 
 <section id="ax">
@@ -168,7 +165,7 @@
   <ul>
     <li>Le haut de la page « Autorisations » affiche <b class="ui">Toutes les autorisations sont accordées</b>.</li>
     <li>Pour vous en assurer, cliquez sur <b class="ui">Vérifier</b> sur la page « Autorisations ». mBar lit réellement les icônes de la barre des menus et effectue une capture, puis vous indique si chaque autorisation fonctionne vraiment.</li>
-    <li>Cliquez sur l’icône mBar dans la barre des menus (ou appuyez sur Contrôle + Option + B). Une rangée d’icônes masquées apparaît sous la barre des menus ; cliquez sur l’une d’elles pour ouvrir son menu. C’est terminé !</li>
+    <li>Appuyez sur ⌃⌥B, ou laissez le pointeur sur l’icône mBar dans la barre des menus. Vos icônes masquées apparaissent en dessous et le menu de l’icône choisie s’ouvre. Tout est prêt.</li>
   </ul>
   <p class="muted">Lorsque VoiceOver est activé, Contrôle + Option lui est réservé. Appuyez plutôt sur ⌃⌘M.</p>
   <figure>
@@ -178,7 +175,7 @@
         <div class="panel"><i class="sel"></i><i></i><i></i><i></i><i></i></div>
       </div>
     </div>
-    <figcaption>Illustration : cliquez sur l’icône mBar, et les icônes masquées apparaissent sous la barre des menus</figcaption>
+    <figcaption>Illustration : les icônes masquées apparaissent sous la barre des menus</figcaption>
   </figure>
 </section>
 
@@ -221,14 +218,14 @@
 <section id="faq" class="faq">
   <h2>Questions fréquentes</h2>
   <details><summary>L’interrupteur est activé, mais mBar indique toujours « Non autorisée » ou « Autorisée mais inopérante ».</summary><p>En général, une ancienne autorisation est restée après la réinstallation ou la mise à jour de mBar. Dans Réglages Système, sélectionnez mBar dans la liste et cliquez sur <kbd>−</kbd> pour le supprimer, puis faites de nouveau glisser mBar dans la liste et activez son interrupteur. Vous pouvez aussi cliquer sur « Réinitialiser » à côté de cette autorisation sur la page « Autorisations » de mBar, puis l’accorder de nouveau comme indiqué plus haut.</p></details>
-  <details><summary>Un clic sur l’icône mBar ouvre la page « Autorisations » au lieu du panneau.</summary><p>Une autorisation n’est pas encore active. Si l’une d’elles affiche « Non autorisée », cliquez sur « Autoriser… » à côté et activez l’interrupteur. Si les deux interrupteurs sont déjà activés, quittez mBar et rouvrez-le. Toujours pareil ? Voir la question précédente.</p></details>
+  <details><summary>La page « Assistance » s’ouvre à la place du panneau.</summary><p>Une autorisation n’est pas encore active. Si l’une d’elles affiche « Non autorisée », cliquez sur « Autoriser… » à côté et activez l’interrupteur. Si les deux interrupteurs sont déjà activés, quittez mBar et rouvrez-le. Toujours pareil ? Voir la question précédente.</p></details>
   <details><summary>Le panneau affiche des icônes d’apps au lieu des icônes de la barre des menus (macOS 15).</summary><p>L’autorisation <b class="ui">Enregistrement de l’écran</b> n’est pas encore active. Vérifiez que l’interrupteur de mBar est activé dans « Enregistrement de l’écran et des sons du système », puis quittez mBar et rouvrez-le.</p></details>
   <details><summary>Certaines icônes s’appellent « Icône inconnue ». Manque-t-il une autorisation ?</summary><p>Non. macOS 26 n’indique pas à mBar à quelle app appartiennent ces icônes. Un clic dessus ouvre quand même leur menu.</p></details>
   <details><summary>J’ai cliqué sur « Refuser » dans la demande.</summary><p>Ce n’est pas grave. mBar ouvre quand même Réglages Système et figure déjà dans la liste. Il suffit d’activer son interrupteur.</p></details>
-  <details><summary>Au bout d’un moment, macOS demande de nouveau si mBar peut continuer à enregistrer l’écran.</summary><p>Depuis macOS 15, macOS redemande régulièrement l’accord pour les apps qui peuvent enregistrer l’écran. Continuez à l’autoriser si vous voulez garder le mode avancé.</p></details>
+  <details><summary>Au bout d’un moment, macOS demande de nouveau si mBar peut continuer à enregistrer l’écran.</summary><p>Depuis macOS 15, le système redemande régulièrement confirmation pour les apps qui peuvent enregistrer l’écran. Continuez à l’autoriser si vous souhaitez garder le panneau.</p></details>
   <details><summary>Que fait mBar avec ces autorisations ?</summary><p>mBar lit uniquement l’emplacement des icônes de la barre des menus, capture leur apparence, et déplace et ouvre les icônes que vous choisissez. mBar ne se connecte pas à Internet, ne lit pas le contenu des fenêtres, n’enregistre pas ce que vous tapez au clavier, et ne conserve ni n’envoie jamais les captures. <a href="../privacy.html">Politique de confidentialité</a></p></details>
-  <details><summary>Comment retirer ces autorisations ?</summary><p>Faites un clic droit sur l’icône mBar et revenez au <b class="ui">Mode normal</b> (qui ne nécessite aucune autorisation). Désactivez ensuite les interrupteurs de mBar dans Réglages Système, ou sélectionnez mBar et cliquez sur <kbd>−</kbd>.</p></details>
-  <details><summary>Je ne trouve pas le mode avancé sous macOS 27.</summary><p>À partir de macOS 27, macOS gère lui-même les icônes de la barre des menus. mBar n’y propose pas le mode avancé et ne demande pas ces autorisations.</p></details>
+  <details><summary>Comment retirer ces autorisations ?</summary><p>Désactivez l’interrupteur en haut à droite de la page « Assistance » et choisissez <b class="ui">Mode normal</b> sous « Mode » sur la page « Général ». Désactivez ensuite les interrupteurs de mBar dans Réglages Système, ou sélectionnez mBar et cliquez sur <kbd>−</kbd>.</p></details>
+  <details><summary>Je ne trouve pas Assistance sous macOS 27.</summary><p>À partir de macOS 27, macOS gère lui-même les icônes de la barre des menus. mBar n’y propose ni Assistance ni panneau d’icônes et ne demande pas ces autorisations.</p></details>
   <details open><summary>Ça ne fonctionne toujours pas ?</summary><p>Écrivez à <a href="mailto:345499860@qq.com">345499860@qq.com</a> en indiquant votre version de macOS, votre version de mBar et en joignant une capture d’écran de la page « Autorisations ». Nous vous répondrons dès que possible.</p></details>
 </section>
 </main>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>mBar – guide för behörigheter</title>
-<meta name="description" content="Steg för steg: slå på Hjälpmedel och Skärm- och systemljudsinspelning för mBar och lås upp Avancerat läge.">
+<meta name="description" content="Steg för steg: slå på Hjälpmedel och Skärm- och systemljudsinspelning för mBar och använd Styrhjälp.">
 <link rel="icon" href="../appicon.png">
 <link rel="stylesheet" href="../style.css">
 <link rel="stylesheet" href="../guide.css">
@@ -34,10 +34,10 @@
   </details>
   <img src="../guide-icon.png" alt="">
   <h1>Guide för behörigheter</h1>
-  <p>Avancerat läge kräver två behörigheter. Du behöver bara slå på två reglage.</p>
+  <p>Styrhjälp kräver två behörigheter. Du behöver bara slå på två reglage.</p>
 </header>
 <nav class="toc">
-  <a href="#start"><i>1</i>Avancerat läge</a>
+  <a href="#start"><i>1</i>Styrhjälp</a>
   <a href="#ax"><i>2</i>Hjälpmedel</a>
   <a href="#sr"><i>3</i>Skärminspelning</a>
   <a href="#done"><i>4</i>Kontrollera</a>
@@ -48,43 +48,40 @@
 <section id="before">
   <h2>Innan du börjar</h2>
   <ul>
-    <li>Bara <b class="ui">Avancerat läge</b> kräver behörigheter, och det finns på macOS 15 till 26. <b class="ui">Normalt läge</b> kräver inga behörigheter alls, så om du använder det kan du hoppa över den här guiden.</li>
-    <li>När du väljer Avancerat läge <strong>ber mBar om två behörigheter, en i taget</strong>. Det går till på samma sätt båda gångerna: du svarar på frågan från macOS, Systeminställningar öppnas och du <strong>slår på reglaget för mBar</strong>.</li>
+    <li>Som standard behöver mBar inga behörigheter. <b class="ui">Styrhjälp</b> och daglig användning av symbolpanelen kräver de två nedan och finns i macOS 15–26. Använder du ingetdera kan du hoppa över den här guiden.</li>
+    <li>När du slår på <b class="ui">Styrhjälp</b> ber mBar om <strong>två behörigheter, en i taget</strong>. Båda fungerar likadant: svara på frågan från macOS, Systeminställningar öppnas och du <strong>slår på mBars reglage</strong>.</li>
   </ul>
   <div class="uses">
-    <div><strong>Hjälpmedel</strong><span>Öppnar eller flyttar den symbol du väljer (på samma sätt som när du drar med kommandotangenten nedtryckt och sedan klickar), oavsett om du använder musen, tangentbordet, VoiceOver eller Röststyrning.</span></div>
+    <div><strong>Hjälpmedel</strong><span>Öppnar eller flyttar symbolen du väljer (som att dra med Kommando nedtryckt och klicka), oavsett om du använder VoiceOver, Röststyrning, tangentbordet, låter pekaren vila eller använder musen.</span></div>
     <div><strong>Skärm- och systemljudsinspelning <small>mBar: Skärminspelning</small></strong><span>Tar bilder av menyradssymbolerna så att de kan visas i panelen och på sidan ”Menyrad”. På macOS 26 behöver mBar den också för att se vilka symboler som finns. Inget ljud spelas in.</span></div>
   </div>
   <p class="muted">mBar ansluter inte till internet. Bilderna finns bara i minnet och varken sparas eller skickas. Bara om du ställer in en symbol vars app mBar inte känner igen på ”Alltid dolda” sparas ett värde som räknats fram från symbolens utseende (ingen bild) på den här datorn, så att mBar känner igen den nästa gång.</p>
 </section>
 
 <section id="start">
-  <h2><span class="num">1</span>Välj Avancerat läge</h2>
-  <p>Högerklicka på mBar-symbolen i menyraden och välj <b class="ui">Avancerat läge</b>. mBar öppnar sidan <b class="ui">Behörigheter</b> i huvudfönstret och börjar direkt med <b class="ui">Hjälpmedel</b>.</p>
+  <h2><span class="num">1</span>Slå på Styrhjälp</h2>
+  <p>Högerklicka på mBar-symbolen i menyraden, välj ”Öppna huvudfönstret…”, gå till sidan <b class="ui">Styrhjälp</b> och slå på reglaget uppe till höger. mBar börjar direkt med <b class="ui">Hjälpmedel</b>.</p>
   <figure>
     <div class="stage" aria-hidden="true">
       <div class="popmenu">
-        <div class="mi">Visa dolda symboler<span class="sc">⌃⌥B</span></div>
-        <div class="sep"></div>
-        <div class="mi on">Normalt läge</div>
-        <div class="mi hl">Avancerat läge</div>
-        <div class="sep"></div>
-        <div class="mi">Öppna huvudfönstret…</div>
-        <div class="mi">Hantera menyradssymboler…</div>
-        <div class="mi">Avsluta mBar</div>
+        <div class="mi">Allmänt</div>
+        <div class="mi hl">Styrhjälp</div>
+        <div class="mi">Menyrad</div>
+        <div class="mi">Behörigheter</div>
+        <div class="mi">Om</div>
       </div>
       <div class="arrow">
         <svg width="64" height="24" viewBox="0 0 64 24"><path d="M2 12h56M50 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="6 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </div>
       <div class="pane">
-        <div class="h"><span>Behörigheter</span><span class="link">Steg-för-steg-guide ↗</span></div>
-        <div class="pcard"><span class="name">Hjälpmedel <span class="pill">● Inte beviljad</span></span><span class="acts"><span class="mini primary">Bevilja…</span><span class="mini">Återställ</span></span></div>
-        <div class="pcard"><span class="name">Skärminspelning <span class="pill">● Inte beviljad</span></span><span class="acts"><span class="mini primary">Bevilja…</span><span class="mini">Återställ</span></span></div>
+        <div class="h"><span>Styrhjälp</span><span class="switch on hit"></span></div>
+        <div class="pcard"><span class="name">Behörigheten Hjälpmedel <span class="pill">● Inte beviljad</span></span><span class="acts"><span class="mini primary">Bevilja…</span></span></div>
+        <div class="pcard"><span class="name">Behörigheten Skärminspelning <span class="pill">● Inte beviljad</span></span><span class="acts"><span class="mini primary">Bevilja…</span></span></div>
       </div>
     </div>
-    <figcaption>Illustration: välj Avancerat läge i menyn, så öppnar mBar sidan Behörigheter</figcaption>
+    <figcaption>Illustration: slå på reglaget uppe till höger på sidan ”Styrhjälp”</figcaption>
   </figure>
-  <p class="muted">Du kan också välja Avancerat läge i huvudfönstret: ”Öppna huvudfönstret…” i högerklicksmenyn och sedan sidan ”Allmänt”. Om du vill bevilja en behörighet senare klickar du på ”Bevilja…” på sidan ”Behörigheter”.</p>
+  <p class="muted">Om du vill bevilja en behörighet senare klickar du på ”Bevilja…” på sidan ”Styrhjälp”. Vill du använda panelen till vardags väljer du det andra alternativet under ”Läge” på sidan ”Allmänt”. Det använder samma två behörigheter.</p>
 </section>
 
 <section id="ax">
@@ -168,7 +165,7 @@
   <ul>
     <li>Överst på sidan Behörigheter står det <b class="ui">Alla behörigheter har beviljats</b>.</li>
     <li>Om du vill dubbelkolla klickar du på <b class="ui">Kontrollera</b> på sidan Behörigheter. mBar läser då faktiskt av menyradssymbolerna och tar en bild, och berättar sedan om varje behörighet verkligen fungerar.</li>
-    <li>Klicka på mBar-symbolen i menyraden (eller tryck på Kontroll-Alternativ-B). En rad med dolda symboler visas under menyraden. Klicka på en av dem för att öppna dess meny. Nu är allt klart.</li>
+    <li>Tryck på ⌃⌥B eller låt pekaren vila på mBar-symbolen i menyraden. Dina dolda symboler visas under den och menyn för symbolen du väljer öppnas. Nu är allt klart.</li>
   </ul>
   <p class="muted">När VoiceOver är på används Kontroll + Alternativ av VoiceOver. Tryck på ⌃⌘M i stället.</p>
   <figure>
@@ -178,7 +175,7 @@
         <div class="panel"><i class="sel"></i><i></i><i></i><i></i><i></i></div>
       </div>
     </div>
-    <figcaption>Illustration: klicka på mBar-symbolen så visas de dolda symbolerna under menyraden</figcaption>
+    <figcaption>Illustration: dolda symboler visas under menyraden</figcaption>
   </figure>
 </section>
 
@@ -221,14 +218,14 @@
 <section id="faq" class="faq">
   <h2>Vanliga frågor</h2>
   <details><summary>Reglaget är på, men mBar visar fortfarande ”Inte beviljad” eller ”Beviljad men fungerar inte”.</summary><p>Oftast finns en gammal behörighet kvar efter att mBar har installerats om eller uppdaterats. Markera mBar i listan i Systeminställningar, klicka på <kbd>−</kbd> för att ta bort det, dra sedan in mBar igen och slå på reglaget. Du kan också klicka på ”Återställ” bredvid behörigheten på sidan Behörigheter i mBar och bevilja den igen enligt stegen ovan.</p></details>
-  <details><summary>När jag klickar på mBar-symbolen öppnas sidan Behörigheter i stället för panelen.</summary><p>En behörighet har inte börjat gälla än. Om det står ”Inte beviljad” vid någon av dem klickar du på ”Bevilja…” bredvid och slår på reglaget. Om båda reglagen redan är på avslutar du mBar och öppnar det igen. Fortfarande samma sak? Se föregående fråga.</p></details>
+  <details><summary>Sidan ”Styrhjälp” öppnas i stället för panelen.</summary><p>En behörighet har inte börjat gälla än. Om det står ”Inte beviljad” vid någon av dem klickar du på ”Bevilja…” bredvid och slår på reglaget. Om båda reglagen redan är på avslutar du mBar och öppnar det igen. Fortfarande samma sak? Se föregående fråga.</p></details>
   <details><summary>Panelen visar appsymboler i stället för symbolerna i menyraden (macOS 15).</summary><p><b class="ui">Skärminspelning</b> har inte börjat gälla än. Kontrollera att reglaget för mBar under ”Skärm- och systemljudsinspelning” är på, och avsluta sedan mBar och öppna det igen.</p></details>
   <details><summary>Vissa symboler heter ”Okänd symbol”. Saknas en behörighet?</summary><p>Nej. macOS 26 talar inte om för mBar vilken app symbolerna hör till. Du kan ändå klicka på dem för att öppna deras meny.</p></details>
   <details><summary>Jag klickade på ”Avbryt” i frågan.</summary><p>Det gör inget. mBar öppnar Systeminställningar ändå och finns redan i listan. Slå bara på reglaget.</p></details>
-  <details><summary>Efter ett tag frågar macOS igen om mBar får fortsätta spela in skärmen.</summary><p>Från och med macOS 15 frågar macOS då och då igen om appar som kan spela in skärmen. Välj att fortsätta tillåta det om du vill fortsätta använda Avancerat läge.</p></details>
+  <details><summary>Efter ett tag frågar macOS igen om mBar får fortsätta spela in skärmen.</summary><p>Från och med macOS 15 frågar systemet regelbundet igen om appar som kan spela in skärmen. Fortsätt tillåta det om du vill fortsätta använda panelen.</p></details>
   <details><summary>Vad gör mBar med de här behörigheterna?</summary><p>mBar läser bara av var menyradssymbolerna finns, tar bilder av hur de ser ut och flyttar och öppnar de symboler du väljer. mBar ansluter inte till internet, läser inte innehållet i fönster, registrerar inte tangenttryckningar och sparar eller laddar aldrig upp bilderna. <a href="../privacy.html">Integritetspolicy</a></p></details>
-  <details><summary>Hur tar jag tillbaka behörigheterna?</summary><p>Högerklicka på mBar-symbolen och byt tillbaka till <b class="ui">Normalt läge</b> (som inte kräver några behörigheter). Stäng sedan av reglagen för mBar i Systeminställningar, eller markera mBar och klicka på <kbd>−</kbd>.</p></details>
-  <details><summary>Jag hittar inte Avancerat läge på macOS 27.</summary><p>Från och med macOS 27 hanterar macOS menyradssymbolerna själv. Där erbjuder mBar inte Avancerat läge och ber inte om de här behörigheterna.</p></details>
+  <details><summary>Hur tar jag tillbaka behörigheterna?</summary><p>Stäng av reglaget uppe till höger på sidan ”Styrhjälp” och välj <b class="ui">Normalt läge</b> under ”Läge” på sidan ”Allmänt”. Stäng sedan av mBars reglage i Systeminställningar, eller markera mBar och klicka på <kbd>−</kbd>.</p></details>
+  <details><summary>Jag hittar inte Styrhjälp i macOS 27.</summary><p>Från och med macOS 27 hanterar macOS menyradssymbolerna själv. mBar erbjuder varken Styrhjälp eller symbolpanelen där och ber inte om de här behörigheterna.</p></details>
   <details open><summary>Fungerar det fortfarande inte?</summary><p>Skicka e-post till <a href="mailto:345499860@qq.com">345499860@qq.com</a> med din macOS-version, din mBar-version och en skärmbild av sidan Behörigheter. Vi svarar så snart vi kan.</p></details>
 </section>
 </main>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>mBar – konfiguracja uprawnień</title>
-<meta name="description" content="Krok po kroku: włącz dla mBar uprawnienia „Dostępność” oraz „Nagrywanie ekranu i dźwięku systemowego”, aby odblokować tryb zaawansowany.">
+<meta name="description" content="Krok po kroku: włącz „Dostępność” i „Nagrywanie ekranu i dźwięku systemowego” dla mBar, aby korzystać z Ułatwień.">
 <link rel="icon" href="../appicon.png">
 <link rel="stylesheet" href="../style.css">
 <link rel="stylesheet" href="../guide.css">
@@ -34,10 +34,10 @@
   </details>
   <img src="../guide-icon.png" alt="">
   <h1>Konfiguracja uprawnień</h1>
-  <p>Tryb zaawansowany wymaga dwóch uprawnień. Wystarczy włączyć dwa przełączniki.</p>
+  <p>Ułatwienia wymagają dwóch uprawnień. Wystarczy włączyć dwa przełączniki.</p>
 </header>
 <nav class="toc">
-  <a href="#start"><i>1</i>Tryb zaawansowany</a>
+  <a href="#start"><i>1</i>Ułatwienia</a>
   <a href="#ax"><i>2</i>Dostępność</a>
   <a href="#sr"><i>3</i>Nagrywanie ekranu</a>
   <a href="#done"><i>4</i>Sprawdź</a>
@@ -48,43 +48,40 @@
 <section id="before">
   <h2>Zanim zaczniesz</h2>
   <ul>
-    <li>Uprawnień wymaga tylko <b class="ui">Tryb zaawansowany</b>, dostępny w macOS 15–26. <b class="ui">Tryb standardowy</b> nie wymaga żadnych uprawnień, więc jeśli go używasz, możesz pominąć tę instrukcję.</li>
-    <li>Gdy wybierzesz tryb zaawansowany, mBar <strong>poprosi po kolei o dwa uprawnienia</strong>. Za każdym razem jest tak samo: odpowiadasz na pytanie macOS, otwierają się Ustawienia systemowe i <strong>włączasz przełącznik mBar</strong>.</li>
+    <li>Domyślnie mBar nie wymaga żadnych uprawnień. <b class="ui">Ułatwienia</b> i codzienne używanie panelu ikon wymagają dwóch poniższych i są dostępne w macOS 15–26. Jeśli nie używasz żadnej z tych funkcji, możesz pominąć ten poradnik.</li>
+    <li>Po włączeniu funkcji <b class="ui">Ułatwienia</b> mBar <strong>prosi kolejno o dwa uprawnienia</strong>. Za każdym razem tak samo: odpowiadasz na pytanie macOS, otwierają się Ustawienia systemowe i <strong>włączasz przełącznik mBar</strong>.</li>
   </ul>
   <div class="uses">
-    <div><strong>Dostępność</strong><span>Otwiera lub przenosi wybraną ikonę (tak jak przeciągnięcie z klawiszem Command i kliknięcie), niezależnie od tego, czy używasz myszy, klawiatury, VoiceOver czy Sterowania głosem.</span></div>
+    <div><strong>Dostępność</strong><span>Otwiera lub przenosi wybraną ikonę (jak przeciągnięcie z klawiszem Command i kliknięcie), niezależnie od tego, czy używasz VoiceOver, Sterowania głosem, klawiatury, zatrzymania wskaźnika czy myszy.</span></div>
     <div><strong>Nagrywanie ekranu i dźwięku systemowego <small>mBar: Nagrywanie ekranu</small></strong><span>Przechwytuje ikony paska menu, aby pokazać je w panelu i na stronie „Ikony paska menu”. W macOS 26 mBar potrzebuje go także do rozpoznania, jakie ikony są na pasku. Dźwięk nie jest nagrywany.</span></div>
   </div>
   <p class="muted">mBar nie łączy się z Internetem. Zrzuty są przechowywane tylko w pamięci, nigdy nie są zapisywane ani wysyłane. Tylko gdy ustawisz jako „Zawsze ukryte” ikonę, której aplikacji mBar nie rozpoznaje, na tym Macu zostanie zapisana wartość obliczona z jej wyglądu (nie obraz), aby rozpoznać ją następnym razem.</p>
 </section>
 
 <section id="start">
-  <h2><span class="num">1</span>Wybierz tryb zaawansowany</h2>
-  <p>Kliknij prawym przyciskiem w ikonę mBar na pasku menu i wybierz <b class="ui">Tryb zaawansowany</b>. mBar otworzy stronę „<b class="ui">Uprawnienia</b>” w oknie głównym i od razu zacznie od uprawnienia „<b class="ui">Dostępność</b>”.</p>
+  <h2><span class="num">1</span>Włącz Ułatwienia</h2>
+  <p>Kliknij prawym przyciskiem ikonę mBar na pasku menu, wybierz „Otwórz okno główne…”, przejdź na stronę <b class="ui">Ułatwienia</b> i włącz przełącznik w prawym górnym rogu. mBar od razu zaczyna od uprawnienia <b class="ui">Dostępność</b>.</p>
   <figure>
     <div class="stage" aria-hidden="true">
       <div class="popmenu">
-        <div class="mi">Pokaż ukryte ikony<span class="sc">⌃⌥B</span></div>
-        <div class="sep"></div>
-        <div class="mi on">Tryb standardowy</div>
-        <div class="mi hl">Tryb zaawansowany</div>
-        <div class="sep"></div>
-        <div class="mi">Otwórz okno główne…</div>
-        <div class="mi">Zarządzaj ikonami paska menu…</div>
-        <div class="mi">Zakończ mBar</div>
+        <div class="mi">Ogólne</div>
+        <div class="mi hl">Ułatwienia</div>
+        <div class="mi">Ikony paska menu</div>
+        <div class="mi">Uprawnienia</div>
+        <div class="mi">Informacje</div>
       </div>
       <div class="arrow">
         <svg width="64" height="24" viewBox="0 0 64 24"><path d="M2 12h56M50 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="6 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </div>
       <div class="pane">
-        <div class="h"><span>Uprawnienia</span><span class="link">Instrukcja krok po kroku ↗</span></div>
-        <div class="pcard"><span class="name">Dostępność <span class="pill">● Nieprzyznane</span></span><span class="acts"><span class="mini primary">Przyznaj…</span><span class="mini">Resetuj</span></span></div>
-        <div class="pcard"><span class="name">Nagrywanie ekranu <span class="pill">● Nieprzyznane</span></span><span class="acts"><span class="mini primary">Przyznaj…</span><span class="mini">Resetuj</span></span></div>
+        <div class="h"><span>Ułatwienia</span><span class="switch on hit"></span></div>
+        <div class="pcard"><span class="name">Uprawnienie „Dostępność” <span class="pill">● Nieprzyznane</span></span><span class="acts"><span class="mini primary">Przyznaj…</span></span></div>
+        <div class="pcard"><span class="name">Uprawnienie „Nagrywanie ekranu” <span class="pill">● Nieprzyznane</span></span><span class="acts"><span class="mini primary">Przyznaj…</span></span></div>
       </div>
     </div>
-    <figcaption>Ilustracja: wybierz „Tryb zaawansowany” w menu, a mBar otworzy stronę „Uprawnienia”</figcaption>
+    <figcaption>Ilustracja: włącz przełącznik w prawym górnym rogu strony „Ułatwienia”</figcaption>
   </figure>
-  <p class="muted">Tryb zaawansowany możesz też wybrać w oknie głównym: „Otwórz okno główne…” w menu prawego przycisku, a następnie strona „Ogólne”. Aby później przyznać uprawnienie, kliknij „Przyznaj…” na stronie „Uprawnienia”.</p>
+  <p class="muted">Aby przyznać uprawnienie później, kliknij „Przyznaj…” na stronie „Ułatwienia”. Jeśli chcesz używać panelu na co dzień, wybierz drugą opcję w sekcji „Tryb” na stronie „Ogólne”. Korzysta z tych samych dwóch uprawnień.</p>
 </section>
 
 <section id="ax">
@@ -168,7 +165,7 @@
   <ul>
     <li>Na górze strony „Uprawnienia” widać komunikat „<b class="ui">Przyznano wszystkie uprawnienia</b>”.</li>
     <li>Aby to dodatkowo sprawdzić, kliknij przycisk „<b class="ui">Sprawdź</b>” na stronie „Uprawnienia”. mBar faktycznie odczyta ikony paska menu i zrobi zrzut, a potem pokaże, czy każde uprawnienie naprawdę działa.</li>
-    <li>Kliknij w ikonę mBar na pasku menu (lub naciśnij Control-Option-B). Pod paskiem menu pojawi się rząd schowanych ikon. Kliknij w ikonę, aby otworzyć jej menu. To wszystko.</li>
+    <li>Naciśnij ⌃⌥B albo zatrzymaj wskaźnik na ikonie mBar na pasku menu. Poniżej pojawią się ukryte ikony, a menu wybranej ikony się otworzy. Wszystko gotowe.</li>
   </ul>
   <p class="muted">Gdy VoiceOver jest włączony, Control + Option należy do VoiceOver. Naciśnij zamiast tego ⌃⌘M.</p>
   <figure>
@@ -178,7 +175,7 @@
         <div class="panel"><i class="sel"></i><i></i><i></i><i></i><i></i></div>
       </div>
     </div>
-    <figcaption>Ilustracja: kliknij w ikonę mBar, a pod paskiem menu pojawią się ukryte ikony</figcaption>
+    <figcaption>Ilustracja: ukryte ikony pojawiają się pod paskiem menu</figcaption>
   </figure>
 </section>
 
@@ -221,14 +218,14 @@
 <section id="faq" class="faq">
   <h2>Często zadawane pytania</h2>
   <details><summary>Przełącznik jest włączony, ale mBar nadal pokazuje „Nieprzyznane” lub „Przyznane, ale nie działa”.</summary><p>Zwykle po ponownej instalacji lub aktualizacji mBar w systemie zostaje stary zapis uprawnienia. Zaznacz mBar na liście w Ustawieniach systemowych, kliknij <kbd>−</kbd>, aby go usunąć, a następnie przeciągnij mBar z powrotem na listę i włącz przełącznik. Możesz też kliknąć „Resetuj” obok tego uprawnienia na stronie „Uprawnienia” w mBar i przyznać je ponownie, jak opisano wyżej.</p></details>
-  <details><summary>Kliknięcie w ikonę mBar otwiera stronę „Uprawnienia” zamiast panelu.</summary><p>Któreś uprawnienie jeszcze nie działa. Jeśli przy którymś widać „Nieprzyznane”, kliknij obok „Przyznaj…” i włącz przełącznik. Jeśli oba przełączniki są już włączone, zakończ mBar i otwórz go ponownie. Nadal to samo? Zobacz poprzednie pytanie.</p></details>
+  <details><summary>Zamiast panelu otwiera się strona „Ułatwienia”.</summary><p>Któreś uprawnienie jeszcze nie działa. Jeśli przy którymś widać „Nieprzyznane”, kliknij obok „Przyznaj…” i włącz przełącznik. Jeśli oba przełączniki są już włączone, zakończ mBar i otwórz go ponownie. Nadal to samo? Zobacz poprzednie pytanie.</p></details>
   <details><summary>Panel pokazuje ikony aplikacji zamiast ikon z paska menu (macOS 15).</summary><p>Uprawnienie „<b class="ui">Nagrywanie ekranu</b>” jeszcze nie działa. Upewnij się, że przełącznik mBar w sekcji „Nagrywanie ekranu i dźwięku systemowego” jest włączony, a następnie zakończ mBar i otwórz go ponownie.</p></details>
   <details><summary>Niektóre ikony nazywają się „Nieznana ikona”. Czy brakuje uprawnienia?</summary><p>Nie. macOS 26 nie informuje mBar, do której aplikacji należą te ikony. Kliknięcie i tak otworzy ich menu.</p></details>
   <details><summary>W pytaniu kliknięto „Zabroń”.</summary><p>Nic nie szkodzi. mBar i tak otworzy Ustawienia systemowe i jest już na liście. Wystarczy włączyć jego przełącznik.</p></details>
-  <details><summary>Po pewnym czasie macOS ponownie pyta, czy mBar może dalej nagrywać ekran.</summary><p>Od macOS 15 system co jakiś czas ponownie pyta o aplikacje, które mogą nagrywać ekran. Jeśli chcesz dalej korzystać z trybu zaawansowanego, pozwól na dalsze nagrywanie.</p></details>
+  <details><summary>Po pewnym czasie macOS ponownie pyta, czy mBar może dalej nagrywać ekran.</summary><p>Od macOS 15 system co pewien czas ponownie pyta o aplikacje, które mogą nagrywać ekran. Nadal zezwalaj, jeśli chcesz dalej używać panelu.</p></details>
   <details><summary>Co mBar robi z tymi uprawnieniami?</summary><p>Tylko odczytuje położenie ikon na pasku menu, przechwytuje ich wygląd oraz przenosi i otwiera wybrane przez Ciebie ikony. mBar nie łączy się z Internetem, nie odczytuje zawartości okien, nie rejestruje naciśnięć klawiszy i nigdy nie zapisuje ani nie wysyła zrzutów. <a href="../privacy.html">Polityka prywatności</a></p></details>
-  <details><summary>Jak cofnąć uprawnienia?</summary><p>Kliknij prawym przyciskiem w ikonę mBar i przełącz z powrotem na „<b class="ui">Tryb standardowy</b>” (nie wymaga on żadnych uprawnień). Następnie wyłącz przełączniki mBar w Ustawieniach systemowych albo zaznacz mBar i kliknij <kbd>−</kbd>.</p></details>
-  <details><summary>Nie mogę znaleźć trybu zaawansowanego w macOS 27.</summary><p>Od macOS 27 system sam zarządza ikonami na pasku menu. mBar nie oferuje tam trybu zaawansowanego i nie prosi o te uprawnienia.</p></details>
+  <details><summary>Jak cofnąć uprawnienia?</summary><p>Wyłącz przełącznik w prawym górnym rogu strony „Ułatwienia” i wybierz <b class="ui">Tryb standardowy</b> w sekcji „Tryb” na stronie „Ogólne”. Następnie wyłącz przełączniki mBar w Ustawieniach systemowych albo zaznacz mBar i kliknij <kbd>−</kbd>.</p></details>
+  <details><summary>Nie mogę znaleźć Ułatwień w macOS 27.</summary><p>Od macOS 27 system sam zarządza ikonami na pasku menu. mBar nie oferuje tam Ułatwień ani panelu ikon i nie prosi o te uprawnienia.</p></details>
   <details open><summary>Nadal nie działa?</summary><p>Napisz na adres <a href="mailto:345499860@qq.com">345499860@qq.com</a>, podaj wersję macOS i wersję mBar oraz dołącz zrzut ekranu strony „Uprawnienia”. Odpowiemy najszybciej, jak to możliwe.</p></details>
 </section>
 </main>
